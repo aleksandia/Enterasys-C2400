@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>WDS WLAN Services</title>
+    <link rel="StyleSheet" href="css/hwc_wds.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="hwc_wds.12.01.html#999887">Working with a Wireless Distribution System</a> : WDS WLAN Services</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999887">WDS WLAN Services</a></div>
+      <div class="Body"><a name="999888">In a traditional WLAN deployment, each radio of the Wireless AP can interact with the client </a>devices on a maximum of eight networks. </div>
+      <div class="Body"><a name="999889">In WDS deployment, one of the radios of every WDS Wireless AP establishes a WDS link on an </a>exclusive WLAN Service. The WDS Wireless AP is therefore limited to seven network WLAN Services on the WDS radio. The other radio can interact with the client-devices on a maximum of eight WLAN Services. </div>
+      <div class="N_Spacer"><a name="999898">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999892">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999894">The Root Wireless AP and the Repeater Wireless APs can also be configured to interact with </a>the client-devices. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wds.12.09.html#1000504', '');" title="Deploying the WDS System">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wds.12.09.html#1000504', '');" title="Deploying the WDS System">Assigning the Satellite Wireless APs’ Radios to the Network WLAN Services</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wds.12.09.html#1000504', '');" title="Deploying the WDS System">” </a>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999899">The WLAN Service on which the Wireless APs establish the WDS link is called the WDS WLAN </a>Service.</div>
+      <div class="Body"><a name="999900">A WDS can be setup either by using either a single WDS WLAN Service or multiple WDS WLAN </a>Services. The following figures illustrate the point.</div>
+      <div class="FigureTitle">Figure 9‑5&nbsp; <a name="999902">Deployment Example</a></div>
+      <div class="N_Spacer_003aFigure"><a name="999915"><img class="Default" src="images/hwc_wds.12.07.1.jpg" width="661" height="279" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Heading2"><a name="999916">WDS Setup with a Single WDS WLAN Service</a></div>
+      <div class="Body"><a name="999917">Deploying the WDS for the above example using a single WDS WLAN Service results in the </a>following structure.</div>
+      <div class="FigureTitle">Figure 9‑6&nbsp; <a name="999918">WDS Setup with a Single WDS WLAN Service</a></div>
+      <div class="N_Spacer_003aFigure"><a name="999953"><img class="Default" src="images/hwc_wds.12.07.2.jpg" width="470" height="362" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body"><a name="999954">The tree will operate as a single WDS entity. It will have a single WDS SSID and and a single pre-</a>shared key for WDS links. This tree will have multiple roots. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wds.12.08.html#1000103', '');" title="Key Features of WDS">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wds.12.08.html#1000103', '');" title="Key Features of WDS">Multi-root WDS Topology</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wds.12.08.html#1000103', '');" title="Key Features of WDS">” </a>.</div>
+      <div class="Heading2"><a name="999958">WDS Setup with Multiple WDS WLAN Services</a></div>
+      <div class="Body"><a name="999962">You can also deploy the same WDS in </a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wds.12.07.html#999902', '');" title="WDS WLAN Services">Figure&nbsp;9‑5</a></span> using two WDS WLAN Services. The Two WDS WLAN Services will create two independent WDS trees. Both the trees will operate on separate SSIDs and use separate pre-shared keys.</div>
+      <div class="FigureTitle">Figure 9‑7&nbsp; <a name="999963">WDS Setup with Multiple WDS WLAN Services</a></div>
+      <div class="N_Spacer_003aFigure"><a name="999998"><img class="Default" src="images/hwc_wds.12.07.3.jpg" width="337" height="382" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

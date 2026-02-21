@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Configuring Co-located APs in Load Balance Groups</title>
+    <link rel="StyleSheet" href="css/HWC_APStartup.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_APStartup.06.01.html#1006469">Configuring the Wireless AP</a> : Configuring Co-located APs in Load Balance Groups</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="1006469">Configuring Co-located APs in Load Balance Groups</a></div>
+      <div class="Body"><a name="1006470">You can configure APs that are co-located in an open area, such as a classroom, a conference hall, </a>or an entrance lobby, to act as a load balance group. Load balancing distributes clients across the co-located APs that are members of the load balance group. The co-located APs should provide the same SSID, have LOS between each other, and be deployed on multiple channels with overlapping coverage.</div>
+      <div class="Body"><a name="1006471">You must assign an AP’s radio to the load balance group for the client distribution to occur. Load </a>balancing occurs only among the assigned AP radios of the load balance group. Each radio can be assigned to only one load balance group. Multiple radios on the same AP do not have to be in the same load balance group. The radios that you assign to the load balance group must be on APs that are controlled by the same Enterasys Wireless Controller.</div>
+      <div class="Body"><a name="1006475">The load balance group uses one or more WLAN services for all APs assigned to the load balance </a>group. You can configure two types of load balance groups: </div>
+      <div class="Body"><a name="1006485">You can configure two types of load groups:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1024038">Client Balancing load group – preforms load balancing based on the number of clients across </a>all APs in the group and only for the WLANs assigned to the load group. This is different from load control in the Radio Preference group— load control APs made decisions in isolation from each other.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1024045">Radio Preference load group – performs band preference steering and load </a>control. Band preference steering is a mechanism to move 11a-capable clients to the 11a radio on the AP, relieving congestion on the 11g radio. No balancing is done between the 11a and 11g radios. Load control is disabled by default. A radio load group executes band preference steering and/or load control across the radios on each AP in the group. Each AP balances in isolation from the other APs, but all APs in the load group have the same configuration related to the band preference and load control.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="1024031">Client b</a>alancing on the Enterasys Wireless Controller is AP-centric and requires no input from the client. The AP radios in the client balance group share information with secure (AES) SIAPP (Enterasys Inter-AP Protocol) messaging using multicast on the wired network. All APs in a client balance group must be in the same SIAPP cluster to ensure that each AP can reach all other APs in the client balance group over the wired subnet. If the APs in a client balance group are not in same SIAPP cluster, client balancing will happen independently within the subgroups defined by SIAPP clusters.</div>
+      <div class="Body"><a name="1006488">The benefits of configuring your co-located APs that are controlled by the same </a>Enterasys Wireless Controller as a client balance group are the following:</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006490">Resource sharing of the balanced AP</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006491">Efficient use of the deployed 2.4 and 5 GHz channels</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006492">Reduce client interference by distributing clients on different channels </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006493">Scalable 802.11 deployment: if more clients need to be served in the area, additional APs can </a>be deployed on a new channel</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="1006497">You can assign a maximum of 32 APs to a </a>client balance group. <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.10.html#1006507', '');" title="Configuring Co-located APs in Load Balance Groups">Table&nbsp;3‑25</a></span> lists the maximum number of load balance groups for each Enterasys Wireless Controller. </div>
+      <div class="N_Spacer"><a name="1006537">&nbsp;</a></div>
+      <table class="" style="margin-bottom: 6.0pt; margin-left: 0pt; margin-right: 0pt; margin-top: 0.0pt; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; text-align: left; width: 432pt;" summary="">
+        <caption>
+          <div class="TableTitle">Table 3‑25&nbsp;<a name="1006507">Maximum Number of Load Balance Groups</a>&nbsp;</div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 219.44664pt;">
+            <div class="CellHeading"><a name="1006514">E</a>nterasys Wireless Controller</div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 212.55336pt;">
+            <div class="CellHeading"><a name="1006516">Number of load balance groups</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006518">C20</a>	</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006520">8</a>	</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006522">C4110</a>	</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006524">32</a>	</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006526">C2400</a>	</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006528">32</a>	</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006530">C5100</a>	</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006532">64</a>	</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006534">C20N</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006536">8</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1018392">C25</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: #000000; border-left-style: solid; border-left-width: 1px; border-right-color: #000000; border-right-style: solid; border-right-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1018394">8</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="1006538">&nbsp;</a></div>
+      <div class="Body"><a name="1024017">Currently, the following Wireless AP models support load balance groups:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006539">AP3605</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006540">AP3610</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006541">AP3620</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006542">AP3630 (in fit mode only)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006543">AP3640 (in fit mode only)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading4"><a name="1006544">To Create a Load Balance Group:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="1006548">From the main menu, click </a><span class="Bold">Wireless AP Configuration</span>. The <span class="Bold">Enterasys </span><span class="Bold">W</span><span class="Bold">ireless AP</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1006549">In the left pane, click </a><span class="Bold">Load Groups</span>. The <span class="Bold">Wireless AP Load Groups </span>page displays.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1029016"><img class="Default" src="images/load_groups.jpg" width="463" height="325" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1029045">Click </a><span class="Bold">New</span>. The <span class="Bold">Add Load Group</span> window displays. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1029083">Add Load Group Windwo<img class="Default" src="images/add_load_group.jpg" width="440" height="174" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body" style="color: #000000; font-size: 12.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 7.0pt; margin-top: 7.0pt; text-transform: none; vertical-align: baseline;"><a name="1029197">If you are adding a Radio Prefence load balancing group, the Radio Preference tab </a>becomes available.</div>
+      <div class="Body"><a name="1029297"><img class="Default" src="images/radio_preference%20tab.jpg" width="434" height="295" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body"><a name="1029308">&nbsp;</a></div>
+      <table class="N2column" style="text-align: left; width: 432.47736000000003pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 162.28872pt;">
+            <div class="CellHeading"><a name="1029200">Field/Button</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 270.18864pt;">
+            <div class="CellHeading"><a name="1029202">Description</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029204">Load Group ID</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029206">Enter a unique name for the load group. You can create load </a>groups with the same name on different Enterasys Wireless Controllers; however, the groups will be treated as separate groups according to the home controller where the group was originally created.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029211">Type</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029213">The type of load group is displayed. Options include: </a></div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029214">Client Balancing - select to perform load balancing based on </a>the number of clients across all APs in the load balance group and only for the WLANs assigned to the group. </div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029215">Radio Preference - select to perform band preference steering </a>and enforce load control settings on this load group. </div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029217">New</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029219">Click to create a new load group. The Add Load Group window.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029221">Delete</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029223">Click to delete this load group</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029225">Save</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029227">Click to save your changes.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1029229">Radio Assignment tab - this tab is available only for load groups assigned the Client Balancing type</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029233">Select AP Radios</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029235">From the drop-down menu, select the AP radios that you want to </a>assign to the load group. Options include:</div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029236">All radios</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029237">Radio 1</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029238">Radio 2</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029239">Clear all radios</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBody"><a name="1029240">You can assign a radio to only one load balance group. A radio </a>that is assigned to another load balance group will have an asterisk next to it. If you select a radio that has been assigned to another load balance group, the radio is reassigned to the new load balance group. </div>
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1029241">You can assign each radio of an AP to different load </a>balance groups.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody"><span class="Bold"><a name="1029243">Radio Preference tab - this tab is available only for load groups assigned the Radio Preference type</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029247">Band Preference</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029249">Select the Enable checkbox to enable band preference for this </a>load group. </div>
+            <div class="CellBody"><a name="1029250">For the AP36xx models only, you can apply band preference only </a>to a VNS assigned in the load group. Enabling band preference enables you to move an 11a-capable client to an 11a radio to relieve congestion on an 11g radio. A client is considered 11a capable if the AP receives requests on an 11a VNS that already belongs to a load group with band preference enabled. After you configure band preference, if a client tries to reassociate with an 11g radio, it will be rejected if the AP determines that the client is 11a capable.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1029252">AP Assignment</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029254">Select the APs on which you </a>want to enforce the Band Preference and Load Control settings.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029256">Load Control</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029258">Select the Enable checkbox to enable load control for this load </a>group. Enabling load control causes the controller to enforce the limit you specify for the number of clients for each radio.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029260">Max # of Clients:</a></div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029261">Radio 1</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029262">Radio 2</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029264">Enter the maximum number of clients for Radi</a>o 1 and Radio 2. The default limit is 60. The valid range is: 5 to 60.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1029266">WLAN Assignment tab</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029268">&nbsp;</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029270">WLAN Name</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029272">Click the checkbox of the one or more WLAN services that you </a>want to assign to all member radios of the load balance group. You can select up to the radio limit of eight VNSs. </div>
+            <div class="CellBody"><a name="1029273">When you assign a radio to a load group, WLAN service </a>assignment can only be done from the <span class="Bold">WLAN Assignment</span> tab on the <span class="Bold">Wireless AP Load Groups</span> screen. On all other <span class="Bold">WLAN </span><span class="Bold">Assignment</span> tabs associated with the member AP radios, the radio checkbox associated with the member AP radios will be grayed out. When you remove a radio from a load group, the load group’s WLAN service will remain assigned to the radio, but you can now assign a different WLAN service to the radio.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1029275">Add Load Group Window</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029279">Load Group ID</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029281">Enter a unique name for this load group.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029283">Type</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029285">From the drop-down menu, select the type of load balancing to be </a>used for this load group. Options are:</div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029286">Client Balancing</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1029287">Radio Preference</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029289">Add</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029291">Click to add this new load group. The new load group is the </a>currently displayed load group in the Wireless AP Load Groups screen. </div>
+            <div class="CellBody"><a name="1029292">After you add the new load group, navigate to the Radio </a>Preference and WLAN Assignment tabs to assign radios and one or more WLAN services to the load group.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029294">Cancel</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1029296">Click to discard the new load group configuration</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading2"><a name="1029298">How Availability Affects Load Balancing</a></div>
+      <div class="Body"><a name="1006579">All radios assigned to a load group must belong to APs that are all controlled by the same </a>Enterasys Wireless Controller. If you have enabled availability configuration of a load group is only possible from the home controller where the load group was created. Load balancing will continue to operate if member APs fail over to the foreign controller as long as the WLAN service assignment remains the same. </div>
+      <div class="Body"><a name="1006581">To ensure that </a>load balancing works properly in availability, you should enable synchronization of the system configuration and the WLAN services used by the load group when you configure availability. If you do not enable synchronization, the radios on any AP that fails over may be removed from their assigned load groups. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Fastfailover.13.2.html#999892', '');" title="Availability">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Fastfailover.13.2.html#999892', '');" title="Availability">Configuring Availability Using the Availability Wizard</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Fastfailover.13.2.html#999892', '');" title="Availability">” </a>. </div>
+      <div class="Body"><a name="1006585">If you have not configured synchronization, in a failover situation you will be able to change the </a>load balance group’s WLAN service assignment from the <span class="Bold">VNS Configuration</span> screens and the <span class="Bold">Wireless AP's WLAN Assignment</span> screens on the foreign controller. </div>
+      <div class="N_Spacer"><a name="1006591">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1006588">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1006590">If you have configured synchronization, you cannot change the WLAN assignments from the </a>foreign controller. </div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="1006592">If you have not configured synchronization, you must configure the foreign controller to ensure </a>that all AP radios in the load balance group have the same WLAN services assigned before the AP fails over, as originally configured for the load group. If the WLAN services assigned do not match when an AP fails over, the affected AP radios will be removed from the load group. If you change the WLAN services to match after the AP fails over, the AP radios still will not be allowed to be in the load group. You must reconnect the AP to the home controller to have the radios become part of the load group again. </div>
+      <div class="Heading2"><a name="1006593">Load Balance Group Statistics</a></div>
+      <div class="Body"><a name="1006594">You can view load balance group statistics through the </a><span class="Bold">Active Wireless Load Groups</span> report. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Reports.17.06.html#999961', '');" title="Viewing Load Balance Group Statistics">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Reports.17.06.html#999961', '');" title="Viewing Load Balance Group Statistics">Viewing Load Balance Group Statistics</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Reports.17.06.html#999961', '');" title="Viewing Load Balance Group Statistics">” </a>. </div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

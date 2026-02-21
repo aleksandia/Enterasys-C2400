@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Defining Enterasys Wireless Assistant Administrators and Login Groups</title>
+    <link rel="StyleSheet" href="css/HWC_Ongoing.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_Ongoing.18.1.html#999875">Performing System Administration</a> : Defining Enterasys Wireless Assistant Administrators and Login Groups</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999875">Defining Enterasys Wireless Assistant Administrators and Login </a>Groups</div>
+      <div class="Body"><a name="999876">You can define the login user names and passwords for administrators that have access to the </a>Enterasys Wireless Assistant. You can also assign them to a login group — as full administrators, read-only administrators, or as GuestPortal managers. For each user added, you can define and modify a user ID and password. </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999880">Full administrators</a></span> — Users assigned to this login group have full administrator access rights on the Enterasys Wireless Controller. Full administrators can manage all aspects of the Enterasys Wireless Controller, including GuestPortal user accounts.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999887">Read-only administrators</a></span> — Users assigned to this login group have read-only access rights on the Enterasys Wireless Controller, including the GuestPortal user accounts.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999891">GuestPortal managers</a></span> — Users assigned to this login group can only manage GuestPortal user accounts. Any user who logs on to the Enterasys Wireless Controller and is assigned to this group can only access the <span class="Bold">GuestPortal Guest Administration</span> page of the Enterasys Wireless Assistant. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999903">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999900">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999902">When adding or modifying a user, note the following password character constraints:</a><br />• Allowed characters include A-Z a-z 0-9 ~!@#$%^&amp;*()_+|-=\{}[];&lt;&gt;?,.<br />• Characters not allowed include / ` ' " : and space is not valid.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading4"><a name="999907">To Add a Enterasys Wireless Controller Administrator to a Login Group:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999908">From the main menu, click </a><span class="Bold">Wireless Controller Configuration</span>. The <span class="Bold">Wireless Controller </span><span class="Bold">Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999909">In the left pane, click </a><span class="Bold">Login Management</span>. The <span class="Bold">Local Authentication </span><span class="I" style="font-weight: normal;">tab</span> is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999913"><img class="Default" src="images/login_management.jpg" width="461" height="319" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999914">In the </a><span class="Bold">Group</span> drop-down list, click one of the following:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999915">Full Administrator</a></span> — Users assigned to this login group have full administrator access rights on the Enterasys Wireless Controller. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Sub"><a name="999919">Full administrators can manage GuestPortal user accounts.</a></div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999920">Read-only Administrator</a></span> — Users assigned to this login group have read-only access rights on the Enterasys Wireless Controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Sub"><a name="999924">Read-only administrators have read access to the GuestPortal user accounts.</a></div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999925">GuestPortal Manager</a></span> — Users assigned to this login group can only manage GuestPortal user accounts. Any user who logs on to the Enterasys Wireless Controller and is assigned to this group can only access the <span class="Bold">GuestPortal Guest Administration</span> page of the Enterasys Wireless Assistant. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_guestportal_admin.19.01.html#1001128', '');" title="Working with GuestPortal Administration">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_guestportal_admin.19.01.html#1001128', '');" title="Working with GuestPortal Administration">Working with GuestPortal Administration</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_guestportal_admin.19.01.html#1001128', '');" title="Working with GuestPortal Administration">” </a>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999935">In the </a><span class="Bold">User ID </span>box, type the user ID for the new user. A user ID can only be used once, in only one category. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999936">In the </a><span class="Bold">Password</span> box, type the password for the new user.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><span class="Bold"><a name="999937">In the Confirm Password, re-type the password.</a></span> </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">7.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999938">Click </a><span class="Bold">Add User</span>. The new user is added to the appropriate login group list.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading4"><a name="999942">To Modify a Enterasys Wireless Controller Administrator’s Password:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999943">From the main menu, click </a><span class="Bold">Wireless Controller Configuration</span>. The <span class="Bold">Wireless Controller </span><span class="Bold">Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999944">In the left pane, click </a><span class="Bold">Login Management</span>. The <span class="Bold">Local Authentication </span><span class="I" style="font-weight: normal;">tab</span> is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999945">Click the user whose password you want to modify.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999946">In the </a><span class="Bold">Password</span> box, type the new password for the user.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><span class="Bold"><a name="999947">In the Confirm Password, re-type the new password</a></span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999948">To change the password, click </a><span class="Bold">Change Password</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading4"><a name="999952">To Remove a Enterasys Wireless Controller Administrator:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999953">From the main menu, click </a><span class="Bold">Wireless Controller Configuration</span>. The <span class="Bold">Wireless Controller </span><span class="Bold">Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999954">In the left pane, click </a><span class="Bold">Login Management</span>. The <span class="Bold">Local Authentication </span><span class="I" style="font-weight: normal;">tab</span> is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999955">Click the user you want to remove.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999956">Click </a><span class="Bold">Remove user</span>. The user is removed from the list.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

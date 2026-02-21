@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Mobility Overview</title>
+    <link rel="StyleSheet" href="css/HWC_Mobility.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_Mobility.14.1.html#999752">Configuring Mobility</a> : Mobility Overview</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999752">Mobility Overview</a></div>
+      <div class="Body"><a name="999759">The HiPath Wireless Controller, Access Points and Convergence Software system allows up to 12 </a>Enterasys Wireless Controllers on a network to discover each other and exchange information about a client session. This technique enables a wireless device user to roam seamlessly between different <span class="I">Wireless AP</span>s on different Enterasys Wireless Controllers. </div>
+      <div class="Body"><a name="999772">The solution introduces the concept of a mobility manager; one Enterasys Wireless Controller on </a>the network is designated as the <span class="Bold">mobility manager</span> and all others are designated as <span class="Bold">mobility </span><span class="Bold">agents</span>.</div>
+      <div class="Body"><a name="999774">The wireless device keeps the IP address, and the service assignments it received from its home </a>Enterasys Wireless Controller—the Enterasys Wireless Controller that it first connected to. The WLAN Service on each Enterasys Wireless Controller must have the same SSID and RF privacy parameter settings.</div>
+      <div class="Body"><a name="999784">You have two options for choosing the mobility manager:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999785">Rely on SLP with DHCP Option 78</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999786">Define at the agent the IP address of the mobility manager. By explicitly defining the IP </a>address, the agent and the mobility manager are able to find each other directly without using the SLP discovery mechanisms. Direct IP definition is recommended to provide tighter control of the registration steps for multi-domain installations.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999791">The Enterasys Wireless Controller designated as the mobility manager:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999792">Is explicitly identified as the manager for a specific mobility domain. Agents will connect to </a>this manager to establish a mobility domain.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999793">Defines at the agent the IP address of the mobility manager, which allows for the bypass of </a>SLP. Agents directly find and attempt to register with the mobility manager.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999794">Uses SLP, if this method is preferred, to register itself with the SLP Directory Agent as </a>SiemensNet.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999795">Defines the registration behavior for a multi-controller mobility domain set:</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999796">Open mode</a></span> — A new agent is automatically able to register itself with the mobility manager and immediately becomes part of the mobility domain</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999797">Secure mode</a></span> — The mobility manager does not allow a new agent to automatically register. Instead, the connection with the new agent is placed in pending state until the administrator approves the new device.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999798">Listens for connection attempts from mobility agents.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999799">Establishes connections and sends a message to the mobility agent specifying the heartbeat </a>interval, and the mobility manager's IP address if it receives a connection attempt from the agent.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999800">Sends regular heartbeat messages containing wireless device session changes and agent </a>changes to the mobility agents and waits for a returned update message</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999804">The Enterasys Wireless Controller designated as a mobility agent does the following:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999805">Uses SLP or a statically configured IP address to locate the mobility manager</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999806">Defines at the agent the IP address of the mobility manager, which allows for the bypass of </a>SLP. Agents directly find and attempt to register with the mobility manager.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999807">Attempts to establish a TCP/IP connection with the mobility manager</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999808">Sends updates, in response to the heartbeat message, on the wireless device users and the data </a>tunnels to the mobility manager. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999809">If a controller configured as the mobility manager is lost, the following occurs:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999810">Agent to agent connections remain active.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999811">Mobility agents continue to operate based on the mobility information last coordinated before </a>the manager link was lost. The mobility location list remains relatively unaffected by the controller failure. Only entries associated with the failed controller are cleared from the registration list, and users that have roamed from the manager controller to other agents are terminated and required to re-register as local users with the agent where they are currently located.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999812">The data link between active controllers remains active after the loss of a mobility manager</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999813">Mobility agents continue to use the last set of mobility location lists to service known users</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999814">Existing users remain in the mobility scenario, and if the users are known to the mobility </a>domain, they continue to be able to roam between connected controllers</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999815">New users become local at attaching controller</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999816">Roaming to another controller resets session</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999817">The mobility network that includes all the Enterasys Wireless Controllers and the Wireless APs is </a>called the <span class="Bold">Mobility Domain</span>.</div>
+      <div class="N_Spacer"><a name="999823">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999820">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999822">The mobility feature is not backward compatible. This means that all the Enterasys Wireless </a>Controllers in the mobility domain must be running the most recent Enterasys Wireless Convergence Software release.</div>
+          </td>
+        </tr>
+      </table>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

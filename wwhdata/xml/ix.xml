@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebWorksHelpIX version="5.0" xmlns="urn:WebWorks-Help-Index-Schema">
+  <g t="A" o="002">
+    <i t="accounting">
+      <i t="setup on a VNS">
+        <j l="53#1000313" />
+      </i>
+    </i>
+    <i t="ACS - Automatic Channel Selection">
+      <j l="27#1003251" />
+    </i>
+    <i t="adding">
+      <i t="Wireless AP manually">
+        <j l="26#1025837" />
+      </i>
+    </i>
+    <i t="Admission Control Thresholds">
+      <j l="57#999995" />
+    </i>
+    <i t="allow all or approved APs">
+      <i t="for availability setup">
+        <j l="85#999992" />
+      </i>
+    </i>
+    <i t="Analysis engine">
+      <i t="functions">
+        <j l="99#999813" />
+      </i>
+    </i>
+    <i t="ATPC - Auto Tx Power Control">
+      <j l="27#1003320" />
+    </i>
+    <i t="authentication">
+      <i t="MAC-based">
+        <j l="53#1000399" />
+      </i>
+      <i t="none on a VNS">
+        <j l="53#1000547" />
+      </i>
+      <i t="on a VNS for Captive Portal">
+        <j l="53#1000371" />
+      </i>
+      <i t="overview of types">
+        <j l="53#1000192" />
+      </i>
+    </i>
+    <i t="availability">
+      <j l="85#1000037" />
+    </i>
+  </g>
+  <g t="B" o="002">
+    <i t="branch office, static configuration of Wireless AP">
+      <j l="27#1004300" />
+    </i>
+  </g>
+  <g t="C" o="002">
+    <i t="call data records (CDRs)">
+      <j l="53#1000313" />
+    </i>
+    <i t="Captive Portal">
+      <i t="authentication on a VNS">
+        <j l="53#1000371" />
+      </i>
+      <i t="configuring internal, external Captive Portal">
+        <j l="53#1014533" />
+      </i>
+      <i t="non-authenticated filtering rules">
+        <j l="47#999845" />
+      </i>
+    </i>
+    <i t="configuring">
+      <i t="Captive Portal, internal, external">
+        <j l="53#1014533" />
+      </i>
+      <i t="static routes">
+        <j l="20#1000550" />
+      </i>
+    </i>
+    <i t="configuring filtering rules for filters in ssid network assignment">
+      <j l="47#1004836" />
+    </i>
+    <i t="configuring network time">
+      <j l="20#1001344" />
+    </i>
+    <i t="configuring network time using ntp">
+      <j l="20#1001398" />
+    </i>
+    <i t="configuring network time using system’s time">
+      <j l="20#1001381" />
+    </i>
+    <i t="configuring vlan tags for wireless aps">
+      <j l="28" />
+    </i>
+    <i t="controller">
+      <i t="availability overview">
+        <j l="14#1000636" />
+      </i>
+      <i t="define network time synchronization">
+        <j l="20#1001344" />
+      </i>
+      <i t="defined as mobility manager for mobility">
+        <j l="90" />
+      </i>
+      <i t="set up third-party APs">
+        <j l="93" />
+      </i>
+    </i>
+  </g>
+  <g t="D" o="002">
+    <i t="default filter">
+      <j l="47#1005852" />
+    </i>
+    <i t="disassociate a wireless client">
+      <j l="117#999756" />
+    </i>
+    <i t="discovery">
+      <i t="steps">
+        <j l="25#1000371" />
+      </i>
+      <i t="Wireless AP LED sequence">
+        <j l="25#1000533" />
+      </i>
+    </i>
+    <i t="displays">
+      <i t="client location by foreign HWC">
+        <j l="113" />
+      </i>
+      <i t="client location by home">
+        <j l="113" />
+      </i>
+      <i t="HWC tunnel traffic">
+        <j l="113" />
+      </i>
+      <i t="list of displays">
+        <j l="107" />
+      </i>
+      <i t="Wireless AP availability">
+        <j l="87#1000437" />
+      </i>
+      <i t="Wireless AP wired and wireless statistics">
+        <j l="110#999844" />
+      </i>
+    </i>
+    <i t="Domain Name Server (DNS)">
+      <i t="in discovery">
+        <j l="25#1000371" />
+      </i>
+    </i>
+    <i t="DRM - Dynamic Radio Management">
+      <j l="27#1003218" />
+    </i>
+    <i t="DSCP classifications">
+      <j l="54#1000870" />
+    </i>
+    <i t="Dynamic Host Configuration Protocol (DHCP)">
+      <i t="for mobility (VN Manager)">
+        <j l="90#999774" />
+      </i>
+      <i t="Option 78 in discovery">
+        <j l="25#1000371" />
+      </i>
+      <i t="required as part of solution">
+        <j l="13#999919" />
+      </i>
+    </i>
+  </g>
+  <g t="E" o="002">
+    <i t="exception filters">
+      <i t="on a VNS">
+        <j l="42#999963" />
+      </i>
+      <i t="port-based">
+        <j l="20#1000751" />
+      </i>
+    </i>
+    <i t="exclusions, IP address range on a VNS">
+      <j l="41#999899" />
+    </i>
+  </g>
+  <g t="F" o="002">
+    <i t="failover of a controller">
+      <i t="availability overview">
+        <j l="14#1000636" />
+      </i>
+    </i>
+    <i t="failover of a RADIUS server">
+      <j l="53#1000440" />
+    </i>
+    <i t="filtering">
+      <i t="default filter">
+        <j l="47#1005852" />
+      </i>
+      <i t="exception filter on a VNS">
+        <j l="42#999963" />
+      </i>
+      <i t="non-authenticated filter for Captive Portal">
+        <j l="47#999845" />
+      </i>
+      <i t="non-authenticated filtering rules, examples">
+        <j l="47#1003123" />
+      </i>
+      <i t="on a VNS for third-party APs">
+        <j l="96" />
+      </i>
+      <i t="port-based">
+        <j l="20#1000718" />
+      </i>
+      <i t="set filter ID values (RADIUS policy)">
+        <j l="47#999812" />
+      </i>
+    </i>
+    <i t="filtering rules for filters in ssid network assignment, configuring">
+      <j l="47#1004836" />
+    </i>
+    <i t="formatting conventions">
+      <j l="4" />
+    </i>
+    <i t="forwarding table report">
+      <j l="20#1000601" />
+    </i>
+    <i t="forwarding table, viewing">
+      <j l="20#1000595" />
+    </i>
+  </g>
+  <g t="G" o="002">
+    <i t="global settings">
+      <i t="for a VNS">
+        <j l="57#999825" />
+      </i>
+      <i t="RADIUS servers for authentication">
+        <j l="53#1000348" />
+        <j l="53#1000430" />
+      </i>
+    </i>
+  </g>
+  <g t="H" o="002">
+    <i t="heartbeat messages, in VN Manager feature">
+      <j l="90#999791" />
+    </i>
+  </g>
+  <g t="I" o="002">
+    <i t="IP address range on a VNS">
+      <j l="41#999899" />
+    </i>
+  </g>
+  <g t="L" o="002">
+    <i t="LED sequence">
+      <i t="in discovery">
+        <j l="25#1000533" />
+      </i>
+    </i>
+    <i t="LLDP">
+      <j l="27#1003029" />
+      <j l="28#1005421" />
+      <j l="28#1005615" />
+      <j l="28#1005829" />
+      <j l="28#1006023" />
+    </i>
+    <i t="login user name and password">
+      <j l="18#999946" />
+    </i>
+  </g>
+  <g t="M" o="002">
+    <i t="MAC-based authentication">
+      <j l="53#1000399" />
+    </i>
+    <i t="management port">
+      <i t="management traffic on data port">
+        <j l="20#1000463" />
+      </i>
+      <i t="port-based filtering">
+        <j l="20#1000718" />
+      </i>
+    </i>
+    <i t="management traffic">
+      <i t="enabling on a VNS">
+        <j l="40#999821" />
+      </i>
+    </i>
+    <i t="mobility">
+      <i t="mobility manager and mobility agent">
+        <j l="90" />
+      </i>
+      <i t="overview">
+        <j l="14#1000614" />
+      </i>
+    </i>
+    <i t="mobility manager">
+      <i t="defining a controller for mobility">
+        <j l="90" />
+      </i>
+    </i>
+    <i t="multicast">
+      <i t="for a VNS">
+        <j l="43#1000005" />
+      </i>
+    </i>
+  </g>
+  <g t="N" o="002">
+    <i t="network assignment">
+      <i t="VLAN">
+        <j l="13#1000068" />
+        <j l="14#1000407" />
+      </i>
+    </i>
+    <i t="network security, overview">
+      <j l="14#1000428" />
+    </i>
+    <i t="network time synchronization">
+      <j l="20#1001344" />
+    </i>
+    <i t="network time, configuring">
+      <j l="20#1001344" />
+    </i>
+    <i t="network time, configuring using ntp">
+      <j l="20#1001398" />
+    </i>
+    <i t="network time, configuring using system’s time">
+      <j l="20#1001381" />
+    </i>
+    <i t="next hop route for a VNS">
+      <j l="41#999933" />
+    </i>
+    <i t="non-authenticated filter for Captive Portal">
+      <j l="47#999845" />
+    </i>
+  </g>
+  <g t="O" o="002">
+    <i t="OSPF">
+      <i t="configuring">
+        <j l="20#1000611" />
+      </i>
+      <i t="linkstate report">
+        <j l="20#1000702" />
+      </i>
+      <i t="neighbor report">
+        <j l="20#1000700" />
+      </i>
+      <i t="on a VNS">
+        <j l="41#999933" />
+      </i>
+    </i>
+  </g>
+  <g t="P" o="002">
+    <i t="port">
+      <i t="port exception filters">
+        <j l="20#1000751" />
+      </i>
+    </i>
+    <i t="priority override">
+      <j l="54#1001163" />
+    </i>
+    <i t="privacy">
+      <i t="encryption methods supported">
+        <j l="14#1000437" />
+      </i>
+    </i>
+  </g>
+  <g t="Q" o="002">
+    <i t="QoS (Quality of Service)">
+      <j l="14#1000664" />
+      <j l="54#1001013" />
+      <j l="57#999995" />
+      <j l="130#998875" />
+      <j l="130#998987" />
+      <i t="admission control thresholds">
+        <j l="57#999982" />
+      </i>
+      <i t="advanced">
+        <j l="54#1000990" />
+      </i>
+      <i t="modes">
+        <j l="54#1001174" />
+      </i>
+      <i t="policy">
+        <j l="54" />
+      </i>
+    </i>
+  </g>
+  <g t="R" o="002">
+    <i t="radio">
+      <i t="channels">
+        <j l="27#1003957" />
+      </i>
+    </i>
+    <i t="Radio 1">
+      <j l="24#999929" />
+      <j l="24#999943" />
+      <j l="24#1000090" />
+      <j l="27#1003413" />
+      <j l="27#1003461" />
+      <j l="27#1003910" />
+      <j l="27#1003990" />
+    </i>
+    <i t="Radio 2">
+      <j l="24#999929" />
+      <j l="24#999943" />
+      <j l="24#1000090" />
+      <j l="27#1003415" />
+      <j l="27#1003639" />
+      <j l="27#1004134" />
+    </i>
+    <i t="radio settings">
+      <i t="view and configure">
+        <j l="27#1003190" />
+      </i>
+    </i>
+    <i t="RADIUS server">
+      <i t="for authentication">
+        <j l="53#1000348" />
+        <j l="53#1000430" />
+      </i>
+      <i t="for MAC-based authentication">
+        <j l="53#1000399" />
+      </i>
+      <i t="priority for redundancy">
+        <j l="53#1000440" />
+      </i>
+      <i t="RADIUS accounting">
+        <j l="53#1000313" />
+      </i>
+      <i t="RADIUS policy for a VNS">
+        <j l="47#999812" />
+      </i>
+      <i t="required as part of solution">
+        <j l="13#999919" />
+      </i>
+      <i t="VSAs in RADIUS message">
+        <j l="53#1000209" />
+      </i>
+    </i>
+    <i t="reboot Wireless AP">
+      <j l="36#1006806" />
+    </i>
+    <i t="registration">
+      <i t="settings for availability setup">
+        <j l="85#999992" />
+      </i>
+    </i>
+    <i t="reports">
+      <i t="AP inventory">
+        <j l="114" />
+      </i>
+      <i t="forwarding table">
+        <j l="20#1000601" />
+        <j l="114" />
+      </i>
+      <i t="list of displays">
+        <j l="107" />
+      </i>
+      <i t="OSPF linkstate">
+        <j l="20#1000702" />
+        <j l="114" />
+      </i>
+      <i t="OSPF neighbor">
+        <j l="20#1000700" />
+        <j l="114" />
+      </i>
+    </i>
+    <i t="rogue detection, Mitigator feature">
+      <j l="102#999969" />
+    </i>
+    <i t="routing">
+      <i t="configuring OSPF on data port">
+        <j l="20#1000611" />
+      </i>
+      <i t="configuring static routes">
+        <j l="20#1000550" />
+      </i>
+      <i t="next hop route on a VNS">
+        <j l="41#999933" />
+      </i>
+      <i t="overview">
+        <j l="14#1000599" />
+      </i>
+    </i>
+    <i t="routing table">
+      <i t="viewing">
+        <j l="20#1000601" />
+      </i>
+    </i>
+  </g>
+  <g t="S" o="002">
+    <i t="scan results, Mitigator feature">
+      <j l="102#999969" />
+    </i>
+    <i t="service class">
+      <j l="54#1001012" />
+    </i>
+    <i t="Service Location Protocol (SLP)">
+      <i t="for mobility (VN Manager)">
+        <j l="90#999774" />
+      </i>
+      <i t="in discovery">
+        <j l="25#1000371" />
+      </i>
+      <i t="required as part of solution">
+        <j l="13#999919" />
+      </i>
+      <i t="view slpdump tool report">
+        <j l="88" />
+      </i>
+    </i>
+    <i t="set up for a VNS">
+      <j l="93" />
+    </i>
+    <i t="software">
+      <i t="maintenance of Wireless AP software">
+        <j l="36#1006806" />
+      </i>
+    </i>
+    <i t="static configuration of Wireless AP">
+      <j l="27#1004300" />
+    </i>
+    <i t="static routes">
+      <i t="configuring">
+        <j l="20#1000550" />
+      </i>
+      <i t="viewing forwarding table report">
+        <j l="20#1000601" />
+      </i>
+    </i>
+  </g>
+  <g t="T" o="002">
+    <i t="third-party APs">
+      <j l="93" />
+      <i t="defining a VNS for">
+        <j l="50" />
+      </i>
+    </i>
+    <i t="Type of Service (ToS/DSCP)">
+      <i t="on a VNS">
+        <j l="54#1001017" />
+      </i>
+      <i t="Quality of Service">
+        <j l="14#1000664" />
+      </i>
+    </i>
+  </g>
+  <g t="U" o="002">
+    <i t="user name and password for login">
+      <j l="18#999946" />
+    </i>
+  </g>
+  <g t="V" o="002">
+    <i t="vendor specific attributes (VSA)">
+      <i t="in RADIUS message">
+        <j l="53#1000209" />
+      </i>
+    </i>
+    <i t="viewing forwarding table">
+      <j l="20#1000595" />
+    </i>
+    <i t="Virtual Network Services (VNS)">
+      <i t="authentication by Captive Portal">
+        <j l="53#1000371" />
+      </i>
+      <i t="global settings">
+        <j l="57#999825" />
+      </i>
+      <i t="multicast">
+        <j l="43#1000005" />
+      </i>
+      <i t="set up for VoIP">
+        <j l="54#1001012" />
+      </i>
+    </i>
+    <i t="VLAN">
+      <j l="130#999013" />
+      <i t="configuration">
+        <j l="41#999861" />
+        <j l="54#1001168" />
+        <j l="54#1001485" />
+      </i>
+    </i>
+    <i t="vlan tags for wireless aps, configuring">
+      <j l="28" />
+    </i>
+    <i t="Voice-over-IP (VoIP)">
+      <i t="define multicast groups on a VNS">
+        <j l="43#1000005" />
+      </i>
+      <i t="set up a VNS for">
+        <j l="54#1001012" />
+      </i>
+    </i>
+  </g>
+  <g t="W" o="002">
+    <i t="WDS">
+      <i t="deployment">
+        <j l="72" />
+        <j l="82" />
+      </i>
+      <i t="examples of deployment">
+        <j l="69" />
+        <j l="79" />
+      </i>
+      <i t="overview">
+        <j l="65#1002780" />
+        <j l="75#1002320" />
+      </i>
+      <i t="simple configuration">
+        <j l="66" />
+        <j l="76" />
+      </i>
+      <i t="vns">
+        <j l="70" />
+        <j l="80" />
+      </i>
+      <i t="wireless bridge configuration">
+        <j l="68" />
+        <j l="78" />
+      </i>
+      <i t="wireless repeater configuration">
+        <j l="67" />
+        <j l="77" />
+      </i>
+    </i>
+    <i t="Wi-Fi Multimedia (WMM)">
+      <i t="on a VNS">
+        <j l="54#1001017" />
+      </i>
+      <i t="Quality of Service">
+        <j l="14#1000664" />
+      </i>
+    </i>
+    <i t="Wired Equivalent Privacy (WEP)">
+      <i t="static for Captive Portal">
+        <j l="52#1000097" />
+      </i>
+    </i>
+    <i t="Wireless Advanced Services">
+      <j l="35#1010537" />
+    </i>
+    <i t="Wireless AP">
+      <i t="802.1x">
+        <j l="28#1004605" />
+        <i t="credentials">
+          <j l="28#1004960" />
+        </i>
+        <i t="EAP-TLS">
+          <j l="28#1004664" />
+          <j l="28#1004783" />
+        </i>
+        <i t="multi-edit">
+          <j l="28#1005066" />
+        </i>
+        <i t="PEAP">
+          <j l="28#1004659" />
+          <j l="28#1004691" />
+        </i>
+      </i>
+      <i t="adding for availability setup">
+        <j l="85#999992" />
+      </i>
+      <i t="adding manually">
+        <j l="26#1025837" />
+      </i>
+      <i t="client disassociate">
+        <j l="117#999756" />
+      </i>
+      <i t="default configuration">
+        <j l="25#1000514" />
+        <j l="28#1005292" />
+        <j l="29" />
+        <j l="30#1006254" />
+        <j l="31#1006298" />
+        <j l="85#999828" />
+        <j l="85#1000012" />
+        <i t="copy to defaults">
+          <j l="30#1006254" />
+        </i>
+      </i>
+      <i t="LED sequence in discovery">
+        <j l="25#1000533" />
+      </i>
+      <i t="maintenance and reboot">
+        <j l="36#1006806" />
+      </i>
+      <i t="radios">
+        <j l="27#1003190" />
+      </i>
+      <i t="sensor">
+        <j l="27#1003072" />
+        <j l="35" />
+        <j l="36#1006848" />
+      </i>
+      <i t="static configuration">
+        <j l="27#1004300" />
+      </i>
+      <i t="view statistics">
+        <j l="110#999844" />
+      </i>
+    </i>
+  </g>
+</WebWorksHelpIX>

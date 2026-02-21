@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>High Level VNS Configuration Flow</title>
+    <link rel="StyleSheet" href="css/HWC_VNSConfiguration.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_VNSConfiguration.10.1.html#999767">Configuring a VNS</a> : High Level VNS Configuration Flow</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999767">High Level VNS Configuration Flow</a></div>
+      <div class="Body"><a name="999768">Setting up a VNS defines a binding between a default policy specified for wireless users and an </a>associated WLAN Service set, as shown in <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.2.html#999774', '');" title="High Level VNS Configuration Flow">Figure&nbsp;7‑1</a></span> below.</div>
+      <div class="Body"><a name="999772">There are conceptually hierarchical dependencies on the configuration elements of a VNS. </a>However, the provisioning framework is flexible enough that you may select an existing dependent element or create one on the fly. Therefore, each element can be provisioned independently (WLAN services, Topologies, and Policies). For service activation, all the pieces will need to be in place, or defined during VNS configuration.</div>
+      <div class="FigureTitle">Figure 7‑1&nbsp; <a name="999774">VNS Configuration Flow</a></div>
+      <div class="N_Spacer_003aFigure"><a name="999778"><img class="Default" src="images/vns_config_flow.jpg" width="432" height="155" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body"><a name="999779">You can use the </a><span class="Bold">VNS Creation Wizard</span> to guide you through the necessary steps to create a virtual network service (and the necessary subcomponents during the process). The end result is a fully resolved set of elements and an active service.</div>
+      <div class="Body"><a name="999780">The recommended order of configuration events is:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999781">Before you begin, draft out the type of services the system is expected to provide — wireless </a>services, encryption types, infrastructure mapping (VLANs), and connectivity points (switch ports). Switch port VLAN configuration/trunks must match the controller's.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999782">Set up basic controller services such as NTP, Routing, DNS, and RADIUS Servers, using one of </a>the following methods:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999783">Run the </a><span class="Bold">Basic Configuration Wizard</span>, or</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999784">Manually define the necessary infrastructure components such as RADIUS Servers. </a>RADIUS Servers are defined via the VNS Configuration &gt; Global &gt; Authentication tab.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999785">Define Topologies. Topologies represent the controller’s points of network attachment. </a>Therefore, VLANs and port assignments need to be coordinated with the corresponding switch ports.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999786">Define Policies. Policies are typically bound to Topologies. Policy application assigns user </a>traffic to the corresponding network point of attachment.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999787">Policies define mobile user access rights by filtering.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999788">Polices reference the mobile user's traffic rate control profiles. </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999789">Define the WLAN Service.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999790">Define SSID and privacy settings for the wireless link. </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999791">Select the set of APs and Radios on which the service is present.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999792">Configure the method of credential authentication for wireless users (None, Internal CP, </a>External CP, GuestPortal, 802.1x[EAP]). </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999793">Create a </a><span class="Bold">VNS</span> that binds the <span class="Bold">WLAN Service</span> to the <span class="Bold">Policy</span> that will be used for default assignment upon user network attachment. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999794">The VNS configuration page in turn allows for in-place creation of any dependencies it may </a>require. For example:</div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999795">Create a new WLAN Service.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999796">Create a new Policy.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999797">Create a new Topology.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999798">Create new ingress and egress rate control policies.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading2"><a name="999799">Controller Defaults</a></div>
+      <div class="Body"><a name="999803">The default shipping </a>Enterasys Wireless Controller configuration does not include any pre-configured WLAN Services, VNSs, or Policies.</div>
+      <div class="Body"><a name="999807">The </a>Enterasys Wireless Controller system does ship with Topology entities representing each of it's physical interfaces, plus an admin interface.</div>
+      <div class="Body"><a name="999808">There are, however, global default settings corresponding to:</a></div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999809">A Default Topology named “Bridged @ AP Untagged”</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999810">An “Unlimited” Rate Control Profile</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999811">A Filter Definition of “Deny all” </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999812">These entities are simply placeholders for Policy completion, in case policies are incompletely </a>defined. For example, a Policy may be defined as “no-change” for Topology assignment. </div>
+      <div class="Body"><a name="999813">If an incomplete Policy is assigned as the default for a VNS / WLAN Service (wireless port), the </a>incomplete Policy needs to be fully qualified, at which point the missing values are picked from the Default Global Policy definitions, and the resulting policy is applied as default.</div>
+      <div class="N_Spacer"><a name="999819">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999816">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999818">You can edit the attributes of the Default Global Policy (in the VNS &gt; Globals tab) to any other </a>parameters of your choosing (for example, any other topology, more permissive filter sets, more restrictive Rate Control profile).</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999820">It is possible to define a Default Global Policy to refer to a specific Topology (for example, </a>Topology_VLAN), and then configure every other Policy’s topology simply as “No-change.” This will cause the default assignment to Topology_VLAN, so that all user traffic, regardless of which policy they're currently using (with different access rights, different rate controls) will be carried through the same VLAN. </div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

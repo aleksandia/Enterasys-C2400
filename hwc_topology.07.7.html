@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Multicast Filtering</title>
+    <link rel="StyleSheet" href="css/hwc_topology.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="hwc_topology.07.1.html#1000003">Configuring Topologies</a> : Multicast Filtering</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="1000003">Multicast Filtering</a></div>
+      <div class="Body"><a name="1000005">A mechanism that supports multicast traffic can be enabled as part of a topology definition. This </a>mechanism is provided to support the demands of VoIP and IPTV network traffic, while still providing the network access control.</div>
+      <div class="N_Spacer"><a name="1000011">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000008">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000010">To use the mobility feature with this topology, you must select the </a><span class="Bold">Enable Multicast Support </span>checkbox for the data port.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="1000012">Define a list of multicast groups whose traffic is allowed to be forwarded to and from the VNS </a>using this topology. The default behavior is to drop the packets. For each group defined, you can enable Multicast Replication by group.</div>
+      <div class="N_Spacer"><a name="1000021">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000015">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000017">Before enabling multicast filters and depending on the topology, you may need to define </a>which physical interface to use for multicast relay. Define the multicast port on the <span class="Bold">IP Addresses</span> tab. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1000371', '');" title="Configuring the Enterasys Wireless Controller for the First Time">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1000371', '');" title="Configuring the Enterasys Wireless Controller for the First Time">Setting Up the Data Ports</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1000371', '');" title="Configuring the Enterasys Wireless Controller for the First Time">” </a>. </div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading4"><a name="1000022">To Enable Multicast for a Topology:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="1000023">On the </a><span class="Bold">Topology</span> page, click the <span class="Bold">Multicast Filters</span> tab.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000027"><img class="Default" src="images/VNS_aaamulticast.jpg" width="458" height="324" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000028">To enable the multicast function, select </a><span class="Bold">Enable Multicast Support</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000029">Define the multicast groups by selecting one of the radio buttons:</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1000030">IP Group</a></span> — Type the IP address range. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1000031">Defined groups</a></span> — Click from the drop-down list.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000032">Click </a><span class="Bold">Add</span>. The group is added to the list above.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000033">To enable the wireless multicast replication for this group, select the corresponding </a><span class="Bold">Wireless </span><span class="Bold">Replication</span> checkbox.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000034">To modify the priority of the multicast groups, click the group row, and then click the </a><span class="Bold">Up</span> or <span class="Bold">Down</span> buttons.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1000035">A Deny All rule is automatically added as the last rule, IP = *.*.*.* and the </a><span class="Bold">Wireless </span><span class="Bold">Replication</span> checkbox is not selected. This rule ensures that all other traffic is dropped.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">7.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000036">To save your changes, click </a><span class="Bold">Save</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000042">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000039">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000041">The multicast packet size should not exceed 1450 bytes.</a></div>
+          </td>
+        </tr>
+      </table>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

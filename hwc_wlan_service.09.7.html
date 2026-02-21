@@ -1,0 +1,1835 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Configuring the QoS Policy</title>
+    <link rel="StyleSheet" href="css/hwc_wlan_service.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="hwc_wlan_service.09.1.html#1000841">Configuring WLAN Services</a> : Configuring the QoS Policy</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="1000841">C</a>onfiguring the QoS Policy</div>
+      <div class="Body"><a name="1000842">The following is an overview of the steps involved in configuring the QoS for WLAN Services.</a></div>
+      <div class="Heading4"><a name="1000843">Step One — Define the QoS Mode for the Service:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000844">Legacy</a></span> — Enables DL (downlink) classification for all clients</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000845">WMM</a></span>:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000846">Enables WMM support</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000847">Enables DL classification for WMM clients</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000848">Enables UL (uplink) classification in WMM clients</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000849">802.11e</a></span>: </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000850">Enables 802.11e support</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000851">Enables DL classification for 802.11e clients</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000852">Enables UL classification in 802.11e clients</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1000853">WMM and 802.11e are similar but, they use different signaling (same as WPA and WPA2).</a></div>
+      <div class="Body" style="color: #000000; font-size: 10.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1000854">Step two — Enable Turbo Voice:</a></span></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000855">Ensures traffic is optimized for voice performance and capacity</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000856">Can be enabled or disabled on individual WLAN Services</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000857">If Turbo Voice is enabled, together with QoS modes </a><span class="Bold">Legacy</span>, <span class="Bold">WMM</span>, or <span class="Bold">802.11e</span>, DL voice traffic is sent via Turbo Voice queue instead of voice queue. A separate turbo voice queue allows for some VNSs to use the Turbo Voice parameters for voice traffic, while other VNSs use the voice parameters for voice traffic.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000858">If WMM mode is also enabled, WMM clients use Turbo Voice-like contention parameters </a>for UL voice traffic.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000859">If 802.11e mode is also enabled, 802.11e clients use Turbo Voice-like contention parameters </a>for UL voice traffic.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000868">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000862">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000867">The </a>Wireless 802.11n AP does not support the Turbo Voice option.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading4"><a name="1000870">Step 3 — Define the DSCP and Service Class Classifications:</a></div>
+      <div class="Body"><a name="1000871">All 64 DSCP code-points are supported. The IETF defined codes are listed by name and code. Un-</a>defined codes are listed by code. The following is the default DSCP service class classification (where SC is Service Class and UP is User Priority):</div>
+      <div class="N_Spacer"><a name="1000981">&nbsp;</a></div>
+      <table class="" style="margin-bottom: 6.0pt; margin-left: 0pt; margin-right: 0pt; margin-top: 7.0pt; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; text-align: left; width: 431.99856pt;" summary="">
+        <caption></caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 65.178pt;">
+            <div class="CellHeading"><a name="1000874">DSCP</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 72.85608pt;">
+            <div class="CellHeading"><a name="1000876">SC/UP</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 73.49112pt;">
+            <div class="CellHeading"><a name="1000878">DSCP</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 73.49112pt;">
+            <div class="CellHeading"><a name="1000880">SC/UP</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 73.49112pt;">
+            <div class="CellHeading"><a name="1000882">DSCP</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: bottom; width: 73.49112pt;">
+            <div class="CellHeading"><a name="1000884">SC/UP</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000886">CS0/DE</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000888">2/0</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000890">AF11</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000892">2/0</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000894">AF33</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000896">4/4</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000898">CS1</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000900">0/1</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000902">AF12</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000904">2/0</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000906">AF41</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000908">5/5</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000910">CS2</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000912">1/2</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000914">AF13</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000916">2/0</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000918">AF42</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000920">5/5</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000922">CS3</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000924">3/3</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000926">AF21</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000928">3/3</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000930">AF43</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000932">5/5</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000934">CS4</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000936">4/4</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000938">AF22</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000940">3/3</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000942">EF</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000944">6/6</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000946">CS5</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000948">5/5</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000950">AF23</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000952">3/3</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000954">Others</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000956">0/1</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000958">CS6 </a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000960">6/6</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000962">AF31</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000964">4/4</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000966">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000968">&nbsp;</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000970">CS7</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000972">7/7</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000974">AF32</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000976">4/4</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000978">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 2pt; padding-left: 3pt; padding-right: 3pt; padding-top: 5pt; vertical-align: top;">
+            <div class="CellBody"><a name="1000980">&nbsp;</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading4"><a name="1000982">Step 4 — If Preferred Instead of DSCP Classification, Enable Priority Override:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000983">Click the applicable service class and implicitly desired UP</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000984">Updates UP in user packet</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000985">Updates UP for WASSP frame (if field exists) sent by AP</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000986">Select the desired DSCP</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000987">Updates DSCP for WASSP frames sent by AP</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000988">Does not change DSCP in user packet</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading4"><a name="1000990">Step 5 — Configure the Advanced Wireless QoS:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000991">Enable the </a><span class="Bold">Unscheduled Automatic Power Save Delivery</span> (U-APSD) feature </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000992">Works in conjunction with WMM and/or 802.11e, and it is automatically disabled if both </a>WMM and 802.11e are disabled</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading4"><a name="1000993">Step 6 — Configure Global Admission Control:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000994">Enable admission control. Admission control protects admitted traffic against new bandwidth </a>demands. Admission control is available for Voice and Video.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000995">If admission control is enabled, you can configure the UL and DL policer action. </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000996">The UL and DL policers act as enforcement of a traffic management system. Depending on the </a>TSPEC negotiation per traffic class, Voice and Video, you can configure what actions the Wireless AP takes when admitted traffic has violated its TSPEC.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1001000">You can configure the UL and DL policers per VNS</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1001001">TSPEC statistics can be viewed in the </a><span class="Bold">Admission Control Statistics by Wireless AP</span> display. For more information, see <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Reports.17.01.html#999739', '');" title="Working with Reports and Displays">Chapter&nbsp;14</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Reports.17.01.html#999739', '');" title="Working with Reports and Displays">, </a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Reports.17.01.html#999739', '');" title="Working with Reports and Displays">Working with Reports and Displays</a></span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading4"><a name="1001005">Step 7 — Apply Bandwidth Control Profile</a></div>
+      <div class="Body"><a name="1001006">Select the Bandwidth Control Profile that you want to apply to the VNS. The Bandwidth Control </a>Profiles ensure that no single user on any VNS is able to consume disproportionate amount of bandwidth. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.3.html#1000012', '');" title="VNS Global Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.3.html#1000012', '');" title="VNS Global Settings">Working with Bandwidth Control Profiles</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.3.html#1000012', '');" title="VNS Global Settings">” </a>.</div>
+      <div class="Heading2"><a name="1001012">Defining Priority Level and Service Class</a></div>
+      <div class="Body"><a name="1001013">Voice over Internet Protocol (VoIP) using 802.11 wireless local area networks are enabling the </a>integration of internet telephony technology on wireless networks. Various issues including Quality-of-Service (QoS), call control, network capacity, and network architecture are factors in VoIP over 802.11 WLANs.</div>
+      <div class="Body"><a name="1001015">Wireless voice data requires a constant transmission rate and must be delivered within a time </a>limit. This type of data is called <span class="I">isochronous</span> data. This requirement for isochronous data is in contradiction to the concepts in the 802.11 standard that allow for data packets to wait their turn to avoid data collisions. Regular traffic on a wireless network is an <span class="I">asynchronous</span> process in which data streams are broken up by random intervals.</div>
+      <div class="Body"><a name="1001017">To reconcile the needs of isochronous data, mechanisms are added to the network that give voice </a>data traffic or another traffic type priority over all other traffic, and allow for continuous transmission of data.</div>
+      <div class="Body"><a name="1001021">To provide better network traffic flow, the </a>Controller, Access Points and Convergence Software provides advanced Quality of Service (QoS) management. These management techniques include:</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1001022">WMM (Wi-Fi Multimedia)</a></span> — Enabled on individual <span class="I">WLAN Services</span>, is a standard that provides multimedia enhancements that improve the user experience for audio, video, and voice applications. WMM is part of the 802.11e standard for QoS.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1001023">IP ToS (Type of Service) or DSCP (Diffserv Codepoint)</a></span> — The ToS/DSCP field in the IP header of a frame is used to indicate the priority and Quality of Service for each frame. The IP TOS and/or DSCP is maintained within CTP (CAPWAP Tunneling Protocol) by copying the user IP QoS information to the CTP header—this is referred to as Adaptive QoS. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading2"><a name="1001024">Defining the Service Class </a></div>
+      <div class="Body"><a name="1001025">Service class is determined by the combination of the following operations:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1001026">The class of treatment given to a packet. For example, queuing or per hop behavior (PHB).</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1001027">The packet marking of the output packets (user traffic and/or transport).</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1022265">&nbsp;</a></div>
+      <table class="N2column" style="text-align: left; width: 430.22736pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 6‑9&nbsp;<a name="1022272">Service classes</a></div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 232.78896pt;">
+            <div class="CellHeading"><a name="1022353">Service class name (number)</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 197.4384pt;">
+            <div class="CellHeading"><a name="1022355">Priority level</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022357">Network Control (7)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022359">7 (highest priority)</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022361">Premium (Voice) (6)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022363">6</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022365">Platinum (video) (5)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022367">5</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022369">Gold (4)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022371">4</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022373">Silver (3)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022375">3</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022377">Bronze (2)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022379">2</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022381">Best Effort (1)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022383">1</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022385">Background (0)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022387">0 (lowest priority)</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="N_Spacer"><a name="1001065">&nbsp;</a></div>
+      <div class="Body"><a name="1001067">The service class is equivalent to the 802.1D UP (user priority)</a>.</div>
+      <table class="N2column" style="text-align: left; width: 401.53896pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 6‑10&nbsp;<a name="1022027">Relationship between service class and 802.1D UP</a></div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 113.53896pt;">
+            <div class="CellHeading"><a name="1022144">SC name</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 72pt;">
+            <div class="CellHeading"><a name="1022146">SC Value</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 72pt;">
+            <div class="CellHeading"><a name="1022148">802.1d UP</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 72pt;">
+            <div class="CellHeading"><a name="1022150">AC</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 72pt;">
+            <div class="CellHeading"><a name="1022152">Queue</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022154">Network Control</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022156">7</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022158">7</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022160">VO</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022162">VO or TVO</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022164">Premium (voice)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022166">6</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022168">6</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022170">VO</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022172">VO or TVO</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022174">Platinum (video)</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022176">5</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022178">5</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022180">VI</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022182">VI</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022184">Gold</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022186">4</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022188">4</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022190">VI</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022192">VI</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022194">Silver</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022196">3</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022198">3</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022200">BE</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022202">BE</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022204">Bronze</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022206">2</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022208">0</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022210">BE</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022212">BE</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022214">Best Effort</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022216">1</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022218">2</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022220">BK</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022222">BK</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022224">Background</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022226">0</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022228">1</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022230">BK</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1022232">BK</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="N_Spacer"><a name="1001159">&nbsp;</a></div>
+      <div class="Heading2"><a name="1001163">Configuring the Priority Override </a></div>
+      <div class="Body"><a name="1001164">Priority override allows you to define and force the traffic to a desired priority level. Priority </a>override can be used with any combination, as displayed in <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wlan_service.09.7.html#1022027', '');" title="Configuring the QoS Policy">Table&nbsp;6‑10</a></span>. You can configure the service class and the DSCP values. </div>
+      <div class="Body"><a name="1001168">When </a><span class="Bold">Priority Override</span> is enabled, the configured service class overrides the queue selection in the downlink and uplink direction, the 802.1P UP for the VLAN tagged Ethernet packets, and the UP for the wireless QoS packets (WMM or 802.11e) according to the mapping in <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wlan_service.09.7.html#1022272', '');" title="Configuring the QoS Policy">Table&nbsp;6‑9</a></span>. If <span class="Bold">Priority Override</span> is enabled and the VNS is not locally bridged, the configured DSCP value is used to tag the IP header of the encapsulated packets. The AP does not override the DSCP in the IP header of the user packet. </div>
+      <div class="Heading2"><a name="1001174">QoS Mod</a>es</div>
+      <div class="Body"><a name="1001175">You can enable the following Qos modes for a WLAN Service:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1001176">Legacy</a></span> — If enabled, the AP will classify and prioritize the downlink traffic for all clients according to the same rules.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1001177">WMM</a></span> — If enabled, the AP will accept WMM client associations, and will classify and prioritize the downlink traffic for all WMM clients. WMM clients will also classify and prioritize the uplink traffic.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1001178">802.11e</a></span> — If enabled, the AP will accept WMM client associations, and will classify and prioritize the downlink traffic for all 802.11e clients. The 802.11e clients will also classify and prioritize the uplink traffic.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1001179">Turbo Voice</a></span> — If any of the above QoS modes are enabled, the Turbo Voice mode is available. If enabled, all the downlink traffic that is classified to the Voice (VO) AC and belongs to that VNS is transmitted by the AP via a queue called Turbo Voice (TVO) instead of the normal Voice (VO) queue. The TVO queue is tailored in terms of contention parameters and number of retries to maximize voice quality and voice capacity.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="1001180">All combinations of the three modes are valid. The following table summarizes all possible </a>combinations:</div>
+      <table class="N2column" style="text-align: left; width: 433.9764pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 6‑11&nbsp;<a name="1022947">QoS mode combinations</a></div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 91.81224pt;">
+            <div class="CellHeading"><a name="1022965">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 90.16416pt;">
+            <div class="CellHeading"><a name="1022967">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 36pt;">
+            <div class="CellHeading"><a name="1022969">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 36pt;">
+            <div class="CellHeading"><a name="1022971">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 36pt;">
+            <div class="CellHeading"><a name="1022973">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 36pt;">
+            <div class="CellHeading"><a name="1022975">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 36pt;">
+            <div class="CellHeading"><a name="1022977">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 36pt;">
+            <div class="CellHeading"><a name="1022979">&nbsp;</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 36pt;">
+            <div class="CellHeading"><a name="1022981">&nbsp;</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" rowspan="3">
+            <div class="CellBody"><a name="1023207">&nbsp;</a></div>
+            <div class="CellBody"><a name="1023208">Configuration</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023210">Legacy mode</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023212">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023214">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023216">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023218">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023220">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023222">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023224">x</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023228">WMM mode</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023230">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023232">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023234">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023236">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023238">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023240">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023242">x</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023246">802.11e mode</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023248">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023250">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023252">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023254">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023256">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023258">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023260">x</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" rowspan="6">
+            <div class="CellBody"><a name="1023262">&nbsp;</a></div>
+            <div class="CellBody"><a name="1023263">&nbsp;</a></div>
+            <div class="CellBody"><a name="1023264">Traffic that is </a>classified and prioritized</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023266">To legacy client</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023268">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023270">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023272">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023274">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023276">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023278">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023280">x</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023284">From legacy client</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023286">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023288">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023290">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023292">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023294">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023296">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023298">&nbsp;</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023302">To WMM client</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023304">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023306">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023308">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023310">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023312">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023314">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023316">x</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023320">From WMM client</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023322">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023324">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023326">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023328">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023330">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023332">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023334">x</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023338">To 802.11e client</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023340">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023342">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023344">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023346">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023348">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023350">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023352">x</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023356">From 802.11e client</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023358">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023360">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023362">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023364">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023366">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023368">x</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023370">x</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="1001350">The APs are capable of supporting 5 queues. The queues are implemented per radio. For example, </a>5 queues per radio. The queues are:</div>
+      <table class="N2column" style="text-align: left; width: 432.47736000000003pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 6‑12&nbsp;<a name="1023420">Queues</a></div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 162.28872pt;">
+            <div class="CellHeading"><a name="1023455">Queue Name</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 270.18864pt;">
+            <div class="CellHeading"><a name="1023457">Purpose</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023459">AC_VO</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023461">Voice</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023463">AC_VI</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023465">Video</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023467">AC_BK</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023469">Background</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023471">AC_BE</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023473">Best Effort</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023475">AC_TVO</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023477">Turbo Voice</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="N_Spacer"><a name="1001376">&nbsp;</a></div>
+      <div class="Body"><a name="1001381">The </a>Enterasys Wireless Controller supports the definition of 8 levels of user priority (UP). These priority levels are mapped at the AP to the best appropriate access class. Of the 8 levels of user priority, 6 are considered low priority levels and 2 are considered high priority levels.</div>
+      <div class="Body"><a name="1001382">WMM clients have the same 4 AC queues. WMM clients will classify the traffic and use these </a>queues when they are associated with a WMM-enabled AP. WMM clients will behave like non‑WMM clients—map all traffic to the Best Effort (BE) queue—when not associated with WMM-enabled AP.</div>
+      <div class="Body"><a name="1001383">The prioritization of the traffic on the downstream (for example, from wired to wireless) and on </a>the upstream (for example, from wireless to wired) is dictated by the configuration of the WLAN Service and the QoS tagging within the packets, as set by the wireless devices and the host devices on the wired network. </div>
+      <div class="Body"><a name="1001384">Both Layer 3 tagging (DSCP) and Layer 2 (802.1d) tagging are supported, and the mapping is </a>conformant with the WMM specification. If both L2 and L3 priority tags are available, then both are taken into account and the chosen AC is the highest resulting from L2. If only one of the priority tags is present, it is used to select the queue. If none is present, the default queue AC_BE is chosen.</div>
+      <div class="N_Spacer"><a name="1001390">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1001387">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1001389">If the wireless packets to be transmitted must include the L2 priority (send to a WMM client </a>from a WMM-enabled AP), the outbound L2 priority is copied from the inbound L2 priority if available, or it is inferred from the L3 priority using the above table if the L2 inbound priority is missing.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="N_Spacer"><a name="1001452">.</a></div>
+      <table class="N2column" style="text-align: left; width: 433.5012pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 6‑13&nbsp;<a name="1023529">Traffic Prioritization</a></div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 104.0004pt;">
+            <div class="CellHeading"><a name="1023603">VNS type</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 104.0004pt;">
+            <div class="CellHeading"><a name="1023605">Packet Source</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 104.0004pt;">
+            <div class="CellHeading"><a name="1023607">Packet type</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 60.75pt;">
+            <div class="CellHeading"><a name="1023609">L2</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 60.75pt;">
+            <div class="CellHeading"><a name="1023611">L3</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023613">Tunneled</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023615">Wired</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023617">Untagged</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023619">No</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023621">Yes</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023623">Branch</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023625">Wired</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023627">VLAN tagged</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023629">Yes</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023631">Yes</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023633">Branch</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023635">Wired</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023637">Untagged</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023639">No</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023641">Yes</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023643">Branch or Tunneled</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023645">Wireless</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023647">WMM</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023649">Yes</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023651">Yes</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023653">Branch or Tunneled</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023655">Wireless</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023657">non</a>‑WMM</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023659">No</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1023661">Yes</a></div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading4"><a name="1001455">T</a>o Configure QoS Policy:</div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="1001456">From the main menu, click </a><span class="Bold">Virtual Network Configuration</span>. The <span class="Bold">Virtual Network </span><span class="Bold">Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001457">In the left pane expand the </a><span class="Bold">WLAN Services</span> pane, then<span class="Bold"> </span>click the WLAN Service. The <span class="Bold">WLAN </span><span class="Bold">Services </span>configuration page is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001458">Click the </a><span class="Bold">QoS</span> tab.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1001462"><img class="Default" src="images/vns_configuration_qos_wmm.jpg" width="461" height="326" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001463">From the </a><span class="Bold">Wireless QoS</span> list, do the following:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001464">Legacy</a></span> — Select if your service will support legacy devices.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001465">WMM</a></span> — Select to enable the AP to accept WMM client associations, and classify and prioritize the downlink traffic for all WMM clients. Note that WMM clients will also classify and prioritize the uplink traffic. WMM is part of the 802.11e standard for QoS. If selected, the <span class="Bold">Turbo Voice</span> and <span class="Bold">Enable U-APSD</span> options are displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001466">802.11e</a></span> — Select to enable the AP to accept WMM client associations, and classify and prioritize the downlink traffic for all 802.11e clients. The 802.11e clients will also classify and prioritize the uplink traffic. If selected, the <span class="Bold">Turbo Voice</span> and the <span class="Bold">Enable U-APSD</span> options are displayed:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001467">Turbo Voice</a></span> — Select to enable all downlink traffic that is classified to the Voice (VO) AC and belongs to that VNS to be transmitted by the AP via a queue called Turbo Voice (TVO) instead of the normal Voice (VO) queue. When <span class="Bold">Turbo Voice</span> is enabled together with <span class="Bold">WMM</span> or <span class="Bold">802.11e</span>, the WMM and/or 802.11e clients in that VNS are instructed by the AP to transmit all traffic classified to VO AC with special contention parameters tailored to maximize voice performance and capacity.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001468">Enable U-APSD</a></span> — Select to enable the Unscheduled Automatic Power Save Delivery (U-APSD) feature. This feature can be used by mobile devices to efficiently sustain one or more real-time streams while being in power-save mode. This feature works in conjunction with WMM and/or 802.11e, and it is automatically disabled if both WMM and 802.11e are disabled.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001469">To configure advanced QoS policy settings, click </a><span class="Bold">Advanced</span>. The Advanced dialog is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1001473"><img class="Default" src="images/VNS_QoS_advanced.gif" width="211" height="190" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001474">To force a service class and DSCP marking, select the </a><span class="Bold">Priority Override</span> checkbox. For the Service Class selection, you can click one of the eight service classes.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001475">Service class</a></span> — From the drop-down list, click the appropriate priority level:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001476">Network control (7) — The highest priority level.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001477">Premium (Voice) (6)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001478">Platinum (5)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001479">Gold (4)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001480">Silver (3)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001481">Bronze (2)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001482">Best Effort (1)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="1001483">Background (0) — The lowest priority level</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001484">DSCP marking</a></span> — From the drop-down list, click the DSCP value used to tag the IP header of the encapsulated packets. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1001485">When </a><span class="Bold">Priority Override</span> is enabled, the configured service class forces queue selection in the downlink direction, the 802.1P user priority for the VLAN tagged Ethernet packets and the user priority for the wireless QoS packets (WMM or 802.11e), according to the mapping between service class and user priority. If <span class="Bold">Priority Override</span> is enabled and the VNS is not locally bridged, the configured DSCP value is used to tag the IP header of the encapsulated packets. The AP does not override the DSCP in the IP header of the user packet.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">7.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001487">If you want to assign a service class to each DSCP marking, clear the </a><span class="Bold">Priority Override</span> checkbox and define the DSCP service class priorities in the DSCP classification table.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">8.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001488">The </a><span class="Bold">Advanced Wireless QoS</span> options are only displayed if the WMM or 802.11e checkboxes are selected:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001489">Use Global Admission Control for Voice (VO)</a></span> — Select to enable admission control for Voice. With admission control, clients are forced to request admission to use the high priority access categories in both downlink and uplink direction. Admission control protects admitted traffic against new bandwidth demands.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001490">Use Global Admission Control for Video (VI)</a></span> — This feature is only available If admission control is enabled for Voice. Select to enable admission control for Video. With admission control, clients are forced to request admission to use the high priority access categories in both downlink and uplink direction. Admission control protects admitted traffic against new bandwidth demands.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001491">UL Policer Action</a></span> — If <span class="Bold">Use Global Admission Control for Voice (VO)</span> or <span class="Bold">Use Global </span><span class="Bold">Admission Control for Video (VI) </span>is enabled, click the action you want the Wireless AP to take when TSPEC violations occurring on the uplink direction are discovered:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><span class="Bold"><a name="1001495">Do nothing</a></span> — Click to allow TSPEC violations to continue when they are discovered. Data transmissions will continue and no action is taken against the violating transmissions. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><span class="Bold"><a name="1001496">Send DELTS to Client</a></span> — Click to end TSPEC violations when it they are discovered. This action deletes the TSPEC.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1001497">DL Policer Action</a></span> — If <span class="Bold">Use Global Admission Control for Voice (VO)</span> or <span class="Bold">Use Global </span><span class="Bold">Admission Control for Video (VI) </span>is enabled, click the action you want the Wireless AP to take when TSPEC violations occurring on the downlink direction are discovered:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><span class="Bold"><a name="1001501">Do nothing</a></span> — Click to allow TSPEC violations to continue when they are discovered. Data transmissions will continue and no action is taken against the violating transmissions. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><span class="Bold"><a name="1001502">Downgrade</a></span> — Click to force the transmission’s data packets to be downgraded to the next priority when a TSPEC violation is discovered.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><span class="Bold"><a name="1001503">Drop</a></span> — Click to force the transmission’s data packets to be dropped when a TSPEC violation is discovered.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">9.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001504">Close the Advanced window.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">10.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001505">Check the </a><span class="Bold">Use Flexible Client Access</span> checkbox to enable flexible client access. Flexible client access levels are set as part of the VNS global settings.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">11.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1001506">To save your changes, click </a><span class="Bold">Save</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+function FileData_Pairs(x)
+{
+x.t("refer","page");
+x.t("abbreviations","a-13");
+x.t("abbreviations","a-1");
+x.t("points","convergence");
+x.t("access","points");
+x.t("controller","access");
+x.t("glossary","glossary");
+x.t("glossary","information");
+x.t("networking","terms");
+x.t("www.enterasys.com","1-978-684-1000");
+x.t("convergence","software");
+x.t("software","terms");
+x.t("a-13","www.enterasys.com");
+x.t("a-1","controller");
+x.t("page","networking");
+x.t("information","refer");
+x.t("terms","abbreviations");
+}

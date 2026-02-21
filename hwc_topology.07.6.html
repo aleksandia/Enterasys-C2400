@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Exception Filtering</title>
+    <link rel="StyleSheet" href="css/hwc_topology.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="hwc_topology.07.1.html#999961">Configuring Topologies</a> : Exception Filtering</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999961">Exception Filtering</a></div>
+      <div class="Body"><a name="999963">The exception filter provides a set of rules aimed at restricting the type of traffic that is delivered </a>to the controller. By default, your system is shipped with a set of restrictive filtering rules that help control access through the interfaces to only absolutely necessary services. </div>
+      <div class="Body"><a name="999964">By configuring to allow management on an interface, an additional set of rules is added to the </a>shipped filter rules that provide access to the system's management configuration framework (SSH, HTTPS, SNMP Agent). Most of this functionality is handled directly behind the scenes by the system, rolling and un-rolling canned filters as the system's topology and defined access privileges for an interface change. </div>
+      <div class="N_Spacer"><a name="999970">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999967">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999969">An interface for which </a><span class="Bold">Allow Management</span> is enabled, can be reached by any other interface. By default, <span class="Bold">Allow Management</span> is disabled and shipped interface filters will only permit the interface to be visible directly from it's own subnet.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999971">The visible exception filter definitions, both in physical ports and topology definitions, allow </a>administrators to define a set of rules to be prepended to the system's dynamically updated exception filter protection rules. Rule evaluation is performed top to bottom, until an exact match is determined. Therefore, these user-defined rules are evaluated before the system’s own generated rules. As such, these user-defined rules may inadvertently create security lapses in the system's protection mechanism or create a scenario that filters out packets that are required by the system.</div>
+      <div class="N_Spacer"><a name="999977">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999974">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999976">Use exception filters only if absolutely necessary. </a>Enterasys recommends that you avoid defining general allow all or deny all rule definitions since those definitions can easily be too liberal or too restrictive to all types of traffic.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999978">The exception rules are evaluated in the context of referring to the specific controller's interface. </a>The destination address for the filter rule definition is typically defined as the interface's own IP address. The port number for the filter definition corresponds to the target (destination) port number for the applicable service running on the controller's management plane. </div>
+      <div class="Body"><a name="999979">The exception filter on an topology applies only to the </a>packets directed to the controller and can be applied to the destination portion of the packet, or to the source portion of the packet when filtering is enabled. Traffic to a specified IP address and IP port is either allowed or denied. Adding exception filtering rules allows network administrators to either tighten or relax the built-in filtering that automatically drops packets not specifically allowed by filtering rule definitions. The exception filtering rules can deny access in the event of a DoS attack, or can allow certain types of management traffic that would otherwise be denied. Typically, <span class="Bold">Allow Management</span> is enabled.</div>
+      <div class="Heading4"><a name="999980">To Define Exception Filters:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999981">On the </a><span class="Bold">Topology</span> page, click the <span class="Bold">Exception Filters</span> tab.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1000697">The Exceptions Filter page displays</a>.</div>
+      <div class="N_Spacer"><a name="1000876"><img class="Default" src="images/VNS_cpfilterexcept.jpg" width="468" height="328" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000893">Select an existing topology from the right hand pane to edit an existing topology, or click New. </a>to create a new topology.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1000909">The Topology configuration page displays. The Exception Filters tab is available only if Layer </a>3 (L3) configuration is enabled.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000919">Click the Exception Filters tab to display the Exception Filters page.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <table class="N2column" style="text-align: left; width: 432.47736000000003pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 4‑1&nbsp;<a name="1001695">Exception Filters page - Fields and Buttons</a>&nbsp;</div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 162.28872pt;">
+            <div class="CellHeading"><a name="1001781">Field/Button</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 270.18864pt;">
+            <div class="CellHeading"><a name="1001783">Description</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span class="Black"><a name="1001785">Rule</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001787">Identifies the type of filter rule. Options are:</a></div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001788">D - Default rule</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001789">I - Internal (read-only)</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001790">T - Local interface rule</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001791">U - user-defined rule</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span class="Black"><a name="1001793">In</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001795">Identifies the rule applies to traffic from the network host or </a>wireless device that is trying to get to a controller. You can change this setting using the drop-down menu. Options include:</div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001796">Destination (dest)</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001797">Source (src) - available in Advanced Filtering Mode only</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001798">None</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001799">Both - available in Advanced Filtering Mode only</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span class="Black"><a name="1001801">Allow</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001803">Select the </a><span style="font-weight: bold;">Allow</span> checkbox to allow this rule. Otherwise the rule is denied. </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span class="Black"><a name="1001805">IP:Port</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001807">Identifies the IP address and port to which this filter rule applies.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span class="Black"><a name="1001809">Protocol</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001811">In the </a><span style="font-weight: bold;">Protocol</span> drop-down list, click the applicable protocol. The default is N/A.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001813">Up, Down</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001815">Select a filter rule and click to either move the rule up or down in </a>the list. The filtering rules are executed in the order you define here</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001817">Add</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001819">Click to add a filter rule. The fields in the Add Filter area are </a>enabled.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001821">Delete</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001823">Click to remove this filter rule.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001825">Add Predefined</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001827">Select a predefined filter rule.Click Add to add the rule to the rule </a>table, otherwise click Cancel</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001829">Save</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001831">Click to save the configuration.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001833">Advanced Mode</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001835">Advanced filtering mode provides the ability to create bidirectional </a>filters.</div>
+            <div class="CellBody"><a name="1001836">If this controller participates in a mobility zone, before enabling </a>advanced mode be sure that all controllers in the mobility zone are running v7.41 or greater.</div>
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1001837">After enabling advanced filtering mode you can no longer </a>use NMS Wireless Manager V4.0 to manage the controller’s policies and you cannot switch back to basic filter mode unless you return the controller to its default state.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1001839">Add Filter section</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001843">IP/subnet</a>:port</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001845">Type the destination IP address. You can also specify an IP range, </a>a port designation, or a port range on that IP address</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001847">Protocol</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001849">In the </a><span class="Bold">Protocol</span> drop-down list, click the applicable protocol. The default is N/A. </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001851">In Filter</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001853">In the drop-down menu, select an option that refers to traffic from </a>the network host that is trying to get to a wireless device. Options include:</div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001854">Destination (dest)</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001855">Source (src) - available in Advanced Filtering Mode only</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001856">None</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBullet1_outer" style="margin-left: 0pt;">
+              <table border="0" cellspacing="0" cellpadding="0" summary="">
+                <tr style="vertical-align: baseline;">
+                  <td>
+                    <div class="CellBullet1_inner" style="width: 11.88pt; white-space: nowrap;">•	</div>
+                  </td>
+                  <td width="100%">
+                    <div class="CellBullet1_inner"><a name="1001857">Both - available in Advanced Filtering Mode only</a></div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div class="CellBody"><a name="1001858">By default, user-defined rules are enabled on ingress (</a><span class="Bold">In)</span>, and are assumed to be <span class="Bold">Allow</span> rules. To disable the rule in either direction, or to make it a Deny rule, click the new filter, then de-select the relevant<span class="Bold"> </span>checkbox.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001860">OK</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001862">Click to add the filter rule to the filter group. The information </a>displays in the filter rule table.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001864">Cancel</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1001866">Click </a><span class="Bold">Cancel</span> to discard your changes.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="N_Spacer"><a name="1000001">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999998">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000000">For external Captive Portal, you need to add an external server to a non</a>‑authentication filter.</div>
+          </td>
+        </tr>
+      </table>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

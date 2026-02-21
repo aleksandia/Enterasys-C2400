@@ -1,0 +1,22 @@
+function FileData_Pairs(x)
+{
+x.t("depicts","few");
+x.t("few","examples");
+x.t("wds","deployment");
+x.t("deployment","working");
+x.t("deployment","www.enterasys.com");
+x.t("deployment","figure");
+x.t("deployment","examples");
+x.t("deployment","following");
+x.t("working","wireless");
+x.t("wireless","distribution");
+x.t("www.enterasys.com","1-978-684-1000");
+x.t("figure","9\u20114");
+x.t("distribution","system");
+x.t("examples","wds");
+x.t("examples","deployment");
+x.t("illustration","depicts");
+x.t("system","examples");
+x.t("following","illustration");
+x.t("9\u20114","examples");
+}

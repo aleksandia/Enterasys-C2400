@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebWorksHelpBook version="5.0" name="HWC User Guide" context="HWC_User_Guide" locale="en" xmlns="urn:WebWorks-Help-Book-Files-Schema">
+  <CommonWordsToSkip minlen="3">
+    a about after all also am an and another any are as at
+    be because been before being between both but by
+    came can come copyright corp corporation could
+    did do does
+    each etc
+    for from
+    get goes got
+    had has have he her here him himself his how
+    if in inc into is it its
+    let like
+    make many me might more most much must my
+    never nor not now
+    of off on one only or other our out over own
+    reserved rights
+    said same see set shall she should since so some still such
+    take than that the their them then there these they this those though through to too
+    under us use
+    very
+    was way we well were what when where which while who why will with would
+    yes yet you your
+   </CommonWordsToSkip>
+  <ScoringPrefs>
+    <meta name="keywords" weight="100" />
+    <meta name="description" weight="50" />
+    <meta name="summary" weight="50" />
+    <title weight="20" />
+    <h1 weight="15" />
+    <h2 weight="10" />
+    <caption weight="10" />
+    <h3 weight="7" />
+    <th weight="5" />
+    <h4 weight="5" />
+    <h5 weight="4" />
+    <h6 weight="3" />
+    <h7 weight="2" />
+  </ScoringPrefs>
+  <DocumentInfo>
+    <Document title="Enterasys® Wireless" href="hwc_cover.html" />
+    <Document title="Notice" href="Notice.html" />
+    <Document title="About This Guide" href="HWC_Pref.03.1.html" />
+    <Document title="Intended Audience" href="HWC_Pref.03.2.html" />
+    <Document title="Formatting Conventions" href="HWC_Pref.03.3.html" />
+    <Document title="Additional Documentation" href="HWC_Pref.03.4.html" />
+    <Document title="Getting Help" href="HWC_Pref.03.5.html" />
+    <Document title="Safety Information" href="HWC_Pref.03.6.html" />
+    <Document title="Sicherheitshinweise" href="HWC_Pref.03.7.html" />
+    <Document title="Consignes De Sécurité" href="HWC_Pref.03.8.html" />
+    <Document title="Overview of the Enterasys Wireless Controller, Access Points and Convergence Software Solution" href="HWC_Intro.04.1.html" />
+    <Document title="Introduction" href="HWC_Intro.04.2.html" />
+    <Document title="Conventional Wireless LANs" href="HWC_Intro.04.3.html" />
+    <Document title="Elements of the Enterasys Wireless Controller, Access Points and Convergence Software Solution" href="HWC_Intro.04.4.html" />
+    <Document title="Enterasys Wireless Controller, Access Points and Convergence Software and Your Network" href="HWC_Intro.04.5.html" />
+    <Document title="Enterasys Wireless Controller Product Family" href="HWC_Intro.04.6.html" />
+    <Document title="Configuring the Enterasys Wireless Controller" href="HWC_Startup.05.1.html" />
+    <Document title="System Configuration Overview" href="HWC_Startup.05.2.html" />
+    <Document title="Logging on to the Enterasys Wireless Controller" href="HWC_Startup.05.3.html" />
+    <Document title="Working with the Basic Installation Wizard" href="HWC_Startup.05.4.html" />
+    <Document title="Configuring the Enterasys Wireless Controller for the First Time" href="HWC_Startup.05.5.html" />
+    <Document title="Using an AeroScout Location Based Solution" href="HWC_Startup.05.6.html" />
+    <Document title="Additional Ongoing Operations of the System" href="HWC_Startup.05.7.html" />
+    <Document title="Configuring the Wireless AP" href="HWC_APStartup.06.01.html" />
+    <Document title="Wireless AP Overview" href="HWC_APStartup.06.02.html" />
+    <Document title="Discovery and Registration Overview" href="HWC_APStartup.06.03.html" />
+    <Document title="Adding and Registering a Wireless AP Manually" href="HWC_APStartup.06.04.html" />
+    <Document title="Configuring Wireless AP Settings" href="HWC_APStartup.06.05.html" />
+    <Document title="Configuring VLAN Tags for Wireless APs" href="HWC_APStartup.06.06.html" />
+    <Document title="Modifying a Wireless AP’s Properties Based on a Default AP Configuration" href="HWC_APStartup.06.07.html" />
+    <Document title="Modifying the Wireless AP’s Default Setting Using the Copy to Defaults Feature" href="HWC_APStartup.06.08.html" />
+    <Document title="Configuring Multiple Wireless APs Simultaneously" href="HWC_APStartup.06.09.html" />
+    <Document title="Configuring Co-located APs in Load Balance Groups" href="HWC_APStartup.06.10.html" />
+    <Document title="Configuring an AP Cluster" href="HWC_APStartup.06.11.html" />
+    <Document title="Converting the Enterasys Wireless AP to Standalone Mode" href="HWC_APStartup.06.12.html" />
+    <Document title="Configuring an AP as a Sensor" href="HWC_APStartup.06.13.html" />
+    <Document title="Performing Wireless AP Software Maintenance" href="HWC_APStartup.06.14.html" />
+    <Document title="Configuring Topologies" href="hwc_topology.07.1.html" />
+    <Document title="Topology Overview" href="hwc_topology.07.2.html" />
+    <Document title="Configuring a Basic Topology" href="hwc_topology.07.3.html" />
+    <Document title="Enabling Management Traffic" href="hwc_topology.07.4.html" />
+    <Document title="Layer 3 Configuration" href="hwc_topology.07.5.html" />
+    <Document title="Exception Filtering" href="hwc_topology.07.6.html" />
+    <Document title="Multicast Filtering" href="hwc_topology.07.7.html" />
+    <Document title="Configuring Policies" href="hwc_policy.08.1.html" />
+    <Document title="Policy Overview" href="hwc_policy.08.2.html" />
+    <Document title="Configuring VLAN and Class of Service for a Policy" href="hwc_policy.08.3.html" />
+    <Document title="Filtering Rules" href="hwc_policy.08.4.html" />
+    <Document title="Configuring WLAN Services" href="hwc_wlan_service.09.1.html" />
+    <Document title="WLAN Services Overview" href="hwc_wlan_service.09.2.html" />
+    <Document title="Third-party AP WLAN Service Type" href="hwc_wlan_service.09.3.html" />
+    <Document title="Configuring a Basic WLAN Service" href="hwc_wlan_service.09.4.html" />
+    <Document title="Configuring Privacy" href="hwc_wlan_service.09.5.html" />
+    <Document title="Configuring Accounting and Authentication" href="hwc_wlan_service.09.6.html" />
+    <Document title="Configuring the QoS Policy" href="hwc_wlan_service.09.7.html" />
+    <Document title="Configuring a VNS" href="HWC_VNSConfiguration.10.1.html" />
+    <Document title="High Level VNS Configuration Flow" href="HWC_VNSConfiguration.10.2.html" />
+    <Document title="VNS Global Settings" href="HWC_VNSConfiguration.10.3.html" />
+    <Document title="Methods for Configuring a VNS" href="HWC_VNSConfiguration.10.4.html" />
+    <Document title="Manually Creating a VNS" href="HWC_VNSConfiguration.10.5.html" />
+    <Document title="Creating a VNS Using the Wizard" href="HWC_VNSConfiguration.10.6.html" />
+    <Document title="Enabling and Disabling a VNS" href="HWC_VNSConfiguration.10.7.html" />
+    <Document title="Renaming a VNS" href="HWC_VNSConfiguration.10.8.html" />
+    <Document title="Deleting a VNS" href="HWC_VNSConfiguration.10.9.html" />
+    <Document title="Working with a Mesh Network" href="hwc_mesh.11.01.html" />
+    <Document title="About Mesh" href="hwc_mesh.11.02.html" />
+    <Document title="Simple Mesh Configuration" href="hwc_mesh.11.03.html" />
+    <Document title="Wireless Repeater Configuration" href="hwc_mesh.11.04.html" />
+    <Document title="Wireless Bridge Configuration" href="hwc_mesh.11.05.html" />
+    <Document title="Examples of Deployment" href="hwc_mesh.11.06.html" />
+    <Document title="Mesh WLAN Services" href="hwc_mesh.11.07.html" />
+    <Document title="Key Features of Mesh" href="hwc_mesh.11.08.html" />
+    <Document title="Deploying the Mesh System" href="hwc_mesh.11.09.html" />
+    <Document title="Changing the Pre-shared Key in a Mesh WLAN Service" href="hwc_mesh.11.10.html" />
+    <Document title="Working with a Wireless Distribution System" href="hwc_wds.12.01.html" />
+    <Document title="About WDS" href="hwc_wds.12.02.html" />
+    <Document title="Simple WDS Configuration" href="hwc_wds.12.03.html" />
+    <Document title="Wireless Repeater Configuration" href="hwc_wds.12.04.html" />
+    <Document title="Wireless Bridge Configuration" href="hwc_wds.12.05.html" />
+    <Document title="Examples of Deployment" href="hwc_wds.12.06.html" />
+    <Document title="WDS WLAN Services" href="hwc_wds.12.07.html" />
+    <Document title="Key Features of WDS" href="hwc_wds.12.08.html" />
+    <Document title="Deploying the WDS System" href="hwc_wds.12.09.html" />
+    <Document title="Changing the Pre-shared Key in a WDS WLAN Service" href="hwc_wds.12.10.html" />
+    <Document title="Availability and Session Availability" href="HWC_Fastfailover.13.1.html" />
+    <Document title="Availability" href="HWC_Fastfailover.13.2.html" />
+    <Document title="Session Availability" href="HWC_Fastfailover.13.3.html" />
+    <Document title="Viewing the Wireless AP Availability Display" href="HWC_Fastfailover.13.4.html" />
+    <Document title="Viewing SLP Activity" href="HWC_Fastfailover.13.5.html" />
+    <Document title="Configuring Mobility" href="HWC_Mobility.14.1.html" />
+    <Document title="Mobility Overview" href="HWC_Mobility.14.2.html" />
+    <Document title="Mobility Domain Topologies" href="HWC_Mobility.14.3.html" />
+    <Document title="Configuring Mobility Domain" href="HWC_Mobility.14.4.html" />
+    <Document title="Working with Third-party APs" href="HWC_3rdPartyAPs.15.1.html" />
+    <Document title="Define Authentication by Captive Portal for the Third-party AP WLAN Service" href="HWC_3rdPartyAPs.15.2.html" />
+    <Document title="Define the Third-party APs List" href="HWC_3rdPartyAPs.15.3.html" />
+    <Document title="Define Filtering Rules for the Third-party APs" href="HWC_3rdPartyAPs.15.4.html" />
+    <Document title="Working with the Mitigator" href="HWC_Mitigator.16.1.html" />
+    <Document title="Mitigator Overview" href="HWC_Mitigator.16.2.html" />
+    <Document title="Analysis Engine Overview" href="HWC_Mitigator.16.3.html" />
+    <Document title="Enabling the Analysis and Data Collector Engines" href="HWC_Mitigator.16.4.html" />
+    <Document title="Running Mitigator Scans" href="HWC_Mitigator.16.5.html" />
+    <Document title="Working with Mitigator Scan Results" href="HWC_Mitigator.16.6.html" />
+    <Document title="Working with Friendly APs" href="HWC_Mitigator.16.7.html" />
+    <Document title="Maintaining the Mitigator List of APs" href="HWC_Mitigator.16.8.html" />
+    <Document title="Viewing the Scanner Status Report" href="HWC_Mitigator.16.9.html" />
+    <Document title="Working with Reports and Displays" href="HWC_Reports.17.01.html" />
+    <Document title="Available Reports and Displays" href="HWC_Reports.17.02.html" />
+    <Document title="Viewing Reports and Displays" href="HWC_Reports.17.03.html" />
+    <Document title="Viewing the Wireless AP Availability Display" href="HWC_Reports.17.04.html" />
+    <Document title="Viewing Statistics for Wireless APs" href="HWC_Reports.17.05.html" />
+    <Document title="Viewing Load Balance Group Statistics" href="HWC_Reports.17.06.html" />
+    <Document title="Viewing the System Information and Manufacturing Information Displays" href="HWC_Reports.17.07.html" />
+    <Document title="Viewing Displays for the Mobility Manager" href="HWC_Reports.17.08.html" />
+    <Document title="Viewing Reports" href="HWC_Reports.17.09.html" />
+    <Document title="Call Detail Records (CDRs)" href="HWC_Reports.17.10.html" />
+    <Document title="Performing System Administration" href="HWC_Ongoing.18.1.html" />
+    <Document title="Performing Wireless AP Client Management" href="HWC_Ongoing.18.2.html" />
+    <Document title="Defining Enterasys Wireless Assistant Administrators and Login Groups" href="HWC_Ongoing.18.3.html" />
+    <Document title="Working with GuestPortal Administration" href="hwc_guestportal_admin.19.01.html" />
+    <Document title="About GuestPortals" href="hwc_guestportal_admin.19.02.html" />
+    <Document title="Adding New Guest Accounts" href="hwc_guestportal_admin.19.03.html" />
+    <Document title="Enabling or Disabling Guest Accounts" href="hwc_guestportal_admin.19.04.html" />
+    <Document title="Editing Guest Accounts" href="hwc_guestportal_admin.19.05.html" />
+    <Document title="Removing Guest Accounts" href="hwc_guestportal_admin.19.06.html" />
+    <Document title="Importing and Exporting a Guest File" href="hwc_guestportal_admin.19.07.html" />
+    <Document title="Viewing and Printing a GuestPortal Account Ticket" href="hwc_guestportal_admin.19.08.html" />
+    <Document title="Working with the GuestPortal Ticket Page" href="hwc_guestportal_admin.19.09.html" />
+    <Document title="Configuring Web Session Timeouts" href="hwc_guestportal_admin.19.10.html" />
+    <Document title="Glossary" href="HWC_Glossary.20.1.html" />
+    <Document title="Networking Terms and Abbreviations" href="HWC_Glossary.20.2.html" />
+    <Document title="Controller, Access Points and Convergence Software Terms and Abbreviations" href="HWC_Glossary.20.3.html" />
+    <Document title="Regulatory Information" href="HWC_Appendixb.21.1.html" />
+    <Document title="Enterasys Wireless Controller C25/C20N/C20/C2400/C4110/C5110" href="HWC_Appendixb.21.2.html" />
+    <Document title="Wireless APs 26XX and 36XX" href="HWC_Appendixb.21.3.html" />
+    <Document title="Default GuestPortal Source Code" href="HWC_Appendixe.22.1.html" />
+    <Document title="Ticket Page" href="HWC_Appendixe.22.2.html" />
+    <Document title="GuestPortal Sample Header Page" href="HWC_Appendixe.22.3.html" />
+    <Document title="GuestPortal Sample Footer Page" href="HWC_Appendixe.22.4.html" />
+    <Document title="Tables" href="hwc_user_guideLOT.html" />
+    <Document title="Figures" href="hwc_user_guideLOF.html" />
+  </DocumentInfo>
+  <TopicMap>
+    <Topic name="ewc_local_authentication" href="HWC_Startup.05.5.html#1000181" />
+    <Topic name="ewc_product_keys" href="HWC_Startup.05.5.html#1000352" />
+    <Topic name="ewc_topologies" href="HWC_Startup.05.5.html#1000420" />
+  </TopicMap>
+</WebWorksHelpBook>

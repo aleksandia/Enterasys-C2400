@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Configuring VLAN and Class of Service for a Policy</title>
+    <link rel="StyleSheet" href="css/hwc_policy.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="hwc_policy.08.1.html#999767">Configuring Policies</a> : Configuring VLAN and Class of Service for a Policy</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999767">Configuring VLAN and Class of Service </a>for a Policy</div>
+      <div class="Body"><a name="1002866">From the VLAN &amp; Class of Service tab you can assign a previously configured topology to a </a>policy. You can also launch the Topology Configuration page to edit an existing topology or create a new one. For information about how to configure a topology, refer to <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.1.html#999736', '');" title="Configuring Topologies">Chapter&nbsp;4</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.1.html#999736', '');" title="Configuring Topologies">, </a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.1.html#999736', '');" title="Configuring Topologies">Configuring Topologies</a></span>.</div>
+      <div class="Body"><a name="1002888">In general, Class of Service(CoS) refers to a set of attributes that define the importance of a frame </a>while it is forwarded through the network relative to other packets, and to the maximum throughput per time unit that a station or port assigned to the policy is permitted. The CoS defines actions to be taken when rate limits are exceeded. </div>
+      <div class="Body"><a name="1001762">To configure VLAN and Class of Service for a policy:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999768">From the main menu, click </a><span class="Bold">Virtual Network Configuration</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1001851">The </a><span class="Bold">Virtual Network Configuration</span> screen displays.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999769">In the left pane expand the </a><span class="Bold">Policies</span> pane and click the policy you want to edit, or click the <span class="Bold">New</span> button to create a new policy. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1004773">The </a><span class="Bold">Policy </span>configuration page displays. By default, the <span class="Bold">V</span><span class="Bold">LAN &amp; Class of Service</span> tab displays (<span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_policy.08.3.html#1004781', '');" title="Configuring VLAN and Class of Service for a Policy">Figure&nbsp;5‑1</a></span>). <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_policy.08.3.html#999794', '');" title="Configuring VLAN and Class of Service for a Policy">Table&nbsp;</a></span> describes the fields and buttons on the VLAN &amp; Class of Service tab.</div>
+      <div class="FigureTitle">Figure 5‑1&nbsp; <a name="1004781">VLAN &amp; Class of Service tab</a></div>
+      <div class="N_Spacer"><a name="1001866"><img class="Default" src="images/VNS_policy_vlanCoS.jpg" width="459" height="340" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body"><a name="999775">&nbsp;</a></div>
+      <table class="N2column" style="text-align: left; width: 432.47736000000003pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 5‑1&nbsp;<a name="1006172">VLAN &amp; Class of Service Tab - Fields and Buttons</a>&nbsp;</div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 162.28872pt;">
+            <div class="CellHeading"><a name="1006281">Field/Button</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 270.18864pt;">
+            <div class="CellHeading"><a name="1006283">Description</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1006285">Core</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006289">Policy Name</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006291">Enter a name to assign to this policy.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1006293">Topology</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006297">Assigned Topology</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006299">Select an existing topology from the </a><span class="Bold">Assigned Topology</span> drop-down list, or click the <span class="Bold">New</span> button to create a new topology. </div>
+            <div class="CellBody"><a name="1006300">To edit an existing topology, select the topology and then click the </a><span class="Bold">Edit</span> button. The Edit Topology page displays. </div>
+            <div class="CellBody"><a name="1006303">For information about how to configure a topology, go to </a><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.1.html#999736', '');" title="Configuring Topologies">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.1.html#999736', '');" title="Configuring Topologies">Configuring Topologies</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.1.html#999736', '');" title="Configuring Topologies">” </a>.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody" style="color: #000000; font-size: 9.0pt; font-style: normal; font-variant: normal; font-weight: bold; text-transform: none; vertical-align: baseline;"><span class="Bold"><a name="1006306">Rate Profiles</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006310">Ingress Rate Profile</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006312">Select an existing </a><span class="Bold">Ingress</span> <span class="Bold">Rate Profile</span> from the drop-down lists, or click the <span class="Bold">New</span> button to create a new rate control profile. To edit an existing profile, click <span class="Bold">Edit</span>. The Add/Edit Rate Control Profile Window displays.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006314">Egress Rate Profile</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006316">Select an existing </a><span class="Bold">Egress Rate Profile</span> from the drop-down lists, or click the <span class="Bold">New</span> button to create a new rate control profile. To edit an existing profile, click <span class="Bold">Edit</span>. The Add/Edit Rate Control Profile Window displays.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006318">Save</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006320">Click to save the configuration.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;" colspan="2">
+            <div class="CellBody_003aBold"><a name="1006322">Add/Edit Rate Con</a>trol Profile </div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006326">Profile Name</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006328">Enter </a>a unique name for the rate profile.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006330">Average Rate (C</a>IR)</div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006332">Enter a value for the </a>CIR (Committed Information Rate) in Kbps. Valid range is 128 to 25000 kbps.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006334">Synchronize</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006336">Optionally enable or disable synchronization by selecting the </a><span class="Bold">Synchronize</span> checkbox. This field is available for Availability Pairs only.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006338">Add</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006340">Click </a>to save your changes and return to the <span class="Bold">VLAN &amp; Class of </span><span class="Bold">Service</span> tab.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006342">Delete</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006344">Click to delete this rate profile.</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006346">Save</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006348">Click </a><span class="Bold">Save</span> to save your changes. This button displays only when you make changes to an existing rate profile.</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006350">Cancel</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1006352">Click </a><span class="Bold">Cancel</span> to discard your changes.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999794">F</a>or more information about rate control profiles, go to <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.3.html#1000012', '');" title="VNS Global Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.3.html#1000012', '');" title="VNS Global Settings">Working with Bandwidth Control Profiles</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.3.html#1000012', '');" title="VNS Global Settings">” </a> for more information.</div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

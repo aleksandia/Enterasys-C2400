@@ -1,0 +1,24 @@
+function FileData_Pairs(x)
+{
+x.t("describes","mobility");
+x.t("refer","page");
+x.t("11-1","mobility");
+x.t("11-3","configuring");
+x.t("11-4","www.enterasys.com");
+x.t("mobility","configuring");
+x.t("mobility","overview");
+x.t("mobility","concept");
+x.t("mobility","domain");
+x.t("mobility","chapter");
+x.t("configuring","mobility");
+x.t("overview","11-1");
+x.t("concept","including");
+x.t("domain","11-4");
+x.t("domain","topologies");
+x.t("www.enterasys.com","1-978-684-1000");
+x.t("chapter","describes");
+x.t("page","mobility");
+x.t("information","refer");
+x.t("including","information");
+x.t("topologies","11-3");
+}

@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebWorksHelpTOC version="5.0" xmlns="urn:WebWorks-Help-TOC-Schema">
+  <i t="P/N 9034530-06" />
+  <i t="About This Guide" l="2">
+    <i t="Intended Audience" l="3" />
+    <i t="Formatting Conventions" l="4" />
+    <i t="Additional Documentation" l="5" />
+    <i t="Getting Help" l="6" />
+    <i t="Safety Information" l="7" />
+    <i t="Sicherheitshinweise" l="8" />
+    <i t="Consignes De Sécurité" l="9" />
+  </i>
+  <i t="Overview of the Enterasys Wireless Controller, Access Points and Convergence Software Solution" l="10">
+    <i t="Introduction" l="11">
+      <i t="The Enterasys Wireless System" l="11#999778" />
+    </i>
+    <i t="Conventional Wireless LANs" l="12" />
+    <i t="Elements of the Enterasys Wireless Controller, Access Points and Convergence Software Solution" l="13">
+      <i t="Enterasys NetSight Suite Integration" l="13#1000127" />
+    </i>
+    <i t="Enterasys Wireless Controller, Access Points and Convergence Software and Your Network" l="14">
+      <i t="Network Traffic Flow" l="14#1000277" />
+      <i t="Network Security" l="14#1000422">
+        <i t="Authentication" l="14#1000451" />
+        <i t="Privacy" l="14#1000477" />
+      </i>
+      <i t="Virtual Network Services" l="14#1000484" />
+      <i t="VNS Components" l="14#1000537">
+        <i t="Topology" l="14#1000542" />
+        <i t="Policy" l="14#1000570" />
+        <i t="WLAN Services" l="14#1000585" />
+      </i>
+      <i t="Routing" l="14#1000594" />
+      <i t="Mobility and Roaming" l="14#1000612" />
+      <i t="Network Availability" l="14#1000632" />
+      <i t="Quality of Service (QoS)" l="14#1000664" />
+    </i>
+    <i t="Enterasys Wireless Controller Product Family" l="15" />
+  </i>
+  <i t="Configuring the Enterasys Wireless Controller" l="16">
+    <i t="System Configuration Overview" l="17" />
+    <i t="Logging on to the Enterasys Wireless Controller" l="18" />
+    <i t="Working with the Basic Installation Wizard" l="19" />
+    <i t="Configuring the Enterasys Wireless Controller for the First Time" l="20">
+      <i t="Changing the Administrator Password" l="20#1000181" />
+      <i t="Applying Product License Keys" l="20#1000210">
+        <i t="Installing the License Keys" l="20#1000352" />
+      </i>
+      <i t="Setting Up the Data Ports" l="20#1000371">
+        <i t="Viewing and Changing the L2 Ports Information" l="20#1000386" />
+        <i t="Viewing and Changing the Physical Topologies" l="20#1000420" />
+      </i>
+      <i t="Setting Up Internal VLAN ID and Multicast Support" l="20#1000524" />
+      <i t="Setting Up Static Routes" l="20#1000548">
+        <i t="Viewing the Forwarding Table" l="20#1000595" />
+      </i>
+      <i t="Setting Up OSPF Routing" l="20#1000611" />
+      <i t="Configuring Filtering at the Interface Level" l="20#1000704">
+        <i t="Built‑in Interface-based Exception Filters" l="20#1000713" />
+        <i t="Working with Administrator-defined Interface-based Exception Filters" l="20#1000749" />
+      </i>
+      <i t="Protecting the Controller’s Interfaces and Internal Captive Portal Page" l="20#1000793">
+        <i t="Before Installing a Certificate" l="20#1008403" />
+        <i t="Installing a Certificate for a Enterasys Wireless Controller Interface" l="20#1006919" />
+      </i>
+      <i t="Configuring the Login Authentication Mode" l="20#1006511">
+        <i t="Configuring the Local Login Authentication Mode and Adding New Users" l="20#1001007" />
+        <i t="Configuring the RADIUS Login Authentication Mode" l="20#1001056" />
+        <i t="Configuring the Local, RADIUS Login Authentication Mode" l="20#1001176" />
+        <i t="Configuring the RADIUS, Local Login Authentication Mode" l="20#1001211" />
+      </i>
+      <i t="Configuring SNMP" l="20#1001246">
+        <i t="Configuring SNMPv1/v2c-specific Parameters" l="20#1001290" />
+        <i t="Configuring SNMPv3-specific Parameters" l="20#1001298" />
+        <i t="Editing an SNMPv3 User" l="20#1001322" />
+        <i t="Deleting an SNMPv3 User" l="20#1001332" />
+      </i>
+      <i t="Configuring Network Time" l="20#1001344">
+        <i t="Configuring the Network Time Using the System’s Time" l="20#1001381" />
+        <i t="Configuring the Network Time Using an NTP Server" l="20#1001398" />
+      </i>
+      <i t="Configuring DNS Servers for Resolving Host Names of NTP and RADIUS Servers" l="20#1001428" />
+    </i>
+    <i t="Using an AeroScout Location Based Solution" l="21" />
+    <i t="Additional Ongoing Operations of the System" l="22" />
+  </i>
+  <i t="Configuring the Wireless AP" l="23">
+    <i t="Wireless AP Overview" l="24">
+      <i t="Enterasys Standard Wireless AP" l="24#999915">
+        <i t="Enterasys Standard Wireless AP Radios" l="24#999931" />
+        <i t="AP4102/4102C Access Points" l="24#999975" />
+      </i>
+      <i t="Enterasys Wireless Outdoor APs" l="24#999992" />
+      <i t="Enterasys Wireless 802.11n AP" l="24#1010129">
+        <i t="Enterasys Wireless 802.11n AP’s Radios" l="24#1000087" />
+      </i>
+      <i t="Wireless AP International Licensing" l="24#1000138" />
+      <i t="Wireless AP Default IP Address and First-time Configuration" l="24#1000150" />
+      <i t="Assigning a Static IP Address to the Wireless AP" l="24#1000195" />
+    </i>
+    <i t="Discovery and Registration Overview" l="25">
+      <i t="Wireless AP Discovery" l="25#1000363" />
+      <i t="Registration After Discovery" l="25#1000466">
+        <i t="Default Wireless AP Configuration" l="25#1000509" />
+      </i>
+      <i t="Understanding the Wireless AP LED Status" l="25#1000531">
+        <i t="Enterasys Wireless AP LED Status" l="25#1000555" />
+      </i>
+      <i t="Enterasys Wireless Outdoor AP3660 LED Indicators" l="25#1020070">
+        <i t="Enterasys Wireless Outdoor AP2660 LED Status" l="25#1020058" />
+        <i t="Enterasys Wireless 802.11n AP LED Status" l="25#1001382" />
+        <i t="AP4102 and AP2605 LED Status" l="25#1001824" />
+        <i t="Configuring Wireless AP LED Behavior" l="25#1002167" />
+      </i>
+      <i t="Configuring the Wireless APs for the First Time" l="25#1002270" />
+      <i t="Defining Properties for the Discovery Process" l="25#1002338" />
+      <i t="Connecting the Wireless AP to a Power Source and Initiating the Discovery and Registration Process" l="25#1002457" />
+    </i>
+    <i t="Adding and Registering a Wireless AP Manually" l="26" />
+    <i t="Configuring Wireless AP Settings" l="27">
+      <i t="Modifying a Wireless AP’s Status" l="27#1002637" />
+      <i t="Configuring a Wireless AP’s Properties" l="27#1002749" />
+      <i t="AP Properties Tab Configuration" l="27#1002774" />
+      <i t="Assigning Wireless AP Radios to a VNS" l="27#1003119" />
+      <i t="Configuring Wireless AP Radio Properties" l="27#1003190">
+        <i t="Modifying Wireless 802.11n AP 3610/3620 Radio Properties" l="27#1003329" />
+        <i t="Achieving High Throughput with the Wireless 802.11n AP" l="27#1003836" />
+        <i t="Modifying Wireless AP 2610/2620 Radio Properties" l="27#1003942" />
+      </i>
+      <i t="Setting Up the Wireless AP Using Static Configuration" l="27#1004293" />
+      <i t="Configuring Telnet/SSH Access" l="27#1004456" />
+    </i>
+    <i t="Configuring VLAN Tags for Wireless APs" l="28">
+      <i t="Setting Up 802.1x Authentication for a Wireless AP" l="28#1004603">
+        <i t="Configuring 802.1x PEAP Authentication" l="28#1004689" />
+        <i t="Configuring 802.1x EAP-TLS Authentication" l="28#1004781" />
+        <i t="Viewing 802.1x Credentials" l="28#1004955" />
+        <i t="Deleting 802.1x Credentials" l="28#1026280" />
+      </i>
+      <i t="Setting Up 802.1x Authentication for Wireless APs Using Multi-edit" l="28#1005061" />
+      <i t="Configuring the Default Wireless AP Settings" l="28#1005292">
+        <i t="Configure Common Configuration Default AP Settings" l="28#1005349" />
+        <i t="Configure AP2610/20, AP2605, W788, BP200, and WB500 Default AP Settings" l="28#1005407" />
+        <i t="Configure AP3605/10/20/30/40/60 Default AP Settings" l="28#1005601" />
+        <i t="Configure AP2650/60 and W786 Default AP Settings" l="28#1005815" />
+        <i t="Configure AP4102 and AP4102C Default AP Settings" l="28#1006009" />
+      </i>
+    </i>
+    <i t="Modifying a Wireless AP’s Properties Based on a Default AP Configuration" l="29" />
+    <i t="Modifying the Wireless AP’s Default Setting Using the Copy to Defaults Feature" l="30" />
+    <i t="Configuring Multiple Wireless APs Simultaneously" l="31" />
+    <i t="Configuring Co-located APs in Load Balance Groups" l="32">
+      <i t="How Availability Affects Load Balancing" l="32#1029298" />
+      <i t="Load Balance Group Statistics" l="32#1006593" />
+    </i>
+    <i t="Configuring an AP Cluster" l="33" />
+    <i t="Converting the Enterasys Wireless AP to Standalone Mode" l="34" />
+    <i t="Configuring an AP as a Sensor" l="35" />
+    <i t="Performing Wireless AP Software Maintenance" l="36" />
+  </i>
+  <i t="Configuring Topologies" l="37">
+    <i t="Topology Overview" l="38" />
+    <i t="Configuring a Basic Topology" l="39" />
+    <i t="Enabling Management Traffic" l="40" />
+    <i t="Layer 3 Configuration" l="41">
+      <i t="IP Address Configuration" l="41#999829" />
+      <i t="DHCP Configuration" l="41#999859" />
+      <i t="Defining a Next Hop Route and OSPF Advertisement" l="41#999933" />
+    </i>
+    <i t="Exception Filtering" l="42" />
+    <i t="Multicast Filtering" l="43" />
+  </i>
+  <i t="Configuring Policies" l="44">
+    <i t="Policy Overview" l="45" />
+    <i t="Configuring VLAN and Class of Service for a Policy" l="46" />
+    <i t="Filtering Rules" l="47">
+      <i t="Filtering Rules for a Non-Authenticated Filter" l="47#1004836" />
+      <i t="Non-authenticated Filter Examples" l="47#1003123" />
+      <i t="Authenticated Filter Examples" l="47#1000056" />
+      <i t="ICMP Type Enforcement" l="47#1000160" />
+      <i t="Filtering Rules for a Default Filter" l="47#1005834">
+        <i t="Default Filter Examples" l="47#1000173" />
+        <i t="Filtering Rules Between Two Wireless Devices" l="47#1000315" />
+      </i>
+      <i t="Defining Filter Rules for Wireless APs" l="47#1000392">
+        <i t="Wireless AP Filtering" l="47#1000423" />
+      </i>
+      <i t="Configuring Filter Rules" l="47#1000455" />
+    </i>
+  </i>
+  <i t="Configuring WLAN Services" l="48">
+    <i t="WLAN Services Overview" l="49" />
+    <i t="Third-party AP WLAN Service Type" l="50" />
+    <i t="Configuring a Basic WLAN Service" l="51" />
+    <i t="Configuring Privacy" l="52">
+      <i t="About Wi-Fi Protected Access (WPA V1 and WPA V2)" l="52#999970" />
+      <i t="Wireless 802.11n APs and WPA Authentication" l="52#1000028" />
+      <i t="WPA Key Management Options" l="52#1000073" />
+      <i t="Configuring WLAN Service Privacy" l="52#1000095" />
+    </i>
+    <i t="Configuring Accounting and Authentication" l="53">
+      <i t="Vendor Specific Attributes" l="53#1000209" />
+      <i t="Defining Accounting Methods for a WLAN Service" l="53#1000311" />
+      <i t="Configuring Authentication for a WLAN Service" l="53#1000365" />
+      <i t="Assigning RADIUS Servers for Authentication" l="53#1000409" />
+      <i t="Defining the RADIUS Server Priority for RADIUS Redundancy" l="53#1000438" />
+      <i t="Configuring Assigned RADIUS Servers" l="53#1000449">
+        <i t="Defining Common RADIUS Settings" l="53#1000472" />
+        <i t="Defining RADIUS Settings for Individual RADIUS Servers" l="53#1000484" />
+        <i t="Testing RADIUS Server Connections" l="53#1000499" />
+        <i t="Viewing the RADIUS Server Configuration Summary" l="53#1000525" />
+        <i t="Removing an Assigned RADIUS Server from a WLAN Service" l="53#1000538" />
+      </i>
+      <i t="Defining a WLAN Service with No Authentication" l="53#1000545" />
+      <i t="Configuring Captive Portal for Internal or External Authentication" l="53#1014509">
+        <i t="Configuring Basic Captive Portal Settings" l="53#1014529" />
+      </i>
+    </i>
+    <i t="Configuring the QoS Policy" l="54">
+      <i t="Defining Priority Level and Service Class" l="54#1001012" />
+      <i t="Defining the Service Class" l="54#1001024" />
+      <i t="Configuring the Priority Override" l="54#1001163" />
+      <i t="QoS Modes" l="54#1001174" />
+    </i>
+  </i>
+  <i t="Configuring a VNS" l="55">
+    <i t="High Level VNS Configuration Flow" l="56">
+      <i t="Controller Defaults" l="56#999799" />
+    </i>
+    <i t="VNS Global Settings" l="57">
+      <i t="Defining RADIUS Servers and MAC Address Format" l="57#999860">
+        <i t="Defining RADIUS Servers for VNS Global Settings" l="57#999862" />
+        <i t="Configuring the Global MAC Address Format for Use with the RADIUS Servers" l="57#999925" />
+        <i t="Including the SERVICE-TYPE Attribute in the Client ACCESS-REQUEST Messages" l="57#999931" />
+        <i t="Changing the Display Time of the Notice Web Page" l="57#999939" />
+      </i>
+      <i t="Configuring Dynamic Authorization Server Support" l="57#999949" />
+      <i t="Defining Wireless QoS Admission Control Thresholds" l="57#999969">
+        <i t="Configuring QoS Admission Control Thresholds" l="57#999980" />
+        <i t="Configuring QoS Flexible Client Access" l="57#999998" />
+      </i>
+      <i t="Working with Bandwidth Control Profiles" l="57#1000012" />
+      <i t="Configuring the Global Default Policy" l="57#1000032">
+        <i t="Configuring the Topology and Rate Profiles" l="57#1000041" />
+        <i t="Configuring the Filters" l="57#1000066" />
+      </i>
+      <i t="Using the Sync Summary" l="57#1000084" />
+    </i>
+    <i t="Methods for Configuring a VNS" l="58" />
+    <i t="Manually Creating a VNS" l="59" />
+    <i t="Creating a VNS Using the Wizard" l="60">
+      <i t="Creating a NAC VNS Using the VNS Wizard" l="60#1000189" />
+      <i t="Creating a Voice VNS Using the VNS Wizard" l="60#1000254" />
+      <i t="Creating a Data VNS Using the VNS Wizard" l="60#1000385" />
+      <i t="Creating a Captive Portal VNS Using the VNS Wizard" l="60#1000557">
+        <i t="Creating an Internal Captive Portal VNS" l="60#1000576" />
+        <i t="Creating an External Captive Portal VNS" l="60#1000722" />
+        <i t="Creating a GuestPortal VNS" l="60#1000910" />
+      </i>
+    </i>
+    <i t="Enabling and Disabling a VNS" l="61" />
+    <i t="Renaming a VNS" l="62" />
+    <i t="Deleting a VNS" l="63" />
+  </i>
+  <i t="Working with a Mesh Network" l="64">
+    <i t="About Mesh" l="65" />
+    <i t="Simple Mesh Configuration" l="66" />
+    <i t="Wireless Repeater Configuration" l="67" />
+    <i t="Wireless Bridge Configuration" l="68" />
+    <i t="Examples of Deployment" l="69" />
+    <i t="Mesh WLAN Services" l="70">
+      <i t="Mesh Setup with a Single Mesh WLAN Service" l="70#999916" />
+      <i t="Mesh Setup with Multiple Mesh WLAN Services" l="70#999958" />
+    </i>
+    <i t="Key Features of Mesh" l="71">
+      <i t="Self-Healing Network" l="71#1002989" />
+      <i t="Tree-like Topology" l="71#1000023" />
+      <i t="Radio Channels" l="71#1000093" />
+      <i t="Multi-root Mesh Topology" l="71#1000103" />
+      <i t="Link Security" l="71#1000164" />
+    </i>
+    <i t="Deploying the Mesh System" l="72">
+      <i t="Planning the Mesh Topology" l="72#1000179" />
+      <i t="Provisioning the Mesh Wireless APs" l="72#1000185" />
+      <i t="Mesh Deployment Overview" l="72#1000194" />
+      <i t="Connecting the Mesh Wireless APs to the Enterprise Network for Discovery and Registration" l="72#1000215" />
+      <i t="Configuring the Mesh Wireless APs Through the Enterasys Wireless Controller" l="72#1000231" />
+      <i t="Connecting the Mesh Wireless APs to the Enterprise Network for Provisioning" l="72#1000531" />
+      <i t="Moving the Mesh Wireless APs to the Target Location" l="72#1000545" />
+    </i>
+    <i t="Changing the Pre-shared Key in a Mesh WLAN Service" l="73" />
+  </i>
+  <i t="Working with a Wireless Distribution System" l="74">
+    <i t="About WDS" l="75" />
+    <i t="Simple WDS Configuration" l="76" />
+    <i t="Wireless Repeater Configuration" l="77" />
+    <i t="Wireless Bridge Configuration" l="78" />
+    <i t="Examples of Deployment" l="79" />
+    <i t="WDS WLAN Services" l="80">
+      <i t="WDS Setup with a Single WDS WLAN Service" l="80#999916" />
+      <i t="WDS Setup with Multiple WDS WLAN Services" l="80#999958" />
+    </i>
+    <i t="Key Features of WDS" l="81">
+      <i t="Tree-like Topology" l="81#1000023" />
+      <i t="Radio Channels" l="81#1000093" />
+      <i t="Multi-root WDS Topology" l="81#1000103" />
+      <i t="Automatic Discovery of Parent and Backup Parent Wireless APs" l="81#1000151" />
+      <i t="Link Security" l="81#1000164" />
+    </i>
+    <i t="Deploying the WDS System" l="82">
+      <i t="Planning the WDS Topology" l="82#1000179" />
+      <i t="Provisioning the WDS Wireless APs" l="82#1000185" />
+      <i t="WDS Deployment Overview" l="82#1000194" />
+      <i t="Connecting the WDS Wireless APs to the Enterprise Network for Discovery and Registration" l="82#1000215" />
+      <i t="Configuring the WDS Wireless APs Through the Enterasys Wireless Controller" l="82#1000231" />
+      <i t="Assigning the Satellite Wireless APs’ Radios to the Network WLAN Services" l="82#1000504" />
+      <i t="Connecting the WDS Wireless APs to the Enterprise Network for Provisioning" l="82#1000531" />
+      <i t="Moving the WDS Wireless APs to the Target Location" l="82#1000545" />
+    </i>
+    <i t="Changing the Pre-shared Key in a WDS WLAN Service" l="83" />
+  </i>
+  <i t="Availability and Session Availability" l="84">
+    <i t="Availability" l="85">
+      <i t="Events and Actions in Availability" l="85#999787" />
+      <i t="Availability Prerequisites" l="85#999867" />
+      <i t="Configuring Availability Using the Availability Wizard" l="85#999892" />
+      <i t="Configuring Availability Manually" l="85#999942">
+        <i t="Setting the Primary or Secondary Enterasys Wireless Controllers for Availability" l="85#1000031" />
+        <i t="Verifying Availability" l="85#1000150" />
+      </i>
+    </i>
+    <i t="Session Availability" l="86">
+      <i t="Events and Actions in Session Availability" l="86#1000227" />
+      <i t="Enabling Session Availability" l="86#1000274">
+        <i t="Configuring Fast Failover and Enabling Session Availability" l="86#1000290" />
+        <i t="Verifying Session Availability" l="86#1000365" />
+        <i t="Verify Synchronization" l="86#1000401" />
+      </i>
+    </i>
+    <i t="Viewing the Wireless AP Availability Display" l="87" />
+    <i t="Viewing SLP Activity" l="88" />
+  </i>
+  <i t="Configuring Mobility" l="89">
+    <i t="Mobility Overview" l="90" />
+    <i t="Mobility Domain Topologies" l="91" />
+    <i t="Configuring Mobility Domain" l="92">
+      <i t="Designating a Mobility Manager" l="92#999875" />
+      <i t="Designating a Mobility Agent" l="92#999915" />
+    </i>
+  </i>
+  <i t="Working with Third-party APs" l="93">
+    <i t="Define Authentication by Captive Portal for the Third-party AP WLAN Service" l="94" />
+    <i t="Define the Third-party APs List" l="95" />
+    <i t="Define Filtering Rules for the Third-party APs" l="96" />
+  </i>
+  <i t="Working with the Mitigator" l="97">
+    <i t="Mitigator Overview" l="98" />
+    <i t="Analysis Engine Overview" l="99" />
+    <i t="Enabling the Analysis and Data Collector Engines" l="100" />
+    <i t="Running Mitigator Scans" l="101" />
+    <i t="Working with Mitigator Scan Results" l="102">
+      <i t="Viewing Mitigator Scan Results" l="102#999967" />
+      <i t="Adding an AP from the Scan Results to the List of Friendly APs" l="102#999990" />
+      <i t="Deleting an AP from the Scan Results" l="102#999998" />
+    </i>
+    <i t="Working with Friendly APs" l="103">
+      <i t="Viewing Friendly APs" l="103#1000006" />
+      <i t="Adding Friendly APs Manually" l="103#1000014" />
+      <i t="Deleting Friendly APs" l="103#1000024" />
+      <i t="Modifying Friendly APs" l="103#1000031" />
+    </i>
+    <i t="Maintaining the Mitigator List of APs" l="104" />
+    <i t="Viewing the Scanner Status Report" l="105" />
+  </i>
+  <i t="Working with Reports and Displays" l="106">
+    <i t="Available Reports and Displays" l="107" />
+    <i t="Viewing Reports and Displays" l="108" />
+    <i t="Viewing the Wireless AP Availability Display" l="109" />
+    <i t="Viewing Statistics for Wireless APs" l="110" />
+    <i t="Viewing Load Balance Group Statistics" l="111">
+      <i t="About Radio Preference/Load Control Statistics" l="111#1003316" />
+      <i t="About Client Balancing/Load Control Statistics Reports" l="111#1003826" />
+    </i>
+    <i t="Viewing the System Information and Manufacturing Information Displays" l="112" />
+    <i t="Viewing Displays for the Mobility Manager" l="113" />
+    <i t="Viewing Reports" l="114" />
+    <i t="Call Detail Records (CDRs)" l="115">
+      <i t="CDR File Naming Convention" l="115#1000404" />
+      <i t="CDR File Types" l="115#1000413" />
+      <i t="CDR File Format" l="115#1000426" />
+      <i t="Viewing CDRs" l="115#1000561" />
+      <i t="Backing Up and Copying CDR Files to a Remote Server" l="115#1000576" />
+    </i>
+  </i>
+  <i t="Performing System Administration" l="116">
+    <i t="Performing Wireless AP Client Management" l="117">
+      <i t="Disassociating a Client" l="117#999772" />
+      <i t="Blacklisting a Client" l="117#999796" />
+    </i>
+    <i t="Defining Enterasys Wireless Assistant Administrators and Login Groups" l="118" />
+  </i>
+  <i t="Working with GuestPortal Administration" l="119">
+    <i t="About GuestPortals" l="120" />
+    <i t="Adding New Guest Accounts" l="121" />
+    <i t="Enabling or Disabling Guest Accounts" l="122" />
+    <i t="Editing Guest Accounts" l="123" />
+    <i t="Removing Guest Accounts" l="124" />
+    <i t="Importing and Exporting a Guest File" l="125" />
+    <i t="Viewing and Printing a GuestPortal Account Ticket" l="126" />
+    <i t="Working with the GuestPortal Ticket Page" l="127">
+      <i t="Working with a Custom GuestPortal Ticket Page" l="127#1000053" />
+      <i t="Activating a GuestPortal Ticket Page" l="127#1000061" />
+      <i t="Uploading a Custom GuestPortal Ticket Page" l="127#1000072" />
+      <i t="Deleting a Custom GuestPortal Ticket Page" l="127#1000087" />
+    </i>
+    <i t="Configuring Web Session Timeouts" l="128" />
+  </i>
+  <i t="Glossary" l="129">
+    <i t="Networking Terms and Abbreviations" l="130" />
+    <i t="Controller, Access Points and Convergence Software Terms and Abbreviations" l="131" />
+  </i>
+  <i t="Regulatory Information" l="132">
+    <i t="Enterasys Wireless Controller C25/C20N/C20/C2400/C4110/C5110" l="133">
+      <i t="Rack Mounting Your System" l="133#999824" />
+    </i>
+    <i t="Wireless APs 26XX and 36XX" l="134">
+      <i t="Wi-Fi Certification" l="134#999847" />
+      <i t="AP2620 External Antenna AP" l="134#999913" />
+      <i t="AP3620 External Antenna AP" l="134#999927" />
+      <i t="United States" l="134#999931">
+        <i t="FCC Declaration of Conformity Statement" l="134#999932" />
+        <i t="USA Conformance Standards" l="134#999941" />
+        <i t="FCC RF Radiation Exposure Statement" l="134#999971" />
+        <i t="External Antennas" l="134#999985" />
+      </i>
+      <i t="Canada" l="134#999994">
+        <i t="Industry Canada Compliance Statement" l="134#999995" />
+        <i t="Canada Conformance Standards" l="134#1000005" />
+        <i t="External Antennas" l="134#1000019" />
+      </i>
+      <i t="European Community" l="134#1000029">
+        <i t="Declaration of Conformity in Languages of the European Community" l="134#1000051" />
+        <i t="European Conformance Standards" l="134#1000156" />
+        <i t="External Antennas" l="134#1000181" />
+        <i t="Conditions of Use in the European Community" l="134#1000190" />
+        <i t="European Spectrum Usage Rules" l="134#1000243" />
+      </i>
+      <i t="Certifications of Other Countries" l="134#1000619" />
+      <i t="AP2620 Approved External Antennas" l="134#1000661" />
+      <i t="AP3620 Approved External Antennas" l="134#1000837" />
+      <i t="Certified 3rd Party Antennas" l="134#1000955" />
+    </i>
+  </i>
+  <i t="Default GuestPortal Source Code" l="135">
+    <i t="Ticket Page" l="136">
+      <i t="Placeholders Used in the Default GuestPortal Ticket Page" l="136#999742" />
+      <i t="Default GuestPortal Ticket Page Source Code" l="136#999796" />
+    </i>
+    <i t="GuestPortal Sample Header Page" l="137" />
+    <i t="GuestPortal Sample Footer Page" l="138" />
+  </i>
+</WebWorksHelpTOC>

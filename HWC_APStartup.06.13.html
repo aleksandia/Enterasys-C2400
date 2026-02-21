@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Configuring an AP as a Sensor</title>
+    <link rel="StyleSheet" href="css/HWC_APStartup.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_APStartup.06.01.html#1010529">Configuring the Wireless AP</a> : Configuring an AP as a Sensor</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="1010529">Configuring an AP as a Sensor</a></div>
+      <div class="Body"><a name="1010533">Only the Enterasys </a>Wireless AP 2610/2620 and AP 3610/3620 can be configured as sensors. </div>
+      <div class="Body"><a name="1010537">A </a>Wireless AP that is configured as a sensor performs scanning services and relays information to Wireless Advanced Services (WAS) . When an AP is <span class="Bold">Approved as Sensor</span>: </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1009970">The AP severs its connection to the </a>Enterasys Wireless Controller </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006719">The AP registers with Wireless Advanced Services (WAS) </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006720">The AP performs scanning services</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1006724">The AP no longer performs RF services for the </a>Enterasys Wireless Controller</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="1006728">When an AP is operating as a sensor, it has no interaction with the </a>Enterasys Wireless Controller, and it does not perform like an AP: it does not allow devices to associate to it and traffic is not forwarded through it. An AP operating as a sensor is managed by Enterasys Wireless Advanced Services (WAS). The WAS’s sensor domain license (SDL) limit governs the number of sensors the customer can have.</div>
+      <div class="Body"><a name="1006729">When an AP is configured as a sensor, the AP’s current configuration is retained in the controller </a>database. If the sensor is later configured back to perform RF services, its previous configuration data is reassigned to it. For more information, see the <span class="Italic">Enterasys Wireless Manager User Guide</span> and the <span class="Italic">Enterasys Wireless Advanced Services User Guide</span>.</div>
+      <div class="Body"><a name="1006730">Before APs can be configured as sensors, you must first download the sensor image from a TFTP </a>server to the Enterasys Wireless Controller:</div>
+      <div class="Heading4"><a name="1006736">To Download the Sensor Image from a TFTP Server to the </a>Enterasys Wireless Controller:</div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="1006741">From the main menu, click </a><span class="Bold">Wireless AP Configuration</span>. The <span class="Bold">Enterasys </span><span class="Bold">W</span><span class="Bold">ireless AP</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1006742">In the left pane, click </a><span class="Bold">Sensor Management</span>. The <span class="Bold">Wireless AP Sensor Management </span>screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1006746"><img class="Default" src="images/sensor_management_images.jpg" width="470" height="274" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1006747">In the </a><span class="Bold">Sensor Platform</span> field, select AP26xx or AP36xx.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1006748">Type the following:</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1006749">TFTP Server</a></span> — The IP address of the TFTP server the AP is to retrieve the sensor image file from.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1006750">Directory</a></span> — The location of the AP26xx or AP36xx sensor image on the TFTP server.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1006751">Filename</a></span> — The filename of the AP26xx or AP36xx sensor image on the TFTP server. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1006752">Click </a><span class="Bold">Download.</span></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1006753">Once you have downloaded the sensor image, configure the appropriate Wireless AP as a </a>sensor from either the <span class="Bold">Wireless APs All APs</span> screen or the <span class="Bold">Wireless APs Access Approval</span> screen. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1006754">To configure the Wireless AP as a sensor from the </a><span class="Bold">Wireless APs All APs</span> screen:</div>
+      <div class="List2Num1_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Num1_inner" style="width: 18pt; white-space: nowrap;">a.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Num1_inner"><a name="1006761">From the main menu, click </a><span class="Bold">W</span><span class="Bold">ireless AP Configuration</span>. The <span class="Bold">Enterasys </span><span class="Bold">W</span><span class="Bold">ireless AP </span>screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">b.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1006768">In the </a><span class="Bold">W</span><span class="Bold">ireless AP</span> list, click the <span class="I">W</span><span class="I">ireless AP</span> whose properties you want to modify. The <span class="Bold">AP Properties</span> tab displays <span class="I">W</span><span class="I">ireless AP</span> information.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1006775"><img class="Default" src="images/ap_properties_sensor.jpg" width="460" height="309" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">c.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1006776">Select the AP that you want to configure as a sensor. </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">d.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1006777">In the </a><span class="Bold">Role</span> field, select <span class="Bold">Sensor</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">e.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1006778">Click </a><span class="Bold">Save</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1006779">To configure the Wireless AP as a sensor from the </a><span class="Bold">Wireless APs Access Approval</span> screen:</div>
+      <div class="List2Num1_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Num1_inner" style="width: 18pt; white-space: nowrap;">a.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Num1_inner"><a name="1006786">From the main menu, click </a><span class="Bold">W</span><span class="Bold">ireless AP Configuration</span>. The <span class="Bold">W</span><span class="Bold">ireless AP </span>screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">b.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1006787">In the left pane, click </a><span class="Bold">Access Approval</span>. The <span class="Bold">Access Approval </span>screen is displayed, along with the registered <span class="I">W</span><span class="I">ireless AP</span>s and their status.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1006794">&nbsp;</a></div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">c.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1006795">Select the checkbox next to the Wireless AP that you want to configure as a sensor. </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">d.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1006796">Click </a><span class="Bold">Sensor</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

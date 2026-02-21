@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>System Configuration Overview</title>
+    <link rel="StyleSheet" href="css/HWC_Startup.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_Startup.05.1.html#999769">Configuring the Enterasys Wireless Controller</a> : System Configuration Overview</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999769">System Configuration Overview</a></div>
+      <div class="Body"><a name="999770">The following section provides a high-level overview of the steps involved in the initial </a>configuration of your system:</div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999771">Before you begin the configuration process, research the type of WLAN deployment that is </a>required. For example, topology and VLAN IDs, SSIDs, security requirements, and filter policies.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999772">Prepare the network servers. Ensure that the external servers, such as DHCP and RADIUS </a>servers (if applicable) are available and appropriately configured.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999776">Install the </a>Enterasys Wireless Controller. For more information, see the documentation for your Enterasys Wireless Controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999783">If you are deploying the </a>Enterasys Wireless Controller C20N, use the DFE CLI to configure the VLAN assignments for the corresponding PC ports on the Controller Module. For example:</div>
+      <div class="List1Sub"><span class="Bold"><a name="999784">set port vlan pc</a></span><span class="Command" style="font-weight: normal;">.slot.port# vlan-id</span></div>
+      <div class="N_Spacer"><a name="999793">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999787">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999789">The VLAN configuration of the PC ports on the DFE module (VLAN ID and tagged vs. </a>untagged) must match the VLAN configuration of the controller’s data ports defined using the Enterasys Wireless Assistant.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999797">Perform the first time setup of the </a>Enterasys Wireless Controller on the physical network, which includes configuring the IP addresses of the interfaces on the Enterasys Wireless Controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999801">Change the default IP address to be the relevant subnet point of attachment to the existing </a>network. The IP address is 10.0.#.1 is set by default the first time you start up the controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999805">To manage the </a>Enterasys Wireless Controller through the interface configured above, select the <span class="Bold">Mgmt</span> checkbox on the <span class="Bold">Interfaces</span> tab.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999806">Configure the data port interfaces to be on separate VLANs, matching the VLANs </a>configured in step 3 above. Ensure also that the tagged vs. untagged state is consistent with the switch port (DFE if configuring the Enterasys Wireless Controller C20N) configuration.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999812">Configure the time zone. Because changing the time zone requires restarting the </a>Enterasys Wireless Controller, Enterasys recommends that you configure the time zone during the initial installation and configuration of the Enterasys Wireless Controller to avoid network interruptions. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1001344', '');" title="Configuring the Enterasys Wireless Controller for the First Time">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1001344', '');" title="Configuring the Enterasys Wireless Controller for the First Time">Configuring Network Time</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1001344', '');" title="Configuring the Enterasys Wireless Controller for the First Time">” </a>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999822">Apply an activation key file. If an activation key is not applied, the </a>Enterasys Wireless Controller functions with some features enabled in demonstration mode. Not all features are enabled in demonstration mode. For example, mobility is not enabled and cannot be used.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999838">&nbsp;</a></div>
+      <table class="Caution" style="text-align: left; width: 433.0656pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Caution_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="caution-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999826">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.3216pt;">
+            <div class="N_Caution_003aContent">
+              <span class="Bold">Caution: </span><a name="999833">Whenever the licensed region changes on the </a>Enterasys Wireless Controller, all Wireless APs are changed to <span class="Bold">Auto Channel Select</span> to prevent possible infractions to local RF regulatory requirements. If this occurs, all manually configured radio channel settings will be lost.<br /><br />Installing the new license key before upgrading will prevent the Enterasys Wireless Controller from changing the licensed region, and in addition, manually configured channel settings will be maintained. For more information, see the Enterasys Wireless<span class="Italic"> </span><span style="font-style: italic;">Controller, Access Points </span><span class="Italic">and </span><span class="Italic">Convergence Software Maintenance Guide</span>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999842">Configure the </a>Enterasys Wireless Controller for remote access:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999843">Set up an administration station (laptop) on subnet 192.168.10.0/24. By default, the </a>Enterasys Wireless Controller's Management interface is configured with the static IP address 192.168.10.1.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999850">Configure the </a>Enterasys Wireless Controller’s management interface.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999851">Configure the data interfaces.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999855">Set up the </a>Enterasys Wireless Controller on the network by configuring the physical data ports.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999856">Configure the routing table.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><span class="I"><a name="999857">C</a></span>onfigure static routes or OSPF parameters, if appropriate to the network.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999860">For more information, see </a><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1000166', '');" title="Configuring the Enterasys Wireless Controller for the First Time">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1000166', '');" title="Configuring the Enterasys Wireless Controller for the First Time">Configuring the Enterasys Wireless Controller for the First Time</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Startup.05.5.html#1000166', '');" title="Configuring the Enterasys Wireless Controller for the First Time">” </a>.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1003285">Configure the traffic topologies your network must support. Topologies represent the </a>Controller’s points of network attachment, therefore VLANs and port assignments need to be coordinated with the corresponding network switch ports. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.3.html#999793', '');" title="Configuring a Basic Topology">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.3.html#999793', '');" title="Configuring a Basic Topology">Configuring a Basic Topology</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_topology.07.3.html#999793', '');" title="Configuring a Basic Topology">” </a>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1003289">Configure policies. Policies are typically bound to topologies. Policy application assigns user </a>traffic to the corresponding network point.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999867">Policies define user access rights (filtering or ACL)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999868">Polices reference user's rate control profile.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999872">For more information, see </a><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_policy.08.1.html#999736', '');" title="Configuring Policies">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_policy.08.1.html#999736', '');" title="Configuring Policies">Configuring Policies</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_policy.08.1.html#999736', '');" title="Configuring Policies">” </a>.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">7.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999873">Configure WLAN services.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999874">Define SSID and privacy settings for the wireless link.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999875">Select the set of APs/Radios on which the service is present.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999876">Configure the method of credential authentication for wireless users (None, Internal CP, </a>External CP, GuestPortal, 802.1x[EAP]) </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999880">For more information, see </a><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wlan_service.09.1.html#999736', '');" title="Configuring WLAN Services">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wlan_service.09.1.html#999736', '');" title="Configuring WLAN Services">Configuring WLAN Services</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'hwc_wlan_service.09.1.html#999736', '');" title="Configuring WLAN Services">” </a>.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">8.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999881">Create the VNSs. </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999882">A VNS binds a WLAN Service to a Policy that will be used for default assignment upon a </a>users’ network attachment.</div>
+      <div class="List1Sub"><a name="999883">You can create topologies, policies, and WLAN services first, before VNS configuration a VNS, </a>or you can select one of the wizards (such as the VNS wizard), or you can simply select to create new VNS. </div>
+      <div class="List1Sub"><a name="999884">The VNS page then allows for in-place creation and definition of any dependency it may </a>require, such as:</div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999885">Creating a new WLAN Service</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999886">Creating a new policy</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999887">Creating a new topology (within a policy)</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999888">Creating new rate controls, etc.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999889">The default shipping configuration does not ship any pre-configured WLAN Services, VNSs, </a>or Policies.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">9.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999890">Install, register, and assign APs to the VNS.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999893">Confirm the latest firmware version is loaded. For more information, see </a>“<span class="xref">Performing Wireless AP software maintenance</span>” .</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999898">Deploy </a><span class="I">W</span><span class="I">ireless AP</span>s to their corresponding network locations.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999899">If applicable, configure a default AP template for common radio assignment, whereby </a>APs automatically receive complete configuration. For typical deployments where all APs are to have the same configuration, this feature will expedite deployment, as an AP will automatically receive full configuration (including VNS-related assignments) upon initial registration with the Enterasys Wireless Controller. If applicable, modify the properties or settings of the <span class="I">W</span><span class="I">ireless AP</span>s. For more information, see <span class="xref">Chapter&nbsp;4</span>, <span class="xref">Configuring the Wireless AP</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999915">Connect the </a><span class="I">W</span><span class="I">ireless AP</span>s to the Enterasys Wireless Controller. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999919">Once the </a><span class="I">W</span><span class="I">ireless AP</span>s are powered on, they automatically begin the Discovery process of the Enterasys Wireless Controller, based on factors that include:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999926">Their Registration mode (on the </a><span class="Bold">W</span><span class="Bold">ireless AP Registration</span> screen)</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999927">The enterprise network services that will support the discovery process</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

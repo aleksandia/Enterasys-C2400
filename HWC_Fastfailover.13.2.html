@@ -1,0 +1,860 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Availability</title>
+    <link rel="StyleSheet" href="css/HWC_Fastfailover.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_Fastfailover.13.1.html#1001598">Availability and Session Availability</a> : Availability</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="1001598">Availability</a></div>
+      <div class="Body"><a name="1001602">The Enterasys Wireless Controller, Access Points and Convergence Software system provides the </a>availability feature to maintain service availability in the event of a Enterasys Wireless Controller outage.</div>
+      <div class="Body"><a name="999757">The availability feature links two Enterasys Wireless Controllers — the primary controller and the </a>secondary controller (backup controller). The primary and the secondary controllers share information about their Wireless APs. If the primary controller fails, its Wireless APs failover to the secondary controller. The secondary controller provides the wireless network and pre-assigned VNSs for the Wireless APs.</div>
+      <div class="N_Spacer"><a name="999763">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999760">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999762">During the failover event, the maximum number of failover APs the secondary controller can </a>accommodate is equal to the maximum number of APs supported by the hardware platform.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999764">Wireless APs that attempt to connect to the secondary controller during a failover event are </a>assigned to the WLAN Service that is defined in the system’s default AP configuration, provided the administrator has not assigned the failover Wireless APs to one or more VNSs. If a system default AP configuration does not exist for the controller (and the administrator has not assigned the failover Wireless APs to any WLAN Service), the APs will not be assigned to any WLAN Service during the failover.</div>
+      <div class="Body"><a name="999770">A Enterasys Wireless Controller will not accept a connection by a foreign AP if the Enterasys </a>Wireless Controller believes its availability partner controller is in service.<br />Also, the default Wireless AP configuration assignment is only applicable to new APs that failover to the backup controller. Any Wireless AP that has previously failed over and is already known to the backup system will receive the configuration already present on that system. For more information, see “<span class="xref">Configuring the default Wireless AP settings</span>” .</div>
+      <div class="Body"><a name="999775">During the failover event when the Wireless AP connects to the secondary controller, the users are </a>disassociated from the Wireless AP. Consequently, the users must log on again and be authenticated on the secondary controller before the wireless service is restored.</div>
+      <div class="N_Spacer"><a name="999784">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999778">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999780">If you want the mobile user’s session to be maintained, you must use the ‘session availability’ </a>feature that enables the primary controller’s Wireless APs to failover to the secondary controller fast enough to maintain the session availability (user session). For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Fastfailover.13.3.html#1000165', '');" title="Session Availability">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Fastfailover.13.3.html#1000165', '');" title="Session Availability">Session Availability</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Fastfailover.13.3.html#1000165', '');" title="Session Availability">” </a>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999785">The availability feature provides Wireless APs with a list of local active interfaces for the active </a>controller as well as the active interfaces for the backup controller. The list is sorted by top-down priority. </div>
+      <div class="Body"><a name="999786">If the connection with an active controller link is lost (poll failure), the Wireless AP automatically </a>scans (pings) all addresses in its availability interface list. The Wireless AP then connects to the highest priority interface that responds to its probe. </div>
+      <div class="Heading2"><a name="999787">Events and Actions in Availability</a></div>
+      <div class="Body"><a name="999791">If one of the Enterasys Wireless Controllers in a pair fails, the communication between the two </a>Enterasys Wireless Controllers stops. This triggers a failover condition and a critical message is displayed in the information log of the secondary Enterasys Wireless Controller.</div>
+      <div class="N_Spacer"><a name="999801"><img class="Default" src="images/Logs_Info-new.jpg" width="459" height="304" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body"><a name="999808">After a </a><span class="I">Wireless AP</span> on the failed Enterasys Wireless Controller loses its connection, it will try to connect to all enabled interfaces on both controllers without rebooting. If the <span class="I">Wireless AP</span> is not successful, it will begin the discovery process. If the <span class="I">Wireless AP is not successful in connecting to </span><span class="I">the </span>Enterasys Wireless Controller after five minutes of attempting, the <span class="I">Wireless AP</span> will reboot if there is no <span class="Bold">Bridge traffic locally at the AP</span> topology associated to it.</div>
+      <div class="Body"><a name="999821">All mobile user’s sessions using the failover Wireless AP will terminate except those associated to </a>a <span class="Bold">Bridge traffic locally at the AP</span> and if the <span class="Bold">Maintain client sessions in event of poll failure</span> option is enabled on the <span class="Bold">AP Properties</span> tab or <span class="Bold">AP Default Settings</span> screen.</div>
+      <div class="Body"><a name="999828">When the </a><span class="I">Wireless AP</span>s connect to the second Enterasys Wireless Controller, they are either assigned to the VNS that is defined in the system’s default AP configuration or manually configured by the administrator. The mobile users log on again and are authenticated on the second Enterasys Wireless Controller.</div>
+      <div class="Body"><a name="999839">When the failed Enterasys Wireless Controller recovers, each Enterasys Wireless Controller in the </a>pair goes back to normal mode. They exchange information including the latest lists of registered <span class="I">Wireless AP</span>s. The administrator must release the <span class="I">Wireless AP</span>s manually on the second Enterasys Wireless Controller, so that they may re-register with their home Enterasys Wireless Controller. Foreign APs can now all be released at once by using the <span class="Bold">Foreign</span> button on the <span class="Bold">Access Approval</span> screen to select all foreign APs, and then clicking <span class="Bold">Release</span>. </div>
+      <div class="Body"><a name="999852">To support the availability feature during a failover event, you need to do the following:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999853">Monitor the critical messages for the failover mode message, in the information log of the </a>remaining Enterasys Wireless Controller (in the <span class="Bold">Logs &amp; Traces </span>section of the Enterasys Wireless Assistant).</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999865">After recovery, on the Enterasys Wireless Controller that did not fail, select the foreign </a><span class="I">Wireless AP</span>s, and then click <span class="Bold">Release</span> on the <span class="Bold">Access Approval</span> screen.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading2"><a name="999867">Availability Prerequisites</a></div>
+      <div class="Body"><a name="999868">Before you configure availability, you must do the following:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999872">Choose the primary and secondary Enterasys Wireless Controllers.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999873">Verify the network accessibility for the UDP connection between the two controllers. The </a>availability link is established as a UDP session on port 13911.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999874">Set up a DHCP server for AP subnets to support Option 78 for SLP, so that it points to the IP </a>addresses of the physical interfaces on both the Enterasys Wireless Controllers.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999878">Ensure that the </a><span class="Bold">Poll Timeout</span> value on the <span class="Bold">AP Properties </span>tab <span class="Bold">Advanced</span> dialog is set to 1.5 to 2 times of <span class="Bold">Detect link failure</span> value on the <span class="Bold">Enterasys Wireless Controller &gt; Availability</span> screen. For more information, see “<span class="xref">Configuring a Wireless AP’s properties</span>” .</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999885">If the </a><span class="Bold">Poll Timeout</span> value is less than 1.5 to 2 times of <span class="Bold">Detect link failure value</span>, the Wireless AP failover will not succeed because the secondary controller will not be 'ready' to accept the failover APs. </div>
+      <div class="List1Sub"><a name="999886">On the other hand, if the </a><span class="Bold">Poll Timeout</span> value is more than 1.5 to 2 times of <span class="Bold">Detect link failure </span><span class="Bold">value</span>, the Wireless APs failover will be unnecessarily delayed, because the Wireless APs will continue polling the primary controller even though the secondary controller is ready to accept them as the failover APs.</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999887">To achieve ideal availability behavior, you must set the </a><span class="Bold">Poll Timeout</span> value for all Wireless APs to 15 seconds, and the <span class="Bold">Detect link failure</span> on the <span class="Bold">Enterasys Wireless Controller &gt; </span><span class="Bold">Availability</span> screen to ten seconds.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading2"><a name="999892">Configuring Availability Using the Availability Wizard</a></div>
+      <div class="Body"><a name="999895">The availability wizard allows you to create an availability pair from one of the Enterasys Wireless </a>Controllers that will be in the availability pair. When creating the availability pair, you also have the option to synchronize VNS definitions and GuestPortal user accounts between the paired Enterasys Wireless Controllers.</div>
+      <div class="Heading4"><a name="999900">To Configure Availability Using the Availability Wizard:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999903">From the main menu, click </a><span class="Bold">Wireless Controller Configuration</span>. The <span class="Bold">Enterasys Wireless </span><span class="Bold">Controller Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999905">In the left pane, click </a><span class="Bold">Availability</span>. The availability configuration screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999906">In the </a><span class="Bold">Availability Wizard</span> section, click <span class="Bold">Start</span>. The <span class="Bold">Availability Pair Wizard</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999910"><img class="Default" src="images/Controller_avail_wizard-new.jpg" width="471" height="302" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999911">In the </a><span class="Bold">Connection Details</span> section, do the following:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999912">Select Port</a></span> — Select the port and IP address of the primary controller that is to be used to establish the availability link.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999913">Peer Controller IP</a></span> — Type the IP address of the peer (secondary) controller. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999914">User</a></span> — Type the login user name credentials of an account that has full administrative privileges on the peer controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999915">Password</a></span> — Type the login password used with the user ID to login to the peer controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999916">Enable Fast Failover</a></span> — Select this checkbox to enable Fast Failover for the availability pair. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999917">In the </a><span class="Bold">Synchronize Options</span> section, do the following:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999918">Synchronize System Configuration </a></span>— Select this checkbox to push the configured <span class="Bold">Routed</span> and <span class="Bold">Bridge Traffic Locally at HWC</span> VNS definitions from the primary controller to the peer controller. <span class="Bold">WDS</span> and <span class="Bold">3rd Party AP</span> VNS definitions are ignored and not synchronized.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999924">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999921">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999923">Synchronizing the VNS definitions will delete and replace existing VNS definitions on the </a>peer controller. </div>
+          </td>
+        </tr>
+      </table>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999925">Synchronize Guest Portal Accounts </a></span>— Select this checkbox to push GuestPortal user accounts to the peer controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999926">Click </a><span class="Bold">Next</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Num1_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Num1_inner" style="width: 18pt; white-space: nowrap;">(1)	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Num1_inner"><a name="999933">If you are synchronizing topology definitions, the </a><span class="Bold">Topology Definitions</span> screen is displayed. Do the following:In the <span class="Bold">Synchronization Settings</span> section, complete the topology properties that are missing. Any topology that did not already exist on the peer controller will have missing properties on the Topology Definitions screen.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Sub"><a name="999934">The fields configured are actual parameter values that are configured at the remote </a>Controller with respect to associated topologies chosen for synchronization. Some of these parameters are: Interface IP address, Netmask, L2 port, VLAN ID, DHCP range, etc.</div>
+      <div class="List3NumN_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3NumN_inner" style="width: 18pt; white-space: nowrap;">(2)	</div>
+            </td>
+            <td width="100%">
+              <div class="List3NumN_inner"><a name="999935">Click </a><span class="Bold">Finish</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999936">If you are not synchronizing topology definitions, the availability wizard completes the </a>configuration. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">7.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999937">Click </a><span class="Bold">Close</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999938">This operation marks the desired topologies for synchronization. The two controllers exchange </a>information and the configuration is applied to the remote controller.</div>
+      <div class="Body"><a name="999939">On the local controller, the “Enable Synchronization of System Configuration” becomes selected. </a>This can be double checked by navigating to VNS Configuration, Global and then Sync Summary. This tab also lists all topologies, policies, WLAN Services and VNSes with their synchronization status (on or off).</div>
+      <div class="Body"><a name="999940">The Sync status for any of these elements can also be changed from this tab.</a></div>
+      <div class="Body"><a name="999941">All these configurable elements have a </a><span class="Bold">Synchronize</span> check box (on their main/general configuration tab) that allows for individual control and selection of availability from the main element configuration page.</div>
+      <div class="Heading2"><a name="999942">Configuring Availability Manually</a></div>
+      <div class="Body"><a name="999946">When configuring availability manually, you configure each Enterasys Wireless Controller </a>separately. </div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999952">On the Enterasys Wireless Controller Configuration </a><span class="Bold">Availability </span>screen, set up the Enterasys Wireless Controller in <span class="Bold">Paired</span> Mode.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999954">On the </a><span class="Bold">VNS </span>configuration window, define a VNS (through topology, WLAN service, policy and VNS configuration) on each Enterasys Wireless Controller with the same SSID. The IP addresses must be unique. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.5.html#1000115', '');" title="Manually Creating a VNS">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.5.html#1000115', '');" title="Manually Creating a VNS">Manually Creating a VNS</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_VNSConfiguration.10.5.html#1000115', '');" title="Manually Creating a VNS">” </a>. A Enterasys Wireless Controller VLAN Bridged topology can permit two controllers to share the same subnet. This setup provides support for mobility users in a VLAN Bridged VNS.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999970">On both Enterasys Wireless Controllers, on the </a><span class="I">Wireless AP Registration screen, </span>select the Security Mode <span class="Bold">Allow only approved Wireless APs to connect</span><span class="I" style="font-weight: normal;"> option </span>so that no more <span class="I">Wireless AP</span>s can register unless they are approved by the administrator.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999983">On each Enterasys Wireless Controller, on the </a><span class="I">Wireless AP configuration </span><span class="Bold">Access Approval</span> screen, check the status of the <span class="I">Wireless AP</span>s and approve any APs that should be connected to that controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999987">System AP defaults can be used to assign a group of VNSs to the foreign APs:</a></div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999988">If the APs are not yet known to the system, the AP will be initially configured according to </a>AP default settings. To ensure better transition in availability, Siemens recommends that the AP default settings match the desired assignment for failover APs.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999989">AP assignment to WLAN Services according to the AP default settings can be overwritten </a>by manually modifying the AP assignment. (For example, select and assign each WLAN service that the AP should connect to.)</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999990">If specific foreign APs have been assigned to a WLAN service, those specific foreign AP </a>assignments are used.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999992">An alternate method to setting up APs includes:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999999">Add each </a><span class="I">Wireless AP</span> manually to each Enterasys Wireless Controller. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000003">On the </a><span class="Bold">AP Properties</span> screen, click <span class="Bold">Add Wireless AP</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000010">Define the </a><span class="I">Wireless AP,</span> and then click <span class="Bold">Add Wireless AP</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1000012">Manually defined APs will inherit the default AP configuration settings.</a></div>
+      <div class="N_Spacer"><a name="1000030">&nbsp;</a></div>
+      <table class="Caution" style="text-align: left; width: 433.0656pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Caution_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="caution-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000015">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.3216pt;">
+            <div class="N_Caution_003aContent">
+              <span class="Bold">Caution: </span><a name="1000020">If two Enterasys Wireless Controllers are paired and one has the </a><span class="Bold">Allow All</span> option set for <span class="I">Wireless AP</span> registration, all <span class="I">Wireless AP</span>s will register with that Enterasys Wireless Controller.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading3"><a name="1000031">Setting the Primary or Secondary Enterasys Wireless Controllers for Availability</a></div>
+      <div class="Heading4"><a name="1000037">To Set the Primary or Secondary Enterasys Wireless Controllers for Avail</a>ability:</div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="1000038">From the main menu, click </a><span class="Bold">Wireless Controller Configuration</span>. The <span class="Bold">Wireless Controller </span><span class="Bold">Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000039">In the left pane, click </a><span class="Bold">Availability</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000043"><img class="Default" src="images/Controller_avail_wizard-new.jpg" width="471" height="302" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000044">To enable availability, select the </a><span class="Bold">Paired</span> option.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000045">Do one of the following:</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000046">For a primary controller, in the </a><span class="Bold">Wireless Controller IP Address</span> box, type the <span class="Bold">IP address</span> of the data interface of the secondary Enterasys Wireless Controller. This IP address must be on a routable subnet between the two Enterasys Wireless Controllers.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000053">For a secondary controller, in the </a><span class="Bold">Wireless Controller IP Address</span> box, type the IP address of the Management port or data interface of the primary Enterasys Wireless Controller.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000060">Set this Enterasys Wireless Controller as the primary or secondary connection point:</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000064">To set this Enterasys Wireless Controller as the </a><span class="Bold">primary connection point</span>, select the <span class="Bold">Current Wireless Controller is primary connect point </span>checkbox.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000068">To set this Enterasys Wireless Controller as the </a><span class="Bold">secondary connection point</span>, clear the <span class="Bold">Current Wireless Controller is primary connect point </span>checkbox.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="1000069">If the </a><span class="Bold">Current Wireless Controller is primary connect point</span> checkbox is selected, the specified controller sends a connection request. If the <span class="Bold">Current Wireless Controller is primary </span><span class="Bold">connect point</span> checkbox is cleared, the specified controller waits for a connection request. Confirm that one controller has this checkbox selected, and the second controller has this checkbox cleared, since improper configuration of this option will result in incorrect network configuration.</div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000070">On both the primary and secondary controllers, type the</a><span class="Bold"> Detect link failure value</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000076">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000073">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000075">Ensure that the </a><span class="Bold">Detect link failure</span> value on both the controllers is identical.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">7.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000077">On both the primary and secondary controllers, select the </a><span class="Bold">Synchronize GuestPortal Guest </span><span class="Bold">Users </span>option to synchronize GuestPortal guest accounts between the controllers.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">8.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000078">From the main menu, click </a><span class="Bold">Wireless AP Configuration</span>. The Enterasys Wireless<span class="Bold"> AP </span><span class="Bold">Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">9.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000081">In the left pane, click </a><span class="Bold">AP Registration</span>. To set the <span class="Bold">security mode</span> for the Enterasys Wireless Controller, select one of the following options:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1000086">Allow all Wireless APs to connect </a></span>— If the Enterasys Wireless Controller does not recognize the serial number, it sends a default configuration to the <span class="I">Wireless AP</span>. Or, if the Enterasys Wireless Controller recognizes the serial number, it sends the specific configuration (port and binding key) set for that <span class="I">Wireless AP</span>. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="1000099">Allow only approved Wireless APs to connect </a></span>— If the Enterasys Wireless Controller does not recognize the serial number, the Wireless APs will be in pending mode and the administrator must manually approve them. Or, if the Enterasys Wireless Controller recognizes the serial number, it sends the configuration for that <span class="I">Wireless AP</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000129">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000108">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000110">During the initial setup of the network, Siemens recommends that you select the </a><span class="Bold">Allow all </span><span class="Bold">Wireless APs to connect</span> option. This option is the most efficient way to get a large number of <span class="I">Wireless AP</span>s registered with the Enterasys Wireless Controller.<br /><br />Once the initial setup is complete, Siemens recommends that you reset the security mode to the <span class="Bold">Allow only approved Wireless APs to connect</span> option. This option ensures that no unapproved <span class="I">Wireless AP</span>s are allowed to connect. For more information, see“<span class="xref">Configuring Wireless AP settings</span>” .</div>
+          </td>
+        </tr>
+      </table>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">10.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000130">To save your changes, click </a><span class="Bold">Save</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000148">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000133">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000140">When two Enterasys Wireless Controllers have been paired as described above, each </a>Enterasys Wireless Controller's registered <span class="I">Wireless AP</span>s will appear as foreign on the other controller in the list of available <span class="I">Wireless AP</span>s when configuring a VNS topology.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">11.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000149">Verify that availability is configured correctly.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading3"><a name="1000150">Verifying Availability</a></div>
+      <div class="List1Sub"><span class="Bold"><a name="1000151">To verify that availability is configured correctly</a></span>:</div>
+      <div class="List2Num1_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Num1_inner" style="width: 18pt; white-space: nowrap;">a.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Num1_inner"><a name="1000152">From the main menu of either of the two controllers, click </a><span class="Bold">Reports</span>. The <span class="Bold">HiPath Reports &amp; </span><span class="Bold">Displays </span>screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000156"><img class="Default" src="images/list_of_displays.jpg" width="468" height="325" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">b.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1000157">From the </a><span class="Bold">Reports and Displays</span> menu, click <span class="Bold">Wireless AP Availability</span>. The <span class="Bold">Wireless </span><span class="Bold">Availability Report</span> is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000161"><img class="Default" src="images/WirelessAPAvail_legacy.gif" width="566" height="424" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">c.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="1000162">Check the statement at the top of the screen. </a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Sub"><a name="1000163">If the statement reads </a><span class="Bold">Availability link is up</span>, the availability feature is configured correctly. If the statement reads <span class="Bold">Availability link is down</span>, check the configuration error logs. For more information on logs, see the Enterasys Wireless<span style="font-style: italic;"> Controller, Access Points and </span><span class="Italic">Convergence Software Maintenance Guide</span>.</div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

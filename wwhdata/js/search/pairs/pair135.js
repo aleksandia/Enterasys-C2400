@@ -1,0 +1,24 @@
+function FileData_Pairs(x)
+{
+x.t("refer","page");
+x.t("source","code");
+x.t("guestportal","source");
+x.t("guestportal","sample");
+x.t("sample","footer");
+x.t("sample","header");
+x.t("default","guestportal");
+x.t("footer","page");
+x.t("ticket","page");
+x.t("c-1","guestportal");
+x.t("c-4","guestportal");
+x.t("c-5","www.enterasys.com");
+x.t("www.enterasys.com","1-978-684-1000");
+x.t("code","default");
+x.t("code","information");
+x.t("header","page");
+x.t("page","ticket");
+x.t("page","c-1");
+x.t("page","c-4");
+x.t("page","c-5");
+x.t("information","refer");
+}

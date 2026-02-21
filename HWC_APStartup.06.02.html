@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Wireless AP Overview</title>
+    <link rel="StyleSheet" href="css/HWC_APStartup.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="HWC_APStartup.06.01.html#999801">Configuring the Wireless AP</a> : Wireless AP Overview</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999801">Wireless AP Overview</a></div>
+      <div class="Body"><a name="999805">The </a><span class="I">W</span><span class="I">ireless AP</span> uses the 802.11 wireless standards (802.11a/b/g/n) for network communications and bridges network traffic to an Ethernet LAN. The <span class="I">W</span><span class="I">ireless AP</span> runs proprietary software that allows it to communicate only with the Enterasys Wireless Controller.</div>
+      <div class="Body"><a name="999815">The </a><span class="I">W</span><span class="I">ireless AP</span> physically connects to a LAN infrastructure and establishes an IP connection to the Enterasys Wireless Controller, which manages the <span class="I">W</span><span class="I">ireless AP</span> configuration through the Enterasys Wireless Assistant. The Enterasys Wireless Controller also provides centralized management (verification and upgrade) of the <span class="I">W</span><span class="I">ireless AP</span> firmware image.</div>
+      <div class="Body"><a name="1012527">A UDP-based protocol enables communication between the </a><span class="I">W</span><span class="I">ireless AP and </span>the Enterasys Wireless Controller. The UDP-based protocol encapsulates IP traffic from the <span class="I">W</span><span class="I">ireless AP</span> and directs it to the Enterasys Wireless Controller. The Enterasys Wireless Controller decapsulates the packets and routes them to the appropriate destinations, while managing sessions and applying policies.</div>
+      <div class="Heading4"><a name="999850">Deploying a </a>Wireless AP with External Antennas</div>
+      <div class="Body"><a name="999854">Some </a>Wireless AP models support external antennas. The external antennas are individually certified and determine the available channel list and the maximum transmitting power for the country in which the Wireless AP is deployed. For a list of the external antennas that can be used with each antenna model and how to install them, refer to the <span class="Italic">Enterasys Wireless External Antenna </span><span class="Italic">Site Preparation and Installation Guide</span>.</div>
+      <div class="Body"><a name="1012677">The following </a>Wireless AP models support external antennas:</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999867">AP2620</a></span> — an Enterasys Standard Wireless AP model.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999871">AP2660</a></span> — an Enterasys Wireless Outdoor AP model.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999878">AP3620</a></span> — an Enterasys Wireless 802.11n AP model.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1012700">AP3640</a></span> — an Enterasys Wireless Standalone AP model.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1012715">AP3660</a></span> — an Enterasys Wireless Outdoor AP model.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999879">AP4102/4102C</a></span> — access points that are 802.11a/b/g AP models. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><a name="999883">When you deploy a </a>Wireless AP with external antennas, you must: </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999890">Configure the </a>Wireless AP to indicate if the external antennas, and not the Wireless AP, are deployed indoor or outdoor. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999891">Configure the antenna selection for the Wireless AP.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999900">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999894">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999899">An individual Enterasys </a>Wireless AP cannot support an indoor mounted antenna and an outdoor mounted antenna simultaneously. The AP4102/4102C, however, can support both indoor and outdoor antennas simultaneously.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999907">Deploying a </a>Wireless AP with external antennas is part of the Wireless AP configuration process. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1002572', '');" title="Configuring Wireless AP Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1002572', '');" title="Configuring Wireless AP Settings">Configuring Wireless AP Settings</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1002572', '');" title="Configuring Wireless AP Settings">” </a>.</div>
+      <div class="Heading2"><a name="999915">Enterasys Standard </a>Wireless AP</div>
+      <div class="Body"><a name="999919">The Enterasys Standard </a>Wireless AP is available in the following models:</div>
+      <table class="N2column" style="text-align: left; width: 432.47736000000003pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 3‑1&nbsp;<a name="1012541">Enterasys Standard Wireless AP Models</a></div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 162.28872pt;">
+            <div class="CellHeading"><a name="1012545">AP Model</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 270.18864pt;">
+            <div class="CellHeading"><a name="1012547">Description</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1012549">AP2610</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1012551">Internal antenna, internal dual (multimode) diversity </a></span><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;">antennas</span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1012553">AP2620</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1012555">External antenna (dual external antennas), RP-SMA </a></span><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;">connectors</span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1012557">AP2605</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1012559">Two external, non-detachable antennas</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1012561">AP4012/4102C</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1012563">Integrated and external antenna</a></span></div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999929">Each model, except for the AP4102/4102C APs, has two radios — Radio 1</a><span class="Bold"> </span>and Radio 2. <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#1010097', '');" title="Wireless AP Overview">Figure&nbsp;3‑1</a></span> shows a block diagram of the Enterasys Standard Wireless AP equipped with external antennas.</div>
+      <div class="Heading3"><a name="999931">Enterasys Standard Wireless AP Radios</a></div>
+      <div class="N_Spacer"><a name="999940">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999934">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999936">The following access point radio discussion does not apply to the AP4102/4102C access </a>points. For more information on the AP4102/4102C access points, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#999975', '');" title="Wireless AP Overview">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#999975', '');" title="Wireless AP Overview">AP4102/4102C Access Points</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#999975', '');" title="Wireless AP Overview">” </a>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="999943">The Enterasys Standard Wireless AP is equipped with two radios — Radio 1</a><span class="Bold"> </span>and Radio 2. </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999944">Radio 1</a></span> supports the 5 GHz radio, with radio mode <span class="Bold">a.</span></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999945">Radio 2</a></span> supports the 2.4 GHz radio, with radio modes <span class="Bold">b</span>, <span class="Bold">g</span>, and <span class="Bold">b/g.</span></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><span class="Bold"><a name="999946">Radio 1</a></span> and <span class="Bold">Radio 2</span> are connected to both external antennas — EA1 and EA2.</div>
+      <div class="Body"><a name="1010095">The following is a block diagram of the Enterasys Standard Wireless AP equipped with external </a>antennas.</div>
+      <div class="FigureTitle">Figure 3‑1&nbsp; <a name="1010097">Enterasys Standard Wireless AP’s Baseband</a></div>
+      <div class="N_Spacer_003aFigure"><a name="1010101"><img class="Default" src="images/HWC_APStartup.06.02.1.jpg" width="489" height="620" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body"><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#1010097', '');" title="Wireless AP Overview" name="1010069">Figure&nbsp;3‑1</a></span> illustrates the following:</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1010070">The Enterasys Standard Wireless AP has two radios — </a><span class="Bold">Radio 1 </span>and <span class="Bold">Radio 2</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1010071">Radio 1</a></span> supports the 5 GHz radio, with radio mode <span class="Bold">a.</span></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999960">Radio 2</a></span> supports the 2.4 GHz radio, with radio modes <span class="Bold">b</span>, <span class="Bold">g</span>, and <span class="Bold">b/g.</span></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999961">Radio 1</a></span> and <span class="Bold">Radio 2</span> are connected to both external antennas — EA1 and EA2.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><span class="Bold"><a name="999962">5 GHz radio supporting the 802.11a standard</a></span> — The 802.11a standard is an extension to 802.11 that applies to wireless LANs and provides up to 54 Mbps in the 5-GHz band. The 802.11a standard uses an orthogonal frequency division multiplexing encoding scheme, rather than Frequency-Hopping Spread Spectrum (FHSS) or Direct-Sequence Spread Spectrum (DSSS).</div>
+      <div class="Body"><span class="Bold"><a name="999963">2.4 GHz radio supporting the 802.11b/g standards</a></span> — The 802.11g standard applies to wireless LANs and specifies a transmission rate of 54 Mbps. The 802.11b (High Rate) standard is an extension to 802.11 that specifies a transmission rate of 11 Mbps. Since 802.11g uses the same communication frequency range as 802.11b (2.4 GHz), 802.11g devices can co-exist with 802.11b devices on the same network.</div>
+      <div class="Body"><a name="999964">The radios are enabled or disabled through the </a>Enterasys Wireless Assistant. Both radios can be enabled to offer service simultaneously. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003942', '');" title="Configuring Wireless AP Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003942', '');" title="Configuring Wireless AP Settings">Modifying Wireless AP 2610/2620 Radio Properties</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003942', '');" title="Configuring Wireless AP Settings">” </a>.</div>
+      <div class="Body"><a name="999968">The Unlicensed National Information Infrastructure (U-NII) bands are three frequency bands of </a>100 MHz each in the 5 GHz band, designated for short-range, high-speed, wireless networking communication.</div>
+      <div class="Body"><a name="999969">The Wireless AP supports the full range of 802.11a:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999970">5.15 to 5.25 GHz — U-NII Low Band</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999971">5.25 to 5.35 GHz — U-NII Middle Band</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999972">5.47 to 5.725 GHz — UNII 2+</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="999973">5.725 to 5.825 GHz — U-NII High Band</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading3"><a name="999975">AP4102/4102C Access Points</a></div>
+      <div class="Body"><a name="999976">The AP4102 and AP4102C access points are Enterasys manufactured access points that run </a>Enterasys WLAN software. The AP4102/4102C access point has 2 integrated dual-band antennas. Diversity, which is the use of two antennas to increase the odds that a better radio stream is received on either of the antennas, is supported only with integrated antennas. </div>
+      <div class="Body"><a name="999977">The available external antennas for the AP4102/4102C access point are listed in </a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#1021192', '');" title="Wireless AP Overview">Table&nbsp;3‑2</a></span></div>
+      <table class="N2column" style="text-align: left; width: 354.97728pt;" cellspacing="0" summary="">
+        <caption>
+          <div class="TableTitle">Table 3‑2&nbsp;<a name="1021192">Available Antennas for the AP4102/4102C</a></div>
+        </caption>
+        <tr>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 181.458pt;">
+            <div class="CellHeading"><a name="1021196">Left Antennas</a></div>
+          </td>
+          <td style="background-color: #E0E0E0; border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 4pt; padding-right: 4pt; padding-top: 5pt; vertical-align: bottom; width: 173.51928pt;">
+            <div class="CellHeading"><a name="1021198">Right Antennas</a></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021200">RBT4K - AG - IA, 2 dBi</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021202">RBT4K - AG - IA, 4 dBi</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021204">RBTES - BG - M08M, 8dBi</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021206">RBTES - AH - M10M, 110 dBi</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021208">RBTES - BG - P18M, 18 dBi</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021210">RBTES - AH - P23M, 23 dBi</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021212">RBTES - BG - S1490M, 14 dBi</a></span></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021214">RBTES - AM - M10M, 10 dBi</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1021987">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021989">RBTES - AW - S1590M, 15 dBi 90 Deg</a></span></div>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><a name="1021983">&nbsp;</a></div>
+          </td>
+          <td style="border-bottom-color: #000000; border-bottom-style: solid; border-bottom-width: 1px; border-top-color: #000000; border-top-style: solid; border-top-width: 1px; padding-bottom: 1pt; padding-left: 2pt; padding-right: 3pt; padding-top: 1pt; vertical-align: top;">
+            <div class="CellBody"><span style="font-family: &quot;Palatino Linotype&quot;; font-size: 10.0pt;"><a name="1021985">RBTES - AW - S1590M, 16 dBi 60 Deg</a></span></div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="1022174">The antenna selection automatically restricts channels and respective power settings according to </a>certifications.</div>
+      <div class="Heading2"><a name="999992">E</a>nterasys Wireless Outdoor APs</div>
+      <div class="Body"><a name="999993">The </a>Enterasys Wireless Outdoor AP enables you to extend your Wireless LAN beyond the confines of indoor locations. The Enterasys Wireless Outdoor AP is resistant to harsh outdoor conditions and extreme temperatures. Using the advanced wireless distribution feature of the Enterasys Wireless LAN, the Enterasys Wireless Outdoor AP can extend your Wireless LAN to outdoor locations without Ethernet cabling. A mounting bracket is available to enable quick and easy mounting of the Enterasys Wireless Outdoor APs to walls, rails, and poles.</div>
+      <div class="Body"><a name="999994">The </a>Enterasys Wireless Outdoor AP supports 802.11a, 802.11g, and full backward compatibility with legacy 802.11b devices. </div>
+      <div class="Body"><a name="999995">The </a>Enterasys Wireless Outdoor AP is available in three models:</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999996">AP2650</a></span> — Internal antenna, internal dual (multimode) diversity antennas</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="999997">AP2660</a></span> — External antenna (dual external antennas), RP-SMA connectors</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1012818">AP3660 </a></span>— External antenna (dual external antennas), RP-SMA connectors</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1010124">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1010118">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1010120">Any Outdoor AP model number in the </a><span class="Bold">Hardware Version</span> box on the <span class="Bold">AP Properties</span> tab that ends with -1 is an Outdoor AP that contains the new radio card. For example, the Enterasys Wireless AP2650-1 Internal.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading2"><a name="1010129">Enterasys </a>Wireless 802.11n AP</div>
+      <div class="Body"><a name="1010133">The </a>Enterasys Wireless 802.11n AP delivers total data rates of up to 300 Mbps, depending on its configuration. The improved throughput of 300 Mbps is spread over a number of simultaneous users so that the Wireless 802.11n AP provides mobile users with an experience similar to that of a wired 100 Mbps Ethernet connection — the standard for desktop connectivity. </div>
+      <div class="Body"><a name="1000015">To configure the </a>Enterasys Wireless 802.11n AP to achieve this high link rate, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003836', '');" title="Configuring Wireless AP Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003836', '');" title="Configuring Wireless AP Settings">Achieving High Throughput with the Wireless 802.11n AP</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003836', '');" title="Configuring Wireless AP Settings">” </a>.</div>
+      <div class="N_Spacer"><a name="1000025">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000019">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000024">The </a>Wireless 802.11n AP is backward-compatible with existing <br />802.11a/b/g networks.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="N_Spacer"><a name="1000034">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000028">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000033">The </a>Wireless 802.11n AP cannot operate as a stand-alone access point. </div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading4"><a name="1000035">MIMO</a></div>
+      <div class="Body"><a name="1000036">The mainstay of 802.11 AP is MIMO (multiple input, multiple output) — a technology that uses </a>advanced signal processing with multiple antennas to improve the throughput. MIMO takes advantage of multipath propagation to decrease packet retries to improve the fidelity of the wireless network. </div>
+      <div class="Body"><a name="1000037">The 802.11n AP’s MIMO radio sends out one or two radio signals through its three antennas. Each </a>of these signals is called a spatial stream. Because the location of the antennas on the 802.11n AP is spaced out, each spatial stream follows a slightly different path to the client device. Furthermore, the two spatial streams get multiplied into several streams as they bounce off the obstructions in the vicinity. This phenomenon is called multipath. Since these streams are bounced from different surfaces, they follow different paths to the client device. The client device, which is also 802.11n compliant, also has multiple antennas. Each of the antennas independently decodes the arriving signal. Then each antenna’s decoded signal is combined with the decoded signals from the other antennas. The software algorithm uses the redundancy to extract one or two spatial streams and enhances the streams’ ‘signal to noise ratio’. </div>
+      <div class="Body"><a name="1000038">The client device too sends out one or two spatial streams through its multiple antennas. These </a>spatial streams get multiplied into several steams as they bounce off the obstructions in the vicinity en route to the 802.11n AP. The 802.11n AP's MIMO receiver receives these multiple streams with three antennas. Each of the three antennas independently decodes the arriving signal. Then each antennas's decoded signal is combined with the decoded signals from the other antennas. The 802.11n AP's MIMO receiver again uses the redundancy to extract one or two spatial streams and enhances the streams' ‘signal to noise ratio.’ </div>
+      <div class="Body"><a name="1000039">By using the multiple streams, MIMO doubles the throughput.</a></div>
+      <div class="FigureTitle">Figure 3‑2&nbsp; <a name="1000040">MIMO in </a>Enterasys Wireless 802.11n AP</div>
+      <div class="N_Spacer_003aFigure"><a name="1000044"><img class="Default" src="images/Indoor_WLAN_Environment.gif" width="513" height="518" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="N_Spacer"><a name="1000050">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000047">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000049">MIMO should not be confused with the </a><span class="Bold">Diversity</span> feature. While <span class="Bold">Diversity</span> is the use of two antennas to increase the odds that a better radio stream is received on either of the antennas, MIMO antennas radiate and receive multi-streams of the same packet to achieve the increased throughput.<br />The <span class="Bold">Diversity</span> feature is meant to offset the liability of RF corruption, arising out of multipath, whereas MIMO converts the liability of multipath to its advantage.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Body"><a name="1000051">Because the 802.11n AP operates with multiple antennas, it is capable of picking up even the </a>weakest signals from the client devices.</div>
+      <div class="Heading4"><a name="1000052">Channel Bonding</a></div>
+      <div class="Body"><a name="1000053">In addition to MIMO technology, the 802.11n AP makes a number of additional changes to the </a>radio to increase the effective throughput of the Wireless LAN. The radios of regular Enterasys Wireless APs use radio channels that are 20 MHz wide. This means that the channels must be spaced at 20 MHz to avoid interference. The radios of 802.11n AP can use two channels at the same time to create a 40 MHz wide channel. By using the two 20 MHz channels in this manner, the 802.11n AP achieves more than double throughput. The 40-MHz channels in 802.11n are two adjacent 20-MHz channels, bonded together. This technique of using two channels at the same time is called channel bonding.</div>
+      <div class="Heading4"><a name="1000054">Shortened Guard Interval</a></div>
+      <div class="Body"><a name="1000055">The purpose of the guard interval is to introduce immunity to propagation delays, echoes and </a>reflections of symbols in orthogonal frequency division multiplexing (OFDM) — a method by which information is transmitted via a radio signal in Wireless APs. </div>
+      <div class="Body"><a name="1000056">In OFDM, the beginning of each symbol is preceded by a guard interval. As long as the echoes fall </a>within this interval, they will not affect the safe decoding of the actual data, as data are only interpreted outside the guard interval. Longer guard periods reduce the channel efficiency. The 802.11n AP provides reduced guard periods, thereby increasing the throughput.</div>
+      <div class="Heading4"><a name="1000057">MAC Enhancements</a></div>
+      <div class="Body"><a name="1000058">The 802.11n AP also has an improved MAC layer protocol that reduces overhead (in the MAC </a>layer protocol) and contention losses. This results in increased throughput.</div>
+      <div class="Heading4"><a name="1000059">Models</a></div>
+      <div class="Body"><a name="1000063">The </a>Wireless 802.11n AP is available in the following models:</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000064">Model AP3605</a></span> — Six internal antennas</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000065">Model AP3610</a></span> — Six internal antennas</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000066">Model AP3620</a></span> — Three external antennas</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1012870">Model AP3630</a></span> — Three internal antennas</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1012840">Model AP3640</a></span> — Three external antennas</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000081">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000069">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000074">Any </a>Wireless 802.11n AP model number in the <span class="Bold">Hardware Version</span> box on the <span class="Bold">Properties</span> tab that ends with -1 is a Wireless 802.11n AP that has its DFS channels disabled. For more information, see <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Appendixb.21.1.html#999737', '');" title="Regulatory Information">Appendix&nbsp;B</a></span>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading4"><a name="1000082">Environment</a></div>
+      <div class="Body"><a name="1000086">The </a>Wireless 802.11n AP cannot be deployed in an outdoor environment.</div>
+      <div class="Heading3"><a name="1000087">E</a>nterasys Wireless 802.11n AP’s Radios</div>
+      <div class="Body"><a name="1000090">The </a>Enterasys Wireless 802.11n AP is equipped with two radios — Radio 1 and Radio 2. The following is a block diagram of the Enterasys Wireless 802.11n AP equipped with external antennas.</div>
+      <div class="FigureTitle">Figure 3‑3&nbsp; <a name="1000092">E</a>nterasys Wireless 802.11n AP’s Baseband</div>
+      <div class="N_Spacer_003aFigure"><a name="1000096"><img class="Default" src="images/HWC_APStartup.06.02.3.jpg" width="473" height="641" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="Body"><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#1000092', '');" title="Wireless AP Overview" name="1000100">Figure&nbsp;3‑3</a></span> illustrates the following:</div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000101">The </a>Enterasys Wireless 802.11n AP has two radios — <span class="Bold">Radio 1 </span>and <span class="Bold">Radio 2</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000102">Radio 1</a></span> supports the 5 GHz radio, with radio modes <span class="Bold">a</span>, <span class="Bold">a/n, </span>and<span class="Bold"> n-strict</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000103">Radio 2</a></span> supports the 2.4 GHz radio, with radio modes <span class="Bold">b</span>, <span class="Bold">b/g</span>, <span class="Bold">b/g/n, </span>and<span class="Bold"> n-strict</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000104">Radio 1</a></span> and <span class="Bold">Radio 2</span> are connected to all three antennas — EA1, EA2, and EA3.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Body"><span class="Bold"><a name="1000105">5 GHz radio supporting the 802.11a/n standard</a></span> — When in legacy 802.11a mode, the AP36xx supports data rates up to 54Mbps, identical to the AP26xx. The modulation used is OFDM. In 802.11n mode there are 2 supported channel bandwidths, 20MHz and 40MHz. The 802.11n AP supports up to 300Mbps in 40MHz channels and 130Mbps in 20MHz channels. The modulation used is MIMO-OFDM with one or two spatial streams.</div>
+      <div class="Body"><span class="Bold"><a name="1000106">2.4 GHz radio supporting the 802.11b/g/n standard</a></span> — When in legacy 802.11b/g mode, the AP36xx supports data rates up to 54Mbps, identical to the AP26xx. The modulation used is OFDM for 11g and CCK for 11b. In 802.11n mode there are 2 supported channel bandwidths, 20MHz and 40MHz. The AP36xx supports up to 300Mbps in 40MHz channels and 130Mbps in 20MHz channels. The modulation used is MIMO-OFDM with one or two spatial streams.</div>
+      <div class="Body"><a name="1000110">The radios are enabled or disabled through the </a>Enterasys Wireless Assistant. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003329', '');" title="Configuring Wireless AP Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003329', '');" title="Configuring Wireless AP Settings">Modifying Wireless 802.11n AP 3610/3620 Radio Properties</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003329', '');" title="Configuring Wireless AP Settings">” </a>.</div>
+      <div class="Body"><a name="1000114">The Unlicensed National Information Infrastructure (U-NII) bands are three frequency bands of </a>100 MHz each in the 5 GHz band, designated for short-range, high-speed, wireless networking communication.</div>
+      <div class="Body"><a name="1000115">The 802.11n AP supports the full range of frequencies available in the 5GHz band:</a></div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000116">5150 to 5250 MHz - U-NII Low band</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000117">5250 to 5350 MHz - U-NII middle band</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000118">5470 to 5700 MHz - U-NII Worldwide</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><a name="1000119">5725 to 5825 MHz - U-NII high band</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000134">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000122">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000127">The </a>Wireless 802.11n AP can achieve link rates of up to 300Mbps. To achieve this level of high link rates, specific items need to be configured through the Enterasys Wireless Assistant. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003836', '');" title="Configuring Wireless AP Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003836', '');" title="Configuring Wireless AP Settings">Achieving High Throughput with the Wireless 802.11n AP</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1003836', '');" title="Configuring Wireless AP Settings">” </a>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading2"><a name="1000138">W</a>ireless AP International Licensing</div>
+      <div class="Body"><a name="1000139">The Wireless AP must be configured to operate on the appropriate radio band in accordance with </a>the regulations of the country in which it is being used. For more information, see <span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_Appendixb.21.1.html#999737', '');" title="Regulatory Information">Appendix&nbsp;B</a></span>.</div>
+      <div class="Body"><a name="1000145">To configure the appropriate radio band according to the country of operation, use the </a>Enterasys Wireless Assistant. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1002572', '');" title="Configuring Wireless AP Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1002572', '');" title="Configuring Wireless AP Settings">Configuring Wireless AP Settings</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1002572', '');" title="Configuring Wireless AP Settings">” </a>.</div>
+      <div class="Heading2"><a name="1000150">Wireless AP Default IP Address and First-time Configuration</a></div>
+      <div class="Body"><a name="1000151">The Wireless APs are shipped from the factory with a default IP address — 192.168.1.20. The </a>default IP address simplifies the first-time IP address configuration process for Wireless APs. If the Wireless AP fails in its discovery process, it returns to its default IP address. This Wireless AP behavior ensures that only one Wireless AP at a time can use the default IP address on a subnet. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.03.html#1000336', '');" title="Discovery and Registration Overview">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.03.html#1000336', '');" title="Discovery and Registration Overview">Discovery and Registration Overview</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.03.html#1000336', '');" title="Discovery and Registration Overview">” </a>.</div>
+      <div class="Body"><a name="1000167">The </a>Wireless APs can acquire their IP addresses by one of two methods: </div>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000168">DHCP assignment</a></span> — When the Wireless AP is powered on, it attempts to reach the DHCP server on the network to acquire the IP address. If the Wireless AP is successful in reaching the DHCP server, the DHCP server assigns an IP address to the Wireless AP. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000169">If the DHCP assignment is not successful in the first 60 seconds, the Wireless AP returns </a>to its default IP address.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000170">The Wireless AP waits for 30 seconds in default IP address mode before again attempting </a>to acquire an IP address from the DHCP server. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="1000171">The process repeats itself until the DHCP assignment is successful, or until an </a>administrator assigns the Wireless AP an IP address, using static configuration.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000183">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000174">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000179">DCHP assignment is the default method for the </a>Wireless AP configuration. DHCP assignment is part of the discovery process. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.03.html#1000336', '');" title="Discovery and Registration Overview">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.03.html#1000336', '');" title="Discovery and Registration Overview">Discovery and Registration Overview</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.03.html#1000336', '');" title="Discovery and Registration Overview">” </a>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="List1Bullet_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Bullet_inner" style="width: 18pt; white-space: nowrap;">•	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Bullet_inner"><span class="Bold"><a name="1000184">Static configuration</a></span> — You can assign a static IP address to the Wireless AP, using the static configuration option. For more information, see the following section.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="1000193">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: top; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; margin-bottom: 0.0pt; margin-top: 0.0pt; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="1000187">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="1000189">You can establish a telnet or SSH session with the Wireless AP during the time window of 30 </a>seconds when the Wireless AP returns to its default IP address mode. If a static IP address is assigned during this period, you must reboot the Wireless AP for the configuration to take effect. For more information, see <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#1000195', '');" title="Wireless AP Overview">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#1000195', '');" title="Wireless AP Overview">Assigning a Static IP Address to the Wireless AP</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.02.html#1000195', '');" title="Wireless AP Overview">” </a>.</div>
+          </td>
+        </tr>
+      </table>
+      <div class="Heading2"><a name="1000195">Assigning a Static IP Address to the Wireless AP</a></div>
+      <div class="Body"><a name="1000196">Depending upon the network condition, you can assign a static IP address to the Wireless AP </a>using the Enterasys Wireless Assistant (Controller’s GUI). Refer to <a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1004293', '');" title="Configuring Wireless AP Settings">“</a><span class="xref"><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1004293', '');" title="Configuring Wireless AP Settings">Setting Up the Wireless AP Using Static Configuration</a></span><a href="javascript:WWHClickedPopup('HWC_User_Guide', 'HWC_APStartup.06.05.html#1004293', '');" title="Configuring Wireless AP Settings">” </a> for more information.</div>
+      <div class="N_Spacer"><a name="1000282">&nbsp;</a></div>
+      <div class="N_Spacer"><a name="1000334">&nbsp;</a></div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

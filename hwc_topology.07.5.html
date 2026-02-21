@@ -1,0 +1,669 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- MOTW-DISABLED saved from url=(0014)about:internet -->
+    <title>Layer 3 Configuration</title>
+    <link rel="StyleSheet" href="css/hwc_topology.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+    <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        // Set reference to top level help frame
+        //
+        var  WWHFrame = WWHGetWWHFrame("", true);
+      // -->
+    </script>
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="" onLoad="WWHUpdate();" onUnload="WWHUnload();" onKeyDown="WWHHandleKeyDown((document.all||document.getElementById||document.layers)?event:null);" onKeyPress="WWHHandleKeyPress((document.all||document.getElementById||document.layers)?event:null);" onKeyUp="WWHHandleKeyUp((document.all||document.getElementById||document.layers)?event:null);">
+    <br />
+    <div class="WebWorks_Breadcrumbs" style="text-align: left;">
+      <a class="WebWorks_Breadcrumb_Link" href="hwc_topology.07.1.html#999827">Configuring Topologies</a> : Layer 3 Configuration</div>
+    <hr align="left" />
+    <blockquote>
+      <div class="Heading1"><a name="999827">Layer 3 Configuration</a></div>
+      <div class="Body"><a name="999828">This section describes configuring IP addresses, DHCP options, Next Hop and OSPF parameters, </a>for Physical port, Routed, and Bridge Traffic Locally at HWC topologies. </div>
+      <div class="Heading2"><a name="999829">IP Address Configuration</a></div>
+      <div class="Body"><a name="999830">The L3 (IP) address definition is only required for Physical port and Routed topologies. For Bridge </a>Traffic Locally at HWC topologies, L3 configuration is optional. L3 configuration would be necessary if services (such as DHCP, captive portal, etc.) are required over the configured network segment or if controller management operations are intended to be done through the configured interface.</div>
+      <div class="Body"><a name="999831">Bridge Traffic Locally at AP VNSs do not require the definition of a corresponding IP address </a>since all traffic for users in that VNS will be directly bridged by the Wireless AP at the local network point of attachment (VLAN at AP port).</div>
+      <div class="Heading4"><a name="999832">To Define the IP Address for the Topology:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999833">From the main menu, click </a><span class="Bold">Wireless Controller Configuration</span> and then from the left pane select <span class="Bold">Topology</span>. Alternatively, from the main menu select <span class="Bold">Virtual Network Configuration</span> and then press <span class="Bold">Topologies</span> button.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999834">If already defined, click the topology you want to define the IP address for. The </a><span class="Bold">Topology</span> window is displayed. Alternatively, press the New button to create a new topology. Depending on the preselected options, two or three tabs are displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999835">For IP interface configuration for </a><span class="Bold">Routed</span> topologies, configure the following Layer 3 parameters.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Num1_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Num1_inner" style="width: 18pt; white-space: nowrap;">a.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Num1_inner"><a name="999839">In the </a><span class="Bold">Gateway</span> field, type the Enterasys Wireless Controller's own IP address in that VNS. This IP address is the default gateway for the VNS. The Enterasys Wireless Controller advertises this address to the wireless devices when they sign on. For routed VNSs, it corresponds to the IP address that is communicated to MUs (in the VNS) as the default gateway for the VNS subnet. (MUs target the Enterasys Wireless Controller's interface in their effort to route packets to an external host).</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">b.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999846">In the </a><span class="Bold">Mask</span> field, type the appropriate subnet mask for the IP address. to separate the network portion from the host portion of the address (typically, 255.255.255.0).</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">c.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999847">If necessary, configure the MTU value. Typically, you will not change this value from the </a>default.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">d.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999848">If desired, enable Management traffic.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999849">For IP interface configuration for </a><span class="Bold">Bridge Traffic Locally at HWC topologies</span>, configure the following Layer 3 parameters.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Num1_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Num1_inner" style="width: 18pt; white-space: nowrap;">a.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Num1_inner"><a name="999852">In the </a><span class="Bold">Interface IP</span> field, type the IP address that corresponds to the Enterasys Wireless Controller's own point of presence on the VLAN. In this case, the controller's interface is typically not the gateway for the subnet. The gateway for the subnet is the infrastructure router defined to handle the VLAN.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">b.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999854">In the </a><span class="Bold">Mask</span> field, type the appropriate subnet mask for the IP address. to separate the network portion from the host portion of the address (typically, 255.255.255.0).</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">c.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999855">Configure Strict Subnet Adherence.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">d.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999856">If necessary, configure the MTU value. Typically, you will not change this value from the </a>default.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">e.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999857">If desired, configure AP Registration. If selected, Wireless APs can use this port for </a>discovery and registration.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">f.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999858">If desired, enable Management traffic.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading2"><a name="999859">DHCP Configuration</a></div>
+      <div class="Body"><a name="999861">You can configure DHCP settings for all modes except </a><span class="Bold">Bridge Traffic Locally at AP</span> mode since all traffic for users in that VNS will be directly bridged by the Wireless AP at the local network point of attachment (VLAN at AP port). DHCP assignment is disabled by default for Bridged to VLAN mode. However, you can enable DHCP server/relay functionality to have the controller service the IP addresses for the VLAN (and wireless users).</div>
+      <div class="Heading4"><a name="999866">To Configure DHCP Options:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999867">Navigate to the Topology page.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000485">On the Topology page,click the General tab and enable Layer 3.</a></div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="1000492">From the </a><span class="Bold">DHCP</span> drop-down list, select one of the following options and click the <span class="Bold">Configure</span> button.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999871">Local Server</a></span> if the Enterasys Wireless Controller's local DHCP server is used for managing IP address allocation.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><span class="Bold"><a name="999875">Use Relay </a></span>if the Enterasys Wireless Controller forwards DHCP requests to an external DHCP server on the enterprise network. DHCP relay bypasses the local DHCP server for the Enterasys Wireless Controller and allows the enterprise to manage IP address allocation to a VNS from its existing infrastructure.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999879">If you selected </a><span class="Bold">Local Server</span>, the following window displays. Configure the following parameters:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999883"><img class="Default" src="images/VNS_topology_DHCP-local-server.gif" width="171" height="172" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List2Num1_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Num1_inner" style="width: 18pt; white-space: nowrap;">a.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Num1_inner"><a name="999884">In the </a><span class="Bold">Domain Name</span> box, type the external enterprise domain name server to be used.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">b.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999885">In the </a><span class="Bold">Lease</span> <span class="Bold">default</span> box, type the default time limit. The default time limit dictates how long a wireless device can keep the DHCP server assigned IP address. The default value is 36000 seconds (10 hours).</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">c.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999886">In the </a><span class="Bold">DNS Servers </span>box, type the IP Address of the Domain Name Servers to be used.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">d.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999887">In the </a><span class="Bold">WINS</span> box, type the IP address if the DHCP server uses Windows Internet Naming Service (WINS).</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">e.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999888">Check the </a><span class="Bold">Enable DLS DHCP Option </span>checkbox if you expect optiPoint WL2 wireless phone traffic on the VNS. Enterasys DLS (Enterasys Deployment Service) is an application that provides configuration management and software deployment and licensing for optiPoint WL2 phones. For more information, see Appendix&nbsp;C, optiPoint WL2 Configuration.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">f.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999895">In the </a><span class="Bold">Gateway</span> field, type the Enterasys Wireless Controller’s own IP address in that topology. This IP address This IP address is the default gateway for the topology. The c Controller advertises this address to the wireless devices when they sign on. For routed topologies, it corresponds to the IP address that is communicated to Wireless clients as the default gateway for the subnet. (wireless clients target the Enterasys Wireless Controller's interface in their effort to route packets to an external host).</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2Sub"><a name="999896">For a Bridge traffic locally at the HWC topology, the IP address corresponds to the </a>Enterasys Wireless Controller's own point of presence on the VLAN. In this case, the controller's interface is typically not the gateway for the subnet. The gateway for the subnet is the infrastructure router defined to handle the VLAN.</div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">g.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999897">The </a><span class="Bold">Address Range</span> boxes (from and to) populate automatically with the range of IP addresses to be assigned to wireless devices using this VNS, based on the IP address you provided.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999899">To modify the address in the </a><span class="Bold">Address Range from box</span>, type the first available address.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999900">To modify the address in the </a><span class="Bold">Address Range to box</span>, type the last available address.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999901">If there are specific IP addresses to be excluded from this range, click </a><span class="Bold">Exclusion(s)</span>. The <span class="Bold">DHCP Address Exclusion</span> dialog is displayed. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999905"><img class="Default" src="images/VNS_cptopolexcl.jpg" width="334" height="213" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List2Bullet_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Bullet_inner" style="width: 18pt; white-space: nowrap;">–	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Bullet_inner"><a name="999906">In the </a><span class="Bold">DHCP Address Exclusion</span> dialog, do one of the following:</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999907">To specify an IP range, type the first available address in the </a><span class="Bold">From</span> box and type the last available address in the <span class="Bold">to</span> box. Click <span class="Bold">Add</span> for each IP range you provide.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999908">To specify an IP address, select the </a><span class="Bold">Single Address</span> option and type the IP address in the box. Click <span class="Bold">Add</span> for each IP address you provide.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List3Bullet_outer" style="margin-left: 36pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List3Bullet_inner" style="width: 18pt; white-space: nowrap;">-	</div>
+            </td>
+            <td width="100%">
+              <div class="List3Bullet_inner"><a name="999909">To save your changes, click </a><span class="Bold">OK</span>. The DHCP <span class="I">Address Exclusion</span> dialog closes.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">h.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999910">The </a><span class="Bold">Broadcast Address</span> box populates automatically based on the Gateway IP address and subnet mask of the VNS.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List2NumN_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2NumN_inner" style="width: 18pt; white-space: nowrap;">i.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2NumN_inner"><a name="999911">Click </a><span class="Bold">Close</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999912">If you selected </a><span class="Bold">Use Relay</span>, the following window displays.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999916"><img class="Default" src="images/VNS_topology_DHCP-use-relay.gif" width="171" height="52" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List2Num1_outer" style="margin-left: 18pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List2Num1_inner" style="width: 18pt; white-space: nowrap;">a.	</div>
+            </td>
+            <td width="100%">
+              <div class="List2Num1_inner"><a name="999917">in the </a><span class="Bold">DHCP Servers</span> box, type the IP address of the DHCP server to which DHCP discover and request messages will be forwarded for clients on this VNS. The Enterasys Wireless Controller does not handle DHCP requests from users, but instead forwards the requests to the indicated DHCP server.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999929">&nbsp;</a></div>
+      <table class="Note" style="text-align: left; width: 433.08000000000004pt;" cellspacing="0" summary="">
+        <caption></caption>
+        <tr>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; width: 39.744pt;">
+            <div class="Note_003aIcon" style="color: #000000; font-size: 2.0pt; font-style: normal; font-variant: normal; font-weight: normal; text-transform: none; vertical-align: baseline;">
+              <img src="note-50px.gif" alt="*" border="0" width="50" height="50" /><a name="999923">&nbsp;</a></div>
+          </td>
+          <td style="padding-bottom: 1pt; padding-left: 3pt; padding-right: 2pt; padding-top: 1pt; vertical-align: middle; width: 393.336pt;">
+            <div class="N_Note_003aContent">
+              <span class="Bold">Note: </span><a name="999925">The DHCP Server must be configured to match the topology settings. In particular for Routed </a>topologies, the DHCP server must identify the Enterasys Wireless Controller's interface IP as the default Gateway (router) for the subnet. (Users intending to reach devices outside of the subnet will forward the packets to the default gateway (controller) for delivery upstream.)</div>
+          </td>
+        </tr>
+      </table>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999930">To save your changes, click </a><span class="Bold">Save</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="Heading2"><a name="999933">Defining a Next Hop Route and OSPF Advertisement </a></div>
+      <div class="Body"><a name="999934">The next hop definition allows the administrator to define a specific host as the target for all </a>non‑VNS targeted traffic for users in a VNS. The next hop IP identifies the target device to which all VNS (user traffic) will be forwarded to. Next-hop definition supersedes any other possible definition in the routing table.</div>
+      <div class="Body"><a name="999935">If the traffic destination from a wireless device on a VNS is outside of the VNS, it is forwarded to </a>the next hop IP address, where this router applies policy and forwards the traffic. This feature applies to unicast traffic only. In addition, you can also modify the Open Shortest Path First (OSPF) route cost. </div>
+      <div class="Body"><a name="999936">OSPF is an interior gateway routing protocol developed for IP networks based on the shortest </a>path first or link-state algorithm. Using OSPF, a host that obtains a change to a routing table or detects a change in the network immediately distributes the information to all other hosts in the network so that all will have the same routing table information. The host using OSPF sends only the part that has changed, and only when a change has taken place.</div>
+      <div class="Heading4"><a name="999937">To Define a Next Hop Route and OSPF Advertisement:</a></div>
+      <div class="List1Num1_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1Num1_inner" style="width: 18pt; white-space: nowrap;">1.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1Num1_inner"><a name="999938">From the main menu, click </a><span class="Bold">Virtual Network Configuration</span>. The <span class="Bold">Virtual Network </span><span class="Bold">Configuration</span> screen is displayed.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">2.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999939">In the left pane, expand the </a><span class="Bold">Topologies</span> pane, then click the routed Topology you want to define a next‑hop route for. The <span class="Bold">Topology</span> tab is displayed. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">3.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999940">In the Layer 3 area, click the </a><span class="Bold">Configure</span> button. The DHCP configuration dialog window displays.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="N_Spacer"><a name="999944"><img class="Default" src="images/Topology-NextHop.gif" width="171" height="213" style="display: block; float: none; left: 0.0; top: 0.0;" alt="" /></a></div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">4.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999945">In the </a><span class="Bold">Next Hop Address </span>box, type the IP address of the next hop router on the network through which you wish all traffic on the VNS using this Topology to be directed. </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">5.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999946">In the </a><span class="Bold">OSPF Route Cost</span> box, type the OSPF cost of reaching the VNS subnet.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1Sub"><a name="999947">The OSPF cost value provides a relative cost indication to allow upstream routers to calculate </a>whether or not to use the Enterasys Wireless Controller as a better fit or lowest cost path to reach devices in a particular network. The higher the cost, the less likely of the possibility that the Enterasys Wireless Controller will be chosen as a route for traffic, unless that Enterasys Wireless Controller is the only possible route for that traffic. </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">6.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999957">To </a><span class="Bold">disable OSPF advertisement</span> on this VNS, select the <span class="Bold">Disable OSPF Advertisement</span> checkbox.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">7.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999958">Click </a><span class="Bold">Close</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="List1NumN_outer" style="margin-left: 0pt;">
+        <table border="0" cellspacing="0" cellpadding="0" summary="">
+          <tr style="vertical-align: baseline;">
+            <td>
+              <div class="List1NumN_inner" style="width: 18pt; white-space: nowrap;">8.	</div>
+            </td>
+            <td width="100%">
+              <div class="List1NumN_inner"><a name="999959">To save your changes, click </a><span class="Bold">Save</span>.</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <script type="text/javascript" language="JavaScript1.2">
+        <!--
+          // Clear related topics
+          //
+          WWHClearRelatedTopics();
+
+          document.writeln(WWHRelatedTopicsInlineHTML());
+        // -->
+      </script>
+    </blockquote>
+    <hr align="left" />
+    <table align="right" summary="">
+      <tr>
+        <td class="WebWorks_Company_Logo_Bottom">
+          <a href="http://www.enterasys.com" target="_blank"><img src="enterasys_logo_colorSM.jpg" border="0" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Name_Bottom">
+          <a href="http://www.enterasys.com" target="_blank">www.enterasys.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Phone_Bottom">+1-978-684-1000</td>
+      </tr>
+      <tr>
+        <td class="WebWorks_Company_Email_Bottom">
+          <a href="mailto:%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d">%66%65%65%64%62%61%63%6b%40%65%6e%74%65%72%61%73%79%73%2e%63%6f%6d</a>
+        </td>
+      </tr>
+    </table>
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag() + WWHALinksDivTag());
+      // -->
+    </script>
+  </body>
+</html>

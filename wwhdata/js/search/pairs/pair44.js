@@ -1,0 +1,27 @@
+function FileData_Pairs(x)
+{
+x.t("describes","policy");
+x.t("refer","page");
+x.t("policies","configuring");
+x.t("policies","chapter");
+x.t("configuring","policies");
+x.t("configuring","vlan");
+x.t("overview","5-1");
+x.t("filtering","rules");
+x.t("vlan","class");
+x.t("5-1","configuring");
+x.t("5-1","filtering");
+x.t("5-3","www.enterasys.com");
+x.t("www.enterasys.com","1-978-684-1000");
+x.t("chapter","describes");
+x.t("rules","5-3");
+x.t("configuration","including");
+x.t("page","policy");
+x.t("information","refer");
+x.t("policy","overview");
+x.t("policy","5-1");
+x.t("policy","configuration");
+x.t("service","policy");
+x.t("class","service");
+x.t("including","information");
+}
